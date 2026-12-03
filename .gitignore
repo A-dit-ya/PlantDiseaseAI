@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/
+data/processed/
+datasets/
+*.zip
+*.tar
+*.gz
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+models/checkpoints/
+checkpoints/
+
+# Training outputs
+logs/
+results/
+runs/
+wandb/
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
