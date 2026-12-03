@@ -1,0 +1,12 @@
+{
+    "checkpoint_epoch": 11,
+    "validation_accuracy": 0.974702198207049,
+    "test_images": 8143,
+    "test_loss": 0.09731406093020704,
+    "test_accuracy": 0.9708952474517991,
+    "test_accuracy_percent": 97.08952474517992,
+    "macro_precision": 0.970594187342571,
+    "macro_recall": 0.9510811602292824,
+    "macro_f1": 0.9589855749126563,
+    "weighted_f1": 0.9705981805276572
+}

@@ -1,48 +1,86 @@
-# Python
+
+# ==========================================
+# PYTHON
+# ==========================================
 __pycache__/
 *.py[cod]
 *.egg-info/
+
+# Virtual environments
 .venv/
 venv/
 env/
 
-# Secrets and environment variables
+# ==========================================
+# SECRETS AND ENVIRONMENT VARIABLES
+# ==========================================
 .env
 .env.*
 !.env.example
 
-# Datasets
+# ==========================================
+# DATASETS
+# ==========================================
 data/raw/
 data/processed/
 datasets/
+
+# Large dataset archives
 *.zip
 *.tar
 *.gz
 
-# Model weights and checkpoints
+# ==========================================
+# MODEL WEIGHTS AND CHECKPOINTS
+# ==========================================
 *.pth
 *.pt
 *.ckpt
 *.onnx
+
 models/checkpoints/
 checkpoints/
 
-# Training outputs
+# ==========================================
+# TRAINING OUTPUTS
+# ==========================================
 logs/
-results/
 runs/
 wandb/
 mlruns/
 
-# Jupyter
+# ==========================================
+# RESULTS
+# Ignore results by default
+# But preserve test evaluation reports
+# ==========================================
+results/*
+!results/test_evaluation/
+!results/test_evaluation/**
+
+# ==========================================
+# JUPYTER
+# ==========================================
 .ipynb_checkpoints/
 
-# IDE and OS files
+# ==========================================
+# IDE AND OPERATING SYSTEM FILES
+# ==========================================
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Temporary files
+# ==========================================
+# TEMPORARY FILES AND LOGS
+# ==========================================
 *.tmp
 *.log
+*.part
+
+
+# Local recovery backups
+recovered_backup/
+
+# Machine-specific dataset paths
+data/metadata/test_manifest_local.csv
