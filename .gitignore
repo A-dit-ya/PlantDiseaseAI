@@ -89,3 +89,14 @@ data/metadata/test_manifest_local.csv
 
 # External datasets
 data/external/
+
+# PlantDoc original manifests (contain local absolute paths)
+data/metadata/plantdoc_cross_split_duplicates.csv
+data/metadata/plantdoc_duplicates.csv
+data/metadata/plantdoc_excluded_audit.csv
+data/metadata/plantdoc_manifest.csv
+data/metadata/plantdoc_manifest_clean.csv
+data/metadata/plantdoc_manifest_experiment.csv
+
+# Original misclassification CSV (contains local absolute paths)
+results/test_evaluation/misclassified_images.csv
