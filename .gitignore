@@ -24,6 +24,8 @@ env/
 data/raw/
 data/processed/
 datasets/
+# External datasets - keep locally, never push to GitHub
+data/external/
 
 # Large dataset archives
 *.zip
@@ -84,3 +86,6 @@ recovered_backup/
 
 # Machine-specific dataset paths
 data/metadata/test_manifest_local.csv
+
+# External datasets
+data/external/

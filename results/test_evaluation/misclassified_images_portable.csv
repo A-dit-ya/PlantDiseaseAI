@@ -1,0 +1,238 @@
+image_path,true_label,predicted_label,confidence,correct
+data/raw/extracted/raw/color/Potato___healthy/4ae82355-6885-40e7-9807-dabe46ed3441___RS_HL 5410.JPG,Potato___healthy,Soybean___healthy,0.99603623,False
+data/raw/extracted/raw/color/Corn_(maize)___Northern_Leaf_Blight/8a936e9c-617d-4f4c-834a-6b4cb40db290___RS_NLB 3660.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.99305165,False
+data/raw/extracted/raw/color/Tomato___Late_blight/43eb2436-bdba-4f67-8f51-d92c8f040690___GHLB2ES Leaf 141.1.JPG,Tomato___Late_blight,Tomato___healthy,0.9923578,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/1bfbdcd9-68ae-4676-9693-5f02fd310860___JR_HL 8715.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.99141765,False
+data/raw/extracted/raw/color/Corn_(maize)___Common_rust_/RS_Rust 1727.JPG,Corn_(maize)___Common_rust_,"Pepper,_bell___Bacterial_spot",0.9863468,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___healthy/4b1fcb7b-3fa6-4bd9-bad0-59328645eef6___JR_HL 4087.JPG,Cherry_(including_sour)___healthy,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.98239523,False
+data/raw/extracted/raw/color/Potato___healthy/533abd3a-3e1d-42d0-ae9c-5189282b78af___RS_HL 5369.JPG,Potato___healthy,Soybean___healthy,0.9800552,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ba462265-a5c8-4fa8-abb4-24054691eb16___RS_GLSp 3809.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.97541684,False
+data/raw/extracted/raw/color/Tomato___Late_blight/3de67462-9ae4-455d-8d0d-a625c92c7120___RS_Late.B 5148.JPG,Tomato___Late_blight,Tomato___Leaf_Mold,0.97198707,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/da0e1f6d-8daa-4ca4-9776-08ce115d3d04___Com.G_TgS_FL 9680.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.9715375,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/97e6d900-b2e6-49b8-8e76-07404a986370___Matt.S_CG 6715.JPG,Tomato___Septoria_leaf_spot,Soybean___healthy,0.9683849,False
+data/raw/extracted/raw/color/Tomato___Late_blight/7b8c983a-c159-4f79-86aa-13c8223155fd___RS_Late.B 5156.JPG,Tomato___Late_blight,Potato___Late_blight,0.9681816,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/4afa2688-a33f-4adf-a0f5-18f9c5e7e848___JR_HL 8714.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.9658752,False
+data/raw/extracted/raw/color/Apple___Black_rot/2f6893f9-0439-4409-b752-b910e03b076b___JR_FrgE.S 8814.JPG,Apple___Black_rot,Cherry_(including_sour)___healthy,0.9607894,False
+data/raw/extracted/raw/color/Tomato___healthy/7de93009-6180-4027-8779-76947cda3e2f___2700323949_95aa2eaa01_o.jpg,Tomato___healthy,Strawberry___Leaf_scorch,0.9585607,False
+data/raw/extracted/raw/color/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/99454f55-1928-4d49-a578-d663fa8af327___FAM_L.Blight 5005.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),"Pepper,_bell___Bacterial_spot",0.95833796,False
+data/raw/extracted/raw/color/Potato___healthy/3a00204c-5e53-4e5d-95a6-f8819031744e___RS_HL 5420.JPG,Potato___healthy,Soybean___healthy,0.946883,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/629273b6-9eaa-4084-b72b-ac856a9ef899___RS_GLSp 4636.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9329915,False
+data/raw/extracted/raw/color/Apple___Black_rot/52c66129-6303-4aa4-97e7-8f1c0d24c57a___JR_FrgE.S 2759.JPG,Apple___Black_rot,Blueberry___healthy,0.9329439,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/e65190f0-97e9-44a6-bcb8-9fe7d42e9200___Matt.S_CG 7413.JPG,Tomato___Septoria_leaf_spot,Tomato___Leaf_Mold,0.9324638,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/95568ba3-79c0-462c-9416-c65610d1f737___JR_HL 8482.JPG","Pepper,_bell___healthy",Soybean___healthy,0.93218863,False
+data/raw/extracted/raw/color/Tomato___Late_blight/7d8cbbfc-89e2-4fe5-9624-89b353d78832___RS_Late.B 5176.JPG,Tomato___Late_blight,Potato___Late_blight,0.927614,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/99238e07-5714-429e-9e3b-cdaebef9ab85___RS_GLSp 3810 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9266706,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/489667ae-bca0-4e52-819f-2e04be3ae8cd___JR_HL 8726.JPG","Pepper,_bell___healthy",Soybean___healthy,0.9256953,False
+data/raw/extracted/raw/color/Orange___Haunglongbing_(Citrus_greening)/c305b56e-3de3-4979-beae-01fbf5afcaae___CREC_HLB 7550.JPG,Orange___Haunglongbing_(Citrus_greening),Peach___Bacterial_spot,0.9230317,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/d70696ef-e9b2-418a-b729-51b4abad93d1___FREC_Pwd.M 0274.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.91809595,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/1dcc5be2-abd6-4fb3-8e75-d75b7a123e45___JR_HL 8763.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.9171092,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/aeb3e3c0-e171-4591-a00a-9e6d353d52e8___GCREC_Bact.Sp 3778.JPG,Tomato___Bacterial_spot,Orange___Haunglongbing_(Citrus_greening),0.91391695,False
+"data/raw/extracted/raw/color/Pepper,_bell___Bacterial_spot/28462e1b-741c-4949-884f-e5c35375dab4___JR_B.Spot 3111.JPG","Pepper,_bell___Bacterial_spot",Tomato___Septoria_leaf_spot,0.9101777,False
+"data/raw/extracted/raw/color/Pepper,_bell___Bacterial_spot/7342a0fb-dccd-40c6-875a-0fcf3986f112___NREC_B.Spot 1824.JPG","Pepper,_bell___Bacterial_spot",Orange___Haunglongbing_(Citrus_greening),0.9092233,False
+data/raw/extracted/raw/color/Squash___Powdery_mildew/1aad4c66-4ec3-4d26-a72b-52de75d3be24___MD_Powd.M 0933.JPG,Squash___Powdery_mildew,Tomato___healthy,0.90542024,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/8fc0b784-cf68-4d0c-8634-1d51e9102c18___JR_HL 8823.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.9041204,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1bfa27f7-fdca-4991-9d93-361e45b52304___UF.GRC_YLCV_Lab 02071.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Leaf_Mold,0.89877087,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/1424a06a-f143-4ca4-bee1-dbbc1663b5d0___RS_GLSp 4681.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8970242,False
+data/raw/extracted/raw/color/Apple___Black_rot/7e56a062-a114-49ac-b029-292e4f0a68ff___JR_FrgE.S 8783.JPG,Apple___Black_rot,Cherry_(including_sour)___healthy,0.88577497,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/ee9a0425-e0ff-4ecc-809f-da248151c841___JR_HL 8880.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.88079214,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/e8fae6c5-9d62-4f65-81a0-807e3082ea8d___Com.G_TgS_FL 0641.JPG,Tomato___Target_Spot,Tomato___Leaf_Mold,0.87999445,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/1d4b2b39-04ca-4921-b824-52c7062f4efb___Com.G_TgS_FL 9810.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.8787075,False
+data/raw/extracted/raw/color/Strawberry___healthy/15b3921b-acae-4865-b99e-f4fe81c84e7d___RS_HL 1724.JPG,Strawberry___healthy,Blueberry___healthy,0.8757641,False
+data/raw/extracted/raw/color/Grape___Esca_(Black_Measles)/ed99773d-d7ad-4d6d-a114-5311a02d0fda___FAM_B.Msls 1875.JPG,Grape___Esca_(Black_Measles),Grape___Black_rot,0.8739304,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/551a9326-bcff-4651-a4e9-cb037ef8ca52___Com.G_TgS_FL 0864.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.8736188,False
+data/raw/extracted/raw/color/Tomato___Late_blight/ae581c9f-2be2-4ca8-b27d-5a333d15012c___RS_Late.B 5170.JPG,Tomato___Late_blight,Potato___Late_blight,0.8709153,False
+data/raw/extracted/raw/color/Apple___Black_rot/04e74a0c-bda4-4e06-aeab-ec24b1007994___JR_FrgE.S 8782.JPG,Apple___Black_rot,Cherry_(including_sour)___healthy,0.8678161,False
+data/raw/extracted/raw/color/Raspberry___healthy/2e6f50f0-c9ac-4990-bb81-46936cb62a17___Mary_HL 6402.JPG,Raspberry___healthy,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.8591633,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/76df2cc6-af5f-4f86-9dd7-d637936f9572___RS_GLSp 4609.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.85548145,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/c556bb1a-efa0-41ca-9a38-b8c913141f26___UF.GRC_YLCV_Lab 08432.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.855332,False
+data/raw/extracted/raw/color/Raspberry___healthy/fa3964a3-4eb8-49c8-b62c-b57e3d121996___Mary_HL 9162.JPG,Raspberry___healthy,Soybean___healthy,0.85510653,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/4cd3f6c7-18ed-45eb-ba31-013241482123___RS_GLSp 4292.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8548353,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/e03a6b15-f236-4b0a-a1bc-a61f02f959ed___UF.GRC_YLCV_Lab 01915.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Orange___Haunglongbing_(Citrus_greening),0.84619945,False
+data/raw/extracted/raw/color/Grape___Esca_(Black_Measles)/69894df0-e017-49fc-ba2a-771b2d3034d3___FAM_B.Msls 3813.JPG,Grape___Esca_(Black_Measles),Grape___Black_rot,0.84586114,False
+data/raw/extracted/raw/color/Potato___healthy/e34e563f-7a4a-4b44-bdf2-b6f96cbcd929___RS_HL 5370.JPG,Potato___healthy,Soybean___healthy,0.8451608,False
+data/raw/extracted/raw/color/Tomato___Late_blight/f84a91cc-ad11-409e-9115-1af741e5726d___RS_Late.B 5166.JPG,Tomato___Late_blight,Potato___Late_blight,0.8390281,False
+data/raw/extracted/raw/color/Apple___Black_rot/116ccffb-6361-4191-8f36-b6cacbe99412___JR_FrgE.S 2763.JPG,Apple___Black_rot,Blueberry___healthy,0.8371362,False
+data/raw/extracted/raw/color/Tomato___Late_blight/f8e2f06c-ffc4-426b-a7ad-300f6472fdcc___RS_Late.B 5238.JPG,Tomato___Late_blight,Tomato___Early_blight,0.8311733,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/b18fa216-909e-4c91-b8ef-37bea97d45a0___FREC_Pwd.M 0273.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.82791066,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/295e2145-800f-4c3c-9728-e45b1cd8e113___RS_GLSp 4316.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.81800747,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/f025d161-089c-49e4-8f42-ca979e430977___JR_HL 6012.JPG","Pepper,_bell___healthy",Tomato___Late_blight,0.81042033,False
+data/raw/extracted/raw/color/Tomato___healthy/e62a7ec8-3e5e-4a47-be14-a57db0322bb6___RS_HL 9627.JPG,Tomato___healthy,Apple___healthy,0.80257726,False
+data/raw/extracted/raw/color/Tomato___Late_blight/59f2bb8e-e7a1-42b6-8613-f3d4bc11253a___RS_Late.B 6605.JPG,Tomato___Late_blight,Tomato___Leaf_Mold,0.8014387,False
+data/raw/extracted/raw/color/Tomato___Late_blight/4f4ae955-8ed2-4eae-b013-bc26ae5e91b0___GHLB2 Leaf 91.JPG,Tomato___Late_blight,Tomato___healthy,0.7994543,False
+data/raw/extracted/raw/color/Apple___Cedar_apple_rust/4e469367-da28-4b4b-a06e-18d64f0433bc___FREC_C.Rust 4014.JPG,Apple___Cedar_apple_rust,Tomato___Bacterial_spot,0.79247725,False
+data/raw/extracted/raw/color/Potato___Late_blight/b811c2af-734e-4689-aa43-4ab1d4faec32___RS_LB 4719.JPG,Potato___Late_blight,Tomato___Late_blight,0.7909555,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/53ef1232-f812-41e7-bb8c-190241c11fc3___RS_GLSp 4617.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7902692,False
+data/raw/extracted/raw/color/Grape___healthy/a889fb1b-e7cb-4026-a42e-a09558e00ca8___Mt.N.V_HL 9020.JPG,Grape___healthy,Soybean___healthy,0.78936607,False
+data/raw/extracted/raw/color/Orange___Haunglongbing_(Citrus_greening)/1a3a5d93-5025-473f-9ac2-5f963e50c5f9___UF.Citrus_HLB_Lab 0692.JPG,Orange___Haunglongbing_(Citrus_greening),Cherry_(including_sour)___Powdery_mildew,0.7845221,False
+data/raw/extracted/raw/color/Tomato___Late_blight/bf014d78-5f3a-4748-a026-dc80d95cbc3f___GHLB2 Leaf 164.JPG,Tomato___Late_blight,Tomato___healthy,0.77776414,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1fab93a9-7b17-483d-9b6e-02a166cbfc36___UF.GRC_YLCV_Lab 08442.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.7757292,False
+data/raw/extracted/raw/color/Tomato___Early_blight/b0f9d534-0c29-4185-bdd1-43b83dc586f8___RS_Erly.B 6453.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.768032,False
+data/raw/extracted/raw/color/Tomato___Late_blight/464d50a2-adf7-4a8d-b2e0-4fcb01b02fe6___RS_Late.B 5030.JPG,Tomato___Late_blight,Tomato___Early_blight,0.7627647,False
+data/raw/extracted/raw/color/Tomato___Early_blight/313ff9e3-e43c-45b6-9879-b76a1e040eef___RS_Erly.B 8454.JPG,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.76204765,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/c4bd1ca9-533e-4a74-a4d1-8d633ac76438___RS_GLSp 4318.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7613948,False
+data/raw/extracted/raw/color/Potato___healthy/57e24d88-fd01-4422-b8b5-d688d2296184___RS_HL 5401.JPG,Potato___healthy,Soybean___healthy,0.7569607,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/1fea28dc-c071-4373-af8c-97e8d0646044___JR_Sept.L.S 2596.JPG,Tomato___Septoria_leaf_spot,Tomato___Leaf_Mold,0.7525222,False
+data/raw/extracted/raw/color/Tomato___Late_blight/36df35a3-3099-48c0-a9c4-e16c1bcb0573___RS_Late.B 6401.JPG,Tomato___Late_blight,Potato___Late_blight,0.75146854,False
+data/raw/extracted/raw/color/Potato___Early_blight/d4f3066f-adb8-401b-a27f-19a12c336ebe___RS_Early.B 8626.JPG,Potato___Early_blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.75048375,False
+data/raw/extracted/raw/color/Apple___Cedar_apple_rust/e21f859e-9fee-43ee-a1ca-722c55885ad2___FREC_C.Rust 3852.JPG,Apple___Cedar_apple_rust,Apple___Apple_scab,0.74564344,False
+data/raw/extracted/raw/color/Tomato___Tomato_mosaic_virus/67076009-be77-4b3f-8de7-bc6f13df64f4___PSU_CG 2209.JPG,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.7445484,False
+"data/raw/extracted/raw/color/Pepper,_bell___Bacterial_spot/ef02f719-ca79-481f-9429-365fa1685a80___JR_B.Spot 9056.JPG","Pepper,_bell___Bacterial_spot",Orange___Haunglongbing_(Citrus_greening),0.7415248,False
+data/raw/extracted/raw/color/Strawberry___healthy/d1f8f26c-904b-4c19-8849-bc0d79b084de___RS_HL 2179.JPG,Strawberry___healthy,Raspberry___healthy,0.7411654,False
+data/raw/extracted/raw/color/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/9f99acf9-3036-43fc-b473-20593a38ce87___FAM_L.Blight 4771.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Peach___Bacterial_spot,0.735826,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/fb6f5d31-176f-4694-9178-0732fb1efcf5___JR_HL 5868.JPG","Pepper,_bell___healthy",Soybean___healthy,0.72503734,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/72b1e87b-ab61-4b99-ae3b-3187d5197487___JR_HL 8485.JPG","Pepper,_bell___healthy",Soybean___healthy,0.7249676,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/9141ec65-e550-4f45-92e7-3c078a5f17ca___FREC_Pwd.M 0265.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.7164022,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a17a47b5-a52e-4708-ac79-f435652966d6___RS_GLSp 4478.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7160426,False
+data/raw/extracted/raw/color/Apple___Apple_scab/fd5a96b7-6623-41cc-b34c-3b940ea27286___FREC_Scab 3013.JPG,Apple___Apple_scab,Apple___Black_rot,0.7125235,False
+data/raw/extracted/raw/color/Corn_(maize)___healthy/02ab8d66-0385-43db-855a-ea5f8811ebd5___R.S_HL 7954 copy.jpg,Corn_(maize)___healthy,Soybean___healthy,0.71248436,False
+data/raw/extracted/raw/color/Potato___Late_blight/1dc41475-aa79-43f1-8648-0c8733d246ca___RS_LB 3319.JPG,Potato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.71096563,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ba32d51c-9800-4110-ad8e-df2ab422a93e___RS_GLSp 4693.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7095703,False
+data/raw/extracted/raw/color/Apple___healthy/e00be9db-9536-411d-a9f9-415387f2e605___RS_HL 7249.JPG,Apple___healthy,Blueberry___healthy,0.7078398,False
+data/raw/extracted/raw/color/Corn_(maize)___Northern_Leaf_Blight/1bc4fef1-35f3-40da-9675-8b6a986839a1___RS_NLB 3791.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7050135,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/eb5f70b3-7bc8-4b2b-b2c3-26389d0ffc2f___Com.G_TgS_FL 0044.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.7030042,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/67d60449-6625-4372-90fd-452fc9c345cf___FREC_Pwd.M 4550.JPG,Cherry_(including_sour)___Powdery_mildew,Apple___Apple_scab,0.7024159,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/d97b0635-c850-4406-b2d0-3217511b496c___JR_HL 8719.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.7020224,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/0c102dad-d31f-469b-89d1-6fe7bf93708c___JR_HL 7689.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.69835216,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/bc185bd9-5335-4fd5-b426-8c30b56feda3___UF.GRC_BS_Lab Leaf 8782.JPG,Tomato___Bacterial_spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.6976049,False
+data/raw/extracted/raw/color/Apple___Black_rot/fbe5708e-d8c5-49f2-a01b-c918e04a4338___JR_FrgE.S 2858.JPG,Apple___Black_rot,Apple___Apple_scab,0.69758856,False
+data/raw/extracted/raw/color/Raspberry___healthy/bc837901-a8c4-4dc2-991c-3a467fa234e1___Mary_HL 6385.JPG,Raspberry___healthy,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.69592804,False
+data/raw/extracted/raw/color/Tomato___Late_blight/b28716e5-d883-4e52-a8cd-514b38be258a___RS_Late.B 6349.JPG,Tomato___Late_blight,Potato___Late_blight,0.6950605,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/51d871e3-a079-4dd7-a3c6-0991ddb9b4fd___UF.GRC_YLCV_Lab 08558.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.69096625,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/ffcf0c9e-f932-4836-b160-47277fbe124c___GCREC_Bact.Sp 3776.JPG,Tomato___Bacterial_spot,Orange___Haunglongbing_(Citrus_greening),0.6837602,False
+data/raw/extracted/raw/color/Tomato___Late_blight/7aa199e5-4228-409c-84c2-8cd070af2b87___GHLB Leaf 2.1 Day 12.JPG,Tomato___Late_blight,Cherry_(including_sour)___Powdery_mildew,0.6813426,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/c696d345-948b-4d5e-8185-13ec8c2b42fa___Com.G_TgS_FL 1037.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.6736528,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/94d7b607-9ede-4e15-9afa-f031bb204d7c___Com.G_TgS_FL 0814.JPG,Tomato___Target_Spot,Tomato___Leaf_Mold,0.6715006,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/72de301a-fe75-43e7-a7d2-1ee60500b652___Com.G_TgS_FL 9939.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.67111766,False
+data/raw/extracted/raw/color/Tomato___Leaf_Mold/7de0d9b9-6d4f-4375-85c4-a64da65937d8___Crnl_L.Mold 7077.JPG,Tomato___Leaf_Mold,Apple___healthy,0.66962594,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/b2abdbf6-64fd-4aea-8bc9-2bd7c9f37b70___UF.GRC_YLCV_Lab 08434.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.6661107,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/38c3b873-fdb0-47b8-a56c-3580143b3acf___Com.G_TgS_FL 9818.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.6621152,False
+data/raw/extracted/raw/color/Tomato___Early_blight/4e8e92ba-46f4-4e49-850b-71019f6c8640___RS_Erly.B 6346.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.6612198,False
+data/raw/extracted/raw/color/Potato___healthy/799b10e8-ba67-4e08-9abe-748789572ad1___RS_HL 1881.JPG,Potato___healthy,Soybean___healthy,0.6596673,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/5aab15ae-5464-4eac-a257-a27209916e51___Com.G_TgS_FL 9699.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.65882957,False
+data/raw/extracted/raw/color/Grape___Black_rot/db9dc5f9-63ea-4427-9346-00c5e8ac4d2a___FAM_B.Rot 3623.JPG,Grape___Black_rot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.65858346,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/b70cc78f-739a-4db0-956c-5150284651bd___Keller.St_CG 1959.JPG,Tomato___Septoria_leaf_spot,Peach___Bacterial_spot,0.657887,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/8a2881b1-f331-442d-9c3b-95695b020909___JR_HL 8557.JPG","Pepper,_bell___healthy",Soybean___healthy,0.6572123,False
+data/raw/extracted/raw/color/Tomato___Early_blight/79c34498-d83f-4afd-a339-074b4dbb20bd___RS_Erly.B 8450.JPG,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.65702367,False
+"data/raw/extracted/raw/color/Pepper,_bell___Bacterial_spot/0e57b44f-bb06-43ec-8688-5a7985b461e7___JR_B.Spot 8970.JPG","Pepper,_bell___Bacterial_spot",Tomato___Late_blight,0.6562686,False
+data/raw/extracted/raw/color/Tomato___Late_blight/dd52a1b4-1d20-4417-96c9-48baac62f15b___RS_Late.B 5202.JPG,Tomato___Late_blight,Tomato___Early_blight,0.6531542,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/d0e2db4d-c243-43d7-8a00-006af99d8fb0___UF.GRC_YLCV_Lab 08567.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.6504127,False
+data/raw/extracted/raw/color/Apple___healthy/02a0f44c-9cbe-4a2e-9710-296692635ec6___RS_HL 5789.JPG,Apple___healthy,Orange___Haunglongbing_(Citrus_greening),0.6491289,False
+data/raw/extracted/raw/color/Tomato___Tomato_mosaic_virus/3f2e59c8-d048-4995-adc0-a9a758044b8d___PSU_CG 2206.JPG,Tomato___Tomato_mosaic_virus,Tomato___Spider_mites Two-spotted_spider_mite,0.64689505,False
+data/raw/extracted/raw/color/Tomato___Late_blight/c91400cf-83f0-4472-9504-3234ccecf65c___RS_Late.B 5218.JPG,Tomato___Late_blight,Potato___Late_blight,0.63616806,False
+data/raw/extracted/raw/color/Tomato___Late_blight/083bd43d-7dcb-4f3c-a0ca-6de1f468c9ef___RS_Late.B 5173.JPG,Tomato___Late_blight,Potato___Late_blight,0.6347382,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/3b50f482-3728-49e8-942a-f0b4abba2214___Com.G_TgS_FL 9798.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.63466805,False
+data/raw/extracted/raw/color/Apple___healthy/18a10d55-e00c-4bb7-9ea6-d11bf0de070e___RS_HL 7252.JPG,Apple___healthy,Soybean___healthy,0.6318025,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/3b865826-62da-496c-bb9b-5f9c88a0c2d8___UF.GRC_YLCV_Lab 08501.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.6231393,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/b61a5e27-1da3-4c61-9951-691fdceb9e81___JR_HL 8744.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.62248325,False
+data/raw/extracted/raw/color/Grape___Esca_(Black_Measles)/0efbc06a-3f10-4a56-bd7d-a8a9d0e66be2___FAM_B.Msls 1874.JPG,Grape___Esca_(Black_Measles),Grape___Black_rot,0.6213155,False
+data/raw/extracted/raw/color/Potato___Early_blight/8be5bc25-febc-4bde-bd2b-01a54d3c6e3c___RS_Early.B 8760.JPG,Potato___Early_blight,Tomato___Early_blight,0.6191395,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/987f8819-fe72-413a-bf64-9a4d07acf353___RS_GLSp 9351 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6170104,False
+data/raw/extracted/raw/color/Orange___Haunglongbing_(Citrus_greening)/748a702c-8a9b-47d9-965a-db4cedc471b1___CREC_HLB 7642.JPG,Orange___Haunglongbing_(Citrus_greening),Peach___Bacterial_spot,0.6145543,False
+data/raw/extracted/raw/color/Tomato___Late_blight/8f96e29c-d210-47a7-bdcb-e87821bb66c8___RS_Late.B 6872.JPG,Tomato___Late_blight,Tomato___Early_blight,0.6143283,False
+data/raw/extracted/raw/color/Corn_(maize)___healthy/53be8546-8213-4568-a469-31e19edd1ec4___R.S_HL 7892 copy 2.jpg,Corn_(maize)___healthy,Orange___Haunglongbing_(Citrus_greening),0.61257094,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b7e76db7-843c-4d65-be3e-d1554987b790___RS_GLSp 4418 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6055298,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/9a8a98fe-5fd4-4630-bd49-35cfd3672e8b___Com.G_TgS_FL 9706.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.60193837,False
+data/raw/extracted/raw/color/Tomato___Tomato_mosaic_virus/02cb8c4e-4542-4020-bb46-025de54d97ae___PSU_CG 2098.JPG,Tomato___Tomato_mosaic_virus,Tomato___Spider_mites Two-spotted_spider_mite,0.6017833,False
+data/raw/extracted/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/61c852b0-4a6d-4c52-a394-7dfcfc714a8a___YLCV_NREC 0080.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Spider_mites Two-spotted_spider_mite,0.60094136,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/a91408f9-9d46-4f96-b020-06690c45eaef___Com.G_TgS_FL 9824.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.6008603,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/ba1699ce-ca94-4f42-910d-c1236695c331___Com.G_TgS_FL 0844.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.5990305,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/809498be-366e-420a-9351-9d7ec1916a4e___Matt.S_CG 7731.JPG,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.5945725,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/56665469-ee3d-4a16-8891-0e1a59634ffc___GCREC_Bact.Sp 3647.JPG,Tomato___Bacterial_spot,Soybean___healthy,0.5937112,False
+data/raw/extracted/raw/color/Tomato___Late_blight/d9459215-359a-48d1-babe-be3b7b11cd9d___GHLB Leaf 2 Day 12.JPG,Tomato___Late_blight,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.59348285,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/98d0dbe1-2532-419e-9cc4-1ef0da68fb0e___RS_GLSp 4452.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5928879,False
+data/raw/extracted/raw/color/Tomato___Early_blight/b58d7a66-097f-4167-abae-92f865407d90___RS_Erly.B 7845.JPG,Tomato___Early_blight,Tomato___Target_Spot,0.592848,False
+data/raw/extracted/raw/color/Grape___Esca_(Black_Measles)/4bef5630-93d6-4fe6-b814-a2320bfee67e___FAM_B.Msls 0859.JPG,Grape___Esca_(Black_Measles),Grape___Black_rot,0.592401,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/a346d735-b67a-4838-b6b2-917e896fbd62___GCREC_Bact.Sp 2996.JPG,Tomato___Bacterial_spot,Soybean___healthy,0.5907161,False
+data/raw/extracted/raw/color/Strawberry___healthy/fb1750de-1250-4bf5-806b-ff01ce24e40f___RS_HL 4354.JPG,Strawberry___healthy,Blueberry___healthy,0.5863005,False
+data/raw/extracted/raw/color/Potato___Late_blight/89c3b470-f3e6-4a8c-90a0-edfc0ef73085___RS_LB 4543.JPG,Potato___Late_blight,Tomato___Late_blight,0.58586246,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/cfbb5e1c-2812-4467-9748-ee171462c331___RS_GLSp 4371.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5819035,False
+data/raw/extracted/raw/color/Tomato___Early_blight/023fe2d4-6e1d-40ce-99ae-85ba90f436ff___RS_Erly.B 6354.JPG,Tomato___Early_blight,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.58169365,False
+data/raw/extracted/raw/color/Tomato___Tomato_mosaic_virus/23987cfe-9866-46ce-b4ec-49ad82ede267___PSU_CG 2224.JPG,Tomato___Tomato_mosaic_virus,Tomato___Spider_mites Two-spotted_spider_mite,0.57929116,False
+data/raw/extracted/raw/color/Tomato___Late_blight/e3c902d2-2086-4025-9a8a-de26b1682cb2___RS_Late.B 5186.JPG,Tomato___Late_blight,Potato___Late_blight,0.57637036,False
+data/raw/extracted/raw/color/Orange___Haunglongbing_(Citrus_greening)/72699bb7-175a-49b5-92e0-82c7a6d42062___CREC_HLB 7619.JPG,Orange___Haunglongbing_(Citrus_greening),Peach___Bacterial_spot,0.5753471,False
+data/raw/extracted/raw/color/Apple___Black_rot/d3dab897-b9de-4ec4-a335-db2f36a64011___JR_FrgE.S 2918.JPG,Apple___Black_rot,Apple___Apple_scab,0.5718784,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/6ab630ac-c705-4aa8-82ec-1b618cc400f4___JR_HL 8257.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.5711917,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/c400f472-f08a-4924-b6bf-86d8f59e306b___Com.G_TgS_FL 9927.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.56929946,False
+data/raw/extracted/raw/color/Tomato___Late_blight/2a295211-a73b-4460-95c5-81842743518f___RS_Late.B 5116.JPG,Tomato___Late_blight,Tomato___Leaf_Mold,0.5682596,False
+data/raw/extracted/raw/color/Apple___Apple_scab/d42691a9-d8a5-43f9-b9e6-7a2cd5bc8371___FREC_Scab 3224.JPG,Apple___Apple_scab,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.56662595,False
+data/raw/extracted/raw/color/Apple___Cedar_apple_rust/a39baf45-f09c-4b1f-a382-25c8f61f49c0___FREC_C.Rust 4123.JPG,Apple___Cedar_apple_rust,Apple___Black_rot,0.5630172,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/57e15172-0ea6-4041-8891-53f47d6e0710___GCREC_Bact.Sp 3690.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5626156,False
+data/raw/extracted/raw/color/Tomato___Late_blight/c991e311-e10c-4505-a01a-3ad7c92d3e3b___RS_Late.B 7194.JPG,Tomato___Late_blight,Tomato___Early_blight,0.56174976,False
+data/raw/extracted/raw/color/Strawberry___healthy/60856065-b1f0-45bb-aa6f-e2d569990834___RS_HL 4355.JPG,Strawberry___healthy,Blueberry___healthy,0.56124496,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/ad6dbb38-c44c-40c9-a6d8-8fc1d928e5de___GCREC_Bact.Sp 3775.JPG,Tomato___Bacterial_spot,Orange___Haunglongbing_(Citrus_greening),0.5599768,False
+data/raw/extracted/raw/color/Tomato___Late_blight/16613329-813d-4d3d-9f44-e52c0ad72bb0___RS_Late.B 4980.JPG,Tomato___Late_blight,Tomato___Leaf_Mold,0.55529463,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/0e1942a4-91d7-460a-8189-1a4e693cfc84___JR_HL 8896.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.55524564,False
+data/raw/extracted/raw/color/Tomato___Early_blight/3fa32b26-e7bb-493e-b7c2-c40e3f3df380___RS_Erly.B 9546.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.55453616,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/89746044-25ed-4cea-8c29-82b26b20d8ae___JR_HL 5837.JPG","Pepper,_bell___healthy",Soybean___healthy,0.55097127,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/539a80a0-ec5a-4cb7-9f97-fb2f4bf18795___JR_HL 8344.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.54387075,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/c291223d-c9bb-4089-b8ea-c479a28c9519___JR_HL 8612.JPG","Pepper,_bell___healthy",Orange___Haunglongbing_(Citrus_greening),0.54386944,False
+data/raw/extracted/raw/color/Peach___Bacterial_spot/66fa0608-86db-4083-8bf5-b3b1c6175c0d___Rut._Bact.S 0824.JPG,Peach___Bacterial_spot,Apple___Apple_scab,0.54201233,False
+data/raw/extracted/raw/color/Blueberry___healthy/4cf8b36c-a8ee-432e-95ce-9c7ac5f70713___RS_HL 5242.JPG,Blueberry___healthy,Apple___Apple_scab,0.5398983,False
+data/raw/extracted/raw/color/Potato___Early_blight/a801f66c-b8bc-42e5-ad5b-99f68d219fa9___RS_Early.B 8552.JPG,Potato___Early_blight,Tomato___Early_blight,0.53956354,False
+data/raw/extracted/raw/color/Grape___Black_rot/30e108e7-3a95-401f-a815-11397d206839___FAM_B.Rot 0548.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.53689563,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b53702bb-dfd5-4791-a550-d691cdb8a822___RS_GLSp 4379.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5339555,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/3566fc56-22cf-4401-9dfe-5a8f0072bf04___FREC_Pwd.M 0491.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.53297275,False
+data/raw/extracted/raw/color/Apple___Black_rot/2a4cbd85-e831-4ec4-8acf-49cea51eeb5f___JR_FrgE.S 2900.JPG,Apple___Black_rot,Blueberry___healthy,0.53181386,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/9b3a9993-1572-4664-9893-2671e83e6ffe___Keller.St_CG 1796.JPG,Tomato___Septoria_leaf_spot,Peach___Bacterial_spot,0.5306207,False
+data/raw/extracted/raw/color/Tomato___Leaf_Mold/968a26f7-e05e-429f-9fed-5f9b0ec9eec6___Crnl_L.Mold 6902.JPG,Tomato___Leaf_Mold,Tomato___Spider_mites Two-spotted_spider_mite,0.52531356,False
+data/raw/extracted/raw/color/Squash___Powdery_mildew/2905360d-291e-43d1-8f36-1e1b1eb15516___UMD_Powd.M 9880.JPG,Squash___Powdery_mildew,Tomato___Bacterial_spot,0.51979625,False
+data/raw/extracted/raw/color/Corn_(maize)___Common_rust_/RS_Rust 2633.JPG,Corn_(maize)___Common_rust_,Tomato___Late_blight,0.51864547,False
+data/raw/extracted/raw/color/Tomato___Late_blight/3bfcacdf-3d19-47c4-a52e-6d884dfc5e20___RS_Late.B 6651.JPG,Tomato___Late_blight,Potato___Early_blight,0.51786107,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/346e5b39-b83e-4b5f-a02b-bc01fc230842___RS_GLSp 4311.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5174359,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/8aa16ab8-dd90-4293-a577-88006fd26365___GCREC_Bact.Sp 3712.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.51326567,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/fb09d588-5a64-4659-8240-17b978ca9e51___GCREC_Bact.Sp 3557.JPG,Tomato___Bacterial_spot,Soybean___healthy,0.51116115,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/c9ab967a-4bf7-4a19-bab0-8b5a616be23c___Com.G_TgS_FL 9914.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.5101793,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/f421d03e-750a-4423-bf6f-c1ac48795f8d___RS_GLSp 4642.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5077235,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/a97ab660-879e-4cc5-a1ff-ae98e0c794e4___FREC_Pwd.M 0488.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5061092,False
+data/raw/extracted/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/1effc5b5-4f56-4374-92c8-4acb0b506527___RS_GLSp 7314.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Esca_(Black_Measles),0.5042104,False
+data/raw/extracted/raw/color/Tomato___Late_blight/726a5ae7-e33b-4854-a872-71318ec3a493___RS_Late.B 5538.JPG,Tomato___Late_blight,Potato___Late_blight,0.50345725,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/d36baaa6-29eb-4bc6-8f05-252fdceee6fc___UF.GRC_BS_Lab Leaf 0353.JPG,Tomato___Bacterial_spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5026272,False
+data/raw/extracted/raw/color/Tomato___Late_blight/de7adfd4-221a-4564-8937-6ae593891fbd___RS_Late.B 5219.JPG,Tomato___Late_blight,Potato___Late_blight,0.5015187,False
+data/raw/extracted/raw/color/Apple___Black_rot/33f2ada7-3d14-4a85-9601-126da3eac03f___JR_FrgE.S 3022.JPG,Apple___Black_rot,Apple___Apple_scab,0.49722403,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/05991e8b-e178-450f-8da9-d7c10bd2cda9___Com.G_TgS_FL 9731.JPG,Tomato___Target_Spot,Tomato___Septoria_leaf_spot,0.49531364,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/ee475461-4920-4243-bacd-7a2aa297c80e___JR_HL 7611.JPG","Pepper,_bell___healthy",Soybean___healthy,0.49382952,False
+data/raw/extracted/raw/color/Tomato___Late_blight/24c41335-1ad7-4b68-9756-577ed8cf3525___GHLB2 Leaf 144.1.JPG,Tomato___Late_blight,Cherry_(including_sour)___Powdery_mildew,0.49323827,False
+data/raw/extracted/raw/color/Apple___Apple_scab/8d2bd2f9-2c65-43f7-95f7-22f7f404ba13___FREC_Scab 3232.JPG,Apple___Apple_scab,Apple___healthy,0.49073768,False
+data/raw/extracted/raw/color/Potato___Late_blight/b64e4518-147a-4a75-9f9b-33db8902aa12___RS_LB 3202.JPG,Potato___Late_blight,Tomato___Late_blight,0.4874375,False
+data/raw/extracted/raw/color/Apple___healthy/78e648c6-a360-4fa8-b8ab-1225b164b7fd___RS_HL 7243.JPG,Apple___healthy,Blueberry___healthy,0.48591903,False
+data/raw/extracted/raw/color/Tomato___Early_blight/8b7b2dbe-cb3d-4ab1-a487-7c7d5553b796___RS_Erly.B 7448.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.48166597,False
+data/raw/extracted/raw/color/Blueberry___healthy/92077618-89d9-403c-8e01-410ec8d22c22___RS_HL 0575.JPG,Blueberry___healthy,Corn_(maize)___Common_rust_,0.4799651,False
+data/raw/extracted/raw/color/Apple___healthy/13866bf5-0193-41b4-8e26-cb09d35e8697___RS_HL 5945.JPG,Apple___healthy,Soybean___healthy,0.47940624,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/1f11a23b-8dd3-4fc8-82cf-235cfcdaf5b2___Matt.S_CG 2783.JPG,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.47582984,False
+data/raw/extracted/raw/color/Apple___Black_rot/4fd1092b-5d44-420c-9ea1-b10dc775ecb9___JR_FrgE.S 2903.JPG,Apple___Black_rot,Blueberry___healthy,0.47514558,False
+data/raw/extracted/raw/color/Tomato___Tomato_mosaic_virus/7b505f19-468f-49f1-be42-662529f6787a___PSU_CG 2166.JPG,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.4732237,False
+data/raw/extracted/raw/color/Potato___Late_blight/65bab626-51a1-4d16-ab9c-ddd25f4e2e33___RS_LB 4927.JPG,Potato___Late_blight,Tomato___Late_blight,0.47026566,False
+data/raw/extracted/raw/color/Apple___healthy/5fc41ba8-baf5-47ce-b6e5-3741dd3b154f___RS_HL 5965.JPG,Apple___healthy,Soybean___healthy,0.46783793,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/9aa2ced4-eedc-4e3e-97a2-d093a89530b3___JR_HL 5885.JPG","Pepper,_bell___healthy",Soybean___healthy,0.46729964,False
+data/raw/extracted/raw/color/Potato___Late_blight/7050bb1d-af0d-47c4-8f35-23b9561b8024___RS_LB 3313.JPG,Potato___Late_blight,Soybean___healthy,0.46606934,False
+data/raw/extracted/raw/color/Apple___Cedar_apple_rust/af89cf7a-446b-4a39-b454-99a611c10ed2___FREC_C.Rust 3862.JPG,Apple___Cedar_apple_rust,Apple___Apple_scab,0.46466014,False
+data/raw/extracted/raw/color/Blueberry___healthy/67ce2dd3-b5f2-4517-a2ce-2066706b19d4___RS_HL 0382.JPG,Blueberry___healthy,Tomato___Late_blight,0.46435764,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/ded136b7-be9e-4aad-9150-5318d6002a59___JR_HL 5856.JPG","Pepper,_bell___healthy",Orange___Haunglongbing_(Citrus_greening),0.46050507,False
+data/raw/extracted/raw/color/Potato___Late_blight/4a5c555b-3f00-4553-b6a4-3be268969d7f___RS_LB 4323.JPG,Potato___Late_blight,Tomato___Late_blight,0.45872498,False
+data/raw/extracted/raw/color/Tomato___Early_blight/95f5cf16-3e2d-4b96-9f3d-732cf1c60d6e___RS_Erly.B 7564.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.45853436,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/338ebacf-1cf2-48e7-a69a-708b37f4210b___JR_HL 8821.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.45473626,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/c14f2bd5-69dd-4436-a0cf-d56204da178c___Com.G_TgS_FL 9667.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.4504235,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/8fe7c34f-567b-444b-9cfa-70a1c797bd47___Com.G_TgS_FL 9917.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.44722188,False
+"data/raw/extracted/raw/color/Pepper,_bell___Bacterial_spot/4c2444b0-9bf1-4672-a118-dbde778fdab0___JR_B.Spot 8937.JPG","Pepper,_bell___Bacterial_spot",Cherry_(including_sour)___healthy,0.44654322,False
+data/raw/extracted/raw/color/Potato___healthy/5a3fc4bb-a78c-4276-8934-f0b037ffb860___RS_HL 5412.JPG,Potato___healthy,Tomato___Spider_mites Two-spotted_spider_mite,0.44036117,False
+data/raw/extracted/raw/color/Tomato___Target_Spot/fef53f75-6350-4320-b510-5e11e21becab___Com.G_TgS_FL 0692.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.43154907,False
+data/raw/extracted/raw/color/Tomato___Early_blight/07324d80-17c5-4541-9702-62e9c744ac07___RS_Erly.B 7455.JPG,Tomato___Early_blight,Grape___Black_rot,0.42780873,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/b6220cf3-e18d-4303-a7ed-cf60570bed93___JR_HL 5814.JPG","Pepper,_bell___healthy",Soybean___healthy,0.42099097,False
+data/raw/extracted/raw/color/Tomato___Early_blight/bb843f3f-a4cd-4a42-94ff-152199d78895___RS_Erly.B 7381.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.41981956,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/3da1608f-81b2-4531-9079-2c2fbe1ab7e0___GCREC_Bact.Sp 3633.JPG,Tomato___Bacterial_spot,Tomato___Target_Spot,0.41857943,False
+data/raw/extracted/raw/color/Tomato___Early_blight/3d9a4538-4797-45fe-8cff-104237e19368___RS_Erly.B 7729.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.41811737,False
+data/raw/extracted/raw/color/Tomato___Early_blight/748ed7a9-9044-49d2-943d-8c82a1763c55___RS_Erly.B 8230.JPG,Tomato___Early_blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.41399634,False
+data/raw/extracted/raw/color/Apple___Black_rot/52a259e0-e323-4655-84e5-4588cb1c8ed6___JR_FrgE.S 2758.JPG,Apple___Black_rot,Apple___Apple_scab,0.40404096,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/2f070e21-3a24-435f-9122-10fb62f44c16___JR_HL 5824.JPG","Pepper,_bell___healthy",Soybean___healthy,0.40314677,False
+data/raw/extracted/raw/color/Tomato___Septoria_leaf_spot/9604c3d8-1ccd-4aea-8e31-b90ad17bdae1___JR_Sept.L.S 8406.JPG,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.39883113,False
+data/raw/extracted/raw/color/Tomato___Early_blight/73cf82cf-a099-4243-a7a6-b06c79eedb65___RS_Erly.B 7412.JPG,Tomato___Early_blight,Tomato___Target_Spot,0.39502788,False
+"data/raw/extracted/raw/color/Pepper,_bell___Bacterial_spot/895a07dd-367e-4e79-8730-27bec5d951e9___JR_B.Spot 3259.JPG","Pepper,_bell___Bacterial_spot",Tomato___Septoria_leaf_spot,0.38501856,False
+data/raw/extracted/raw/color/Cherry_(including_sour)___Powdery_mildew/4c756b73-5e7d-40ec-9b36-1866c49f2e43___FREC_Pwd.M 5156.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Target_Spot,0.3840769,False
+data/raw/extracted/raw/color/Tomato___Late_blight/460e4daf-39e2-48d0-9a85-52442fc36e14___RS_Late.B 6688.JPG,Tomato___Late_blight,Potato___Early_blight,0.3776458,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/cb09bcdb-3a22-41f5-abce-ec92d151752f___JR_HL 8778.JPG","Pepper,_bell___healthy",Cherry_(including_sour)___healthy,0.37429965,False
+"data/raw/extracted/raw/color/Pepper,_bell___healthy/3d9886b0-d3cc-42d2-a41a-ec934b971bc9___JR_HL 8775.JPG","Pepper,_bell___healthy",Blueberry___healthy,0.36381075,False
+data/raw/extracted/raw/color/Tomato___Early_blight/8f6562ec-69b1-4d97-85be-844034c98c4d___RS_Erly.B 7569.JPG,Tomato___Early_blight,Tomato___Leaf_Mold,0.32294458,False
+data/raw/extracted/raw/color/Tomato___Early_blight/99cfe9bb-77a1-4bd6-9c48-58fffac2a133___RS_Erly.B 7387.JPG,Tomato___Early_blight,Potato___Late_blight,0.31597373,False
+data/raw/extracted/raw/color/Tomato___Late_blight/16984239-2e67-407e-b600-4a3666500534___RS_Late.B 5182.JPG,Tomato___Late_blight,Tomato___Early_blight,0.2870278,False
+data/raw/extracted/raw/color/Apple___Cedar_apple_rust/3dde7bc6-90e6-4057-a1e7-c2580ccf03a2___FREC_C.Rust 0092.JPG,Apple___Cedar_apple_rust,Apple___Apple_scab,0.28426147,False
+data/raw/extracted/raw/color/Tomato___Bacterial_spot/ffb47323-2c7d-48ea-9c39-25a97e37d548___GCREC_Bact.Sp 3614.JPG,Tomato___Bacterial_spot,Tomato___Target_Spot,0.2662271,False
