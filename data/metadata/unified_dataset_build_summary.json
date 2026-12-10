@@ -1,0 +1,30 @@
+{
+    "source_record_counts": {
+        "PlantVillage": 54284,
+        "PlantWild": 18542,
+        "PlantDoc": 2555
+    },
+    "total_source_records": 75381,
+    "records_with_valid_hash": 75381,
+    "records_without_valid_hash_or_file": 0,
+    "existing_hashes_reused": 911,
+    "new_hashes_calculated": 20186,
+    "missing_image_files": 0,
+    "unique_hash_groups": 74906,
+    "eligible_unique_images": 64867,
+    "excluded_unique_images": 10039,
+    "cross_dataset_groups": 108,
+    "cross_split_groups": 203,
+    "decision_counts": {
+        "eligible": 64867,
+        "excluded_ineligible_label": 8581,
+        "quarantine_mapping_review": 1151,
+        "quarantine_label_conflict": 307
+    },
+    "eligible_by_split": {
+        "train": 45460,
+        "test": 10132,
+        "validation": 9275
+    },
+    "eligible_class_count": 76
+}

@@ -1,0 +1,139 @@
+{
+    "total_images": 64867,
+    "num_classes": 76,
+    "train_images": 45460,
+    "validation_images": 9275,
+    "test_images": 10132,
+    "minimum_train_images": 32,
+    "maximum_train_images": 4022,
+    "median_train_images": 228.5,
+    "mean_train_images": 598.1578947368421,
+    "imbalance_ratio_max_to_min": 125.69,
+    "classes_below_50_train_images": 3,
+    "classes_below_100_train_images": 23,
+    "classes_above_1000_train_images": 14,
+    "smallest_classes": [
+        {
+            "class_name": "celery__anthracnose__plantwild",
+            "train": 32,
+            "validation": 4,
+            "test": 8
+        },
+        {
+            "class_name": "celery__early_blight__plantwild",
+            "train": 34,
+            "validation": 4,
+            "test": 11
+        },
+        {
+            "class_name": "broccoli__downy_mildew__plantwild",
+            "train": 43,
+            "validation": 5,
+            "test": 13
+        },
+        {
+            "class_name": "cauliflower__alternaria_leaf_spot__plantwild",
+            "train": 52,
+            "validation": 8,
+            "test": 15
+        },
+        {
+            "class_name": "carrot__cavity_spot__plantwild",
+            "train": 53,
+            "validation": 7,
+            "test": 14
+        },
+        {
+            "class_name": "eggplant__cercospora_leaf_spot__plantwild",
+            "train": 53,
+            "validation": 8,
+            "test": 15
+        },
+        {
+            "class_name": "plum__pocket_disease__plantwild",
+            "train": 53,
+            "validation": 7,
+            "test": 15
+        },
+        {
+            "class_name": "ginger__sheath_blight__plantwild",
+            "train": 54,
+            "validation": 8,
+            "test": 14
+        },
+        {
+            "class_name": "ginger__leaf_spot__plantwild",
+            "train": 55,
+            "validation": 7,
+            "test": 15
+        },
+        {
+            "class_name": "basil__downy_mildew__plantwild",
+            "train": 59,
+            "validation": 8,
+            "test": 17
+        }
+    ],
+    "largest_classes": [
+        {
+            "class_name": "citrus__citrus_greening",
+            "train": 4022,
+            "validation": 849,
+            "test": 873
+        },
+        {
+            "class_name": "tomato__yellow_leaf_curl_virus",
+            "train": 3860,
+            "validation": 819,
+            "test": 836
+        },
+        {
+            "class_name": "soybean__healthy",
+            "train": 3563,
+            "validation": 763,
+            "test": 764
+        },
+        {
+            "class_name": "tomato__bacterial_spot",
+            "train": 1744,
+            "validation": 363,
+            "test": 380
+        },
+        {
+            "class_name": "peach__bacterial_spot__plantvillage",
+            "train": 1608,
+            "validation": 345,
+            "test": 344
+        },
+        {
+            "class_name": "tomato__late_blight",
+            "train": 1604,
+            "validation": 331,
+            "test": 347
+        },
+        {
+            "class_name": "squash__powdery_mildew",
+            "train": 1561,
+            "validation": 326,
+            "test": 335
+        },
+        {
+            "class_name": "tomato__septoria_leaf_spot",
+            "train": 1474,
+            "validation": 313,
+            "test": 316
+        },
+        {
+            "class_name": "tomato__spider_mites_two_spotted_spider_mite__plantvillage",
+            "train": 1173,
+            "validation": 252,
+            "test": 251
+        },
+        {
+            "class_name": "apple__healthy",
+            "train": 1147,
+            "validation": 246,
+            "test": 245
+        }
+    ]
+}

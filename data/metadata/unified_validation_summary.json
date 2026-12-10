@@ -1,0 +1,22 @@
+{
+    "source_records": 75381,
+    "unique_hash_groups": 74906,
+    "eligible_images": 64867,
+    "excluded_images": 10039,
+    "invalid_records": 0,
+    "missing_source_files": 0,
+    "missing_candidate_files": 0,
+    "unique_eligible_hashes": true,
+    "unique_candidate_hashes": true,
+    "eligible_class_count": 76,
+    "classes_without_train": 0,
+    "classes_without_validation": 0,
+    "classes_without_test": 0,
+    "classes_with_less_than_10_test_images": 1,
+    "split_counts": {
+        "train": 45460,
+        "validation": 9275,
+        "test": 10132
+    },
+    "all_checks_passed": true
+}

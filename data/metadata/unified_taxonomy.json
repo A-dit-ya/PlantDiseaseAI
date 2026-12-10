@@ -1,0 +1,2725 @@
+{
+  "taxonomy_version": "1.0",
+  "project": "PlantDiseaseAI",
+  "policy": {
+    "generic_leaf_classes": "Map to crop-specific unknown_or_unspecified; never infer healthy; exclude from supervised disease/healthy classifier targets until reviewed.",
+    "uncertain_label_equivalence": "Keep separate and mark review_required; do not merge with a specific disease based on wording alone.",
+    "unverified_disease_classes": "Keep source-specific unless an explicit reviewed alias rule exists.",
+    "original_labels": "Preserved in source_class_mapping.csv and source_classes in this file."
+  },
+  "summary": {
+    "source_class_count": 154,
+    "source_class_count_by_dataset": {
+      "PlantVillage": 38,
+      "PlantDoc": 27,
+      "PlantWild": 89
+    },
+    "canonical_class_count": 111,
+    "confirmed_alias_class_count": 18,
+    "review_required_class_count": 5,
+    "unknown_or_unspecified_class_count": 30,
+    "training_eligible_class_count": 76
+  },
+  "classes": [
+    {
+      "canonical_class": "apple__apple_scab",
+      "crop": "apple",
+      "condition": "disease_or_pest",
+      "disease": "apple_scab",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 0,
+          "label": "Apple___Apple_scab"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 0,
+          "label": "Apple Scab Leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 4,
+          "label": "apple scab"
+        }
+      ],
+      "notes": [
+        "Same named apple disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "apple__black_rot",
+      "crop": "apple",
+      "condition": "disease_or_pest",
+      "disease": "black_rot",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 1,
+          "label": "Apple___Black_rot"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 0,
+          "label": "apple black rot"
+        }
+      ],
+      "notes": [
+        "Same named apple disease in PlantVillage and PlantWild."
+      ]
+    },
+    {
+      "canonical_class": "apple__cedar_apple_rust__plantvillage",
+      "crop": "apple",
+      "condition": "disease_or_pest",
+      "disease": "cedar_apple_rust",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 2,
+          "label": "Apple___Cedar_apple_rust"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "apple__healthy",
+      "crop": "apple",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 3,
+          "label": "Apple___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "apple__mosaic_virus__plantwild",
+      "crop": "apple",
+      "condition": "disease_or_pest",
+      "disease": "mosaic_virus",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 2,
+          "label": "apple mosaic virus"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "apple__rust_unspecified_review",
+      "crop": "apple",
+      "condition": "disease_or_pest",
+      "disease": "rust_unspecified",
+      "mapping_status": "review_required",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 2,
+          "label": "Apple rust leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 3,
+          "label": "apple rust"
+        }
+      ],
+      "notes": [
+        "Rust is named but the specific apple rust is not; do not merge with cedar apple rust."
+      ]
+    },
+    {
+      "canonical_class": "apple__unknown_or_unspecified",
+      "crop": "apple",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 1,
+          "label": "Apple leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 1,
+          "label": "apple leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "banana__panama_disease__plantwild",
+      "crop": "banana",
+      "condition": "disease_or_pest",
+      "disease": "panama_disease",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 6,
+          "label": "banana panama disease"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "banana__unknown_or_unspecified",
+      "crop": "banana",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 5,
+          "label": "banana leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "basil__downy_mildew__plantwild",
+      "crop": "basil",
+      "condition": "disease_or_pest",
+      "disease": "downy_mildew",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 7,
+          "label": "basil downy mildew"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "basil__unknown_or_unspecified",
+      "crop": "basil",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 8,
+          "label": "basil leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "bean__halo_blight__plantwild",
+      "crop": "bean",
+      "condition": "disease_or_pest",
+      "disease": "halo_blight",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 9,
+          "label": "bean halo blight"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "bean__mosaic_virus__plantwild",
+      "crop": "bean",
+      "condition": "disease_or_pest",
+      "disease": "mosaic_virus",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 11,
+          "label": "bean mosaic virus"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "bean__rust__plantwild",
+      "crop": "bean",
+      "condition": "disease_or_pest",
+      "disease": "rust",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 12,
+          "label": "bean rust"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "bean__unknown_or_unspecified",
+      "crop": "bean",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 10,
+          "label": "bean leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "bell_pepper__bacterial_spot__plantvillage",
+      "crop": "bell_pepper",
+      "condition": "disease_or_pest",
+      "disease": "bacterial_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 18,
+          "label": "Pepper,_bell___Bacterial_spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "bell_pepper__healthy",
+      "crop": "bell_pepper",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 19,
+          "label": "Pepper,_bell___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "bell_pepper__leaf_spot_unspecified_review",
+      "crop": "bell_pepper",
+      "condition": "disease_or_pest",
+      "disease": "leaf_spot_unspecified",
+      "mapping_status": "review_required",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 4,
+          "label": "Bell_pepper leaf spot"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 14,
+          "label": "bell pepper leaf spot"
+        }
+      ],
+      "notes": [
+        "Leaf spot is named, but bacterial spot is not established by the label."
+      ]
+    },
+    {
+      "canonical_class": "bell_pepper__unknown_or_unspecified",
+      "crop": "bell_pepper",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 3,
+          "label": "Bell_pepper leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 13,
+          "label": "bell pepper leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "blueberry__healthy",
+      "crop": "blueberry",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 4,
+          "label": "Blueberry___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "blueberry__rust__plantwild",
+      "crop": "blueberry",
+      "condition": "disease_or_pest",
+      "disease": "rust",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 16,
+          "label": "blueberry rust"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "blueberry__unknown_or_unspecified",
+      "crop": "blueberry",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 5,
+          "label": "Blueberry leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 15,
+          "label": "blueberry leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "broccoli__downy_mildew__plantwild",
+      "crop": "broccoli",
+      "condition": "disease_or_pest",
+      "disease": "downy_mildew",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 17,
+          "label": "broccoli downy mildew"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "broccoli__unknown_or_unspecified",
+      "crop": "broccoli",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 18,
+          "label": "broccoli leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "cabbage__alternaria_leaf_spot__plantwild",
+      "crop": "cabbage",
+      "condition": "disease_or_pest",
+      "disease": "alternaria_leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 19,
+          "label": "cabbage alternaria leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cabbage__unknown_or_unspecified",
+      "crop": "cabbage",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 20,
+          "label": "cabbage leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "carrot__cavity_spot__plantwild",
+      "crop": "carrot",
+      "condition": "disease_or_pest",
+      "disease": "cavity_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 21,
+          "label": "carrot cavity spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cauliflower__alternaria_leaf_spot__plantwild",
+      "crop": "cauliflower",
+      "condition": "disease_or_pest",
+      "disease": "alternaria_leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 22,
+          "label": "cauliflower alternaria leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cauliflower__unknown_or_unspecified",
+      "crop": "cauliflower",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 23,
+          "label": "cauliflower leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "celery__anthracnose__plantwild",
+      "crop": "celery",
+      "condition": "disease_or_pest",
+      "disease": "anthracnose",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 24,
+          "label": "celery anthracnose"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "celery__early_blight__plantwild",
+      "crop": "celery",
+      "condition": "disease_or_pest",
+      "disease": "early_blight",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 25,
+          "label": "celery early blight"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "celery__unknown_or_unspecified",
+      "crop": "celery",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 26,
+          "label": "celery leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "cherry__healthy",
+      "crop": "cherry",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 6,
+          "label": "Cherry_(including_sour)___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "cherry__leaf_spot__plantwild",
+      "crop": "cherry",
+      "condition": "disease_or_pest",
+      "disease": "leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 28,
+          "label": "cherry leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cherry__powdery_mildew",
+      "crop": "cherry",
+      "condition": "disease_or_pest",
+      "disease": "powdery_mildew",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 5,
+          "label": "Cherry_(including_sour)___Powdery_mildew"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 29,
+          "label": "cherry powdery mildew"
+        }
+      ],
+      "notes": [
+        "Same named cherry disease in PlantVillage and PlantWild."
+      ]
+    },
+    {
+      "canonical_class": "cherry__unknown_or_unspecified",
+      "crop": "cherry",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 6,
+          "label": "Cherry leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 27,
+          "label": "cherry leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "citrus__canker__plantwild",
+      "crop": "citrus",
+      "condition": "disease_or_pest",
+      "disease": "canker",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 30,
+          "label": "citrus canker"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "citrus__citrus_greening",
+      "crop": "citrus",
+      "condition": "disease_or_pest",
+      "disease": "citrus_greening",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 15,
+          "label": "Orange___Haunglongbing_(Citrus_greening)"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 31,
+          "label": "citrus greening disease"
+        }
+      ],
+      "notes": [
+        "PlantVillage names Huanglongbing/citrus greening; PlantWild says citrus greening. Orange is normalized to the broader citrus crop group."
+      ]
+    },
+    {
+      "canonical_class": "coffee__leaf_rust__plantwild",
+      "crop": "coffee",
+      "condition": "disease_or_pest",
+      "disease": "leaf_rust",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 33,
+          "label": "coffee leaf rust"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "coffee__unknown_or_unspecified",
+      "crop": "coffee",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 32,
+          "label": "coffee leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "corn__common_rust__plantvillage",
+      "crop": "corn",
+      "condition": "disease_or_pest",
+      "disease": "common_rust",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 8,
+          "label": "Corn_(maize)___Common_rust_"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "corn__gray_leaf_spot",
+      "crop": "corn",
+      "condition": "disease_or_pest",
+      "disease": "gray_leaf_spot",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 7,
+          "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 7,
+          "label": "Corn Gray leaf spot"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 34,
+          "label": "corn gray leaf spot"
+        }
+      ],
+      "notes": [
+        "The source labels explicitly identify gray leaf spot."
+      ]
+    },
+    {
+      "canonical_class": "corn__healthy",
+      "crop": "corn",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 10,
+          "label": "Corn_(maize)___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "corn__leaf_blight_unspecified_review",
+      "crop": "corn",
+      "condition": "disease_or_pest",
+      "disease": "leaf_blight_unspecified",
+      "mapping_status": "review_required",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 8,
+          "label": "Corn leaf blight"
+        }
+      ],
+      "notes": [
+        "The label does not specify northern leaf blight or another exact blight."
+      ]
+    },
+    {
+      "canonical_class": "corn__northern_leaf_blight",
+      "crop": "corn",
+      "condition": "disease_or_pest",
+      "disease": "northern_leaf_blight",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 9,
+          "label": "Corn_(maize)___Northern_Leaf_Blight"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 36,
+          "label": "corn northern leaf blight"
+        }
+      ],
+      "notes": [
+        "Same named corn disease in PlantVillage and PlantWild."
+      ]
+    },
+    {
+      "canonical_class": "corn__rust_unspecified_review",
+      "crop": "corn",
+      "condition": "disease_or_pest",
+      "disease": "rust_unspecified",
+      "mapping_status": "review_required",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 9,
+          "label": "Corn rust leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 37,
+          "label": "corn rust"
+        }
+      ],
+      "notes": [
+        "Rust is named but not explicitly identified as common rust; do not merge with PlantVillage common rust."
+      ]
+    },
+    {
+      "canonical_class": "corn__smut__plantwild",
+      "crop": "corn",
+      "condition": "disease_or_pest",
+      "disease": "smut",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 38,
+          "label": "corn smut"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "corn__unknown_or_unspecified",
+      "crop": "corn",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 35,
+          "label": "corn leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "cucumber__angular_leaf_spot__plantwild",
+      "crop": "cucumber",
+      "condition": "disease_or_pest",
+      "disease": "angular_leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 39,
+          "label": "cucumber angular leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cucumber__bacterial_wilt__plantwild",
+      "crop": "cucumber",
+      "condition": "disease_or_pest",
+      "disease": "bacterial_wilt",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 40,
+          "label": "cucumber bacterial wilt"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cucumber__powdery_mildew__plantwild",
+      "crop": "cucumber",
+      "condition": "disease_or_pest",
+      "disease": "powdery_mildew",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 42,
+          "label": "cucumber powdery mildew"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "cucumber__unknown_or_unspecified",
+      "crop": "cucumber",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 41,
+          "label": "cucumber leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "eggplant__cercospora_leaf_spot__plantwild",
+      "crop": "eggplant",
+      "condition": "disease_or_pest",
+      "disease": "cercospora_leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 43,
+          "label": "eggplant cercospora leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "eggplant__unknown_or_unspecified",
+      "crop": "eggplant",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 44,
+          "label": "eggplant leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "garlic__leaf_blight__plantwild",
+      "crop": "garlic",
+      "condition": "disease_or_pest",
+      "disease": "leaf_blight",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 46,
+          "label": "garlic leaf blight"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "garlic__rust__plantwild",
+      "crop": "garlic",
+      "condition": "disease_or_pest",
+      "disease": "rust",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 47,
+          "label": "garlic rust"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "garlic__unknown_or_unspecified",
+      "crop": "garlic",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 45,
+          "label": "garlic leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "ginger__leaf_spot__plantwild",
+      "crop": "ginger",
+      "condition": "disease_or_pest",
+      "disease": "leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 49,
+          "label": "ginger leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "ginger__sheath_blight__plantwild",
+      "crop": "ginger",
+      "condition": "disease_or_pest",
+      "disease": "sheath_blight",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 50,
+          "label": "ginger sheath blight"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "ginger__unknown_or_unspecified",
+      "crop": "ginger",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 48,
+          "label": "ginger leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "grape__black_rot",
+      "crop": "grape",
+      "condition": "disease_or_pest",
+      "disease": "black_rot",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 11,
+          "label": "Grape___Black_rot"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 26,
+          "label": "grape leaf black rot"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 51,
+          "label": "grape black rot"
+        }
+      ],
+      "notes": [
+        "Same named grape disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "grape__downy_mildew__plantwild",
+      "crop": "grape",
+      "condition": "disease_or_pest",
+      "disease": "downy_mildew",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 52,
+          "label": "grape downy mildew"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "grape__esca_black_measles__plantvillage",
+      "crop": "grape",
+      "condition": "disease_or_pest",
+      "disease": "esca_black_measles",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 12,
+          "label": "Grape___Esca_(Black_Measles)"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "grape__healthy",
+      "crop": "grape",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 14,
+          "label": "Grape___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "grape__leaf_blight_isariopsis_leaf_spot__plantvillage",
+      "crop": "grape",
+      "condition": "disease_or_pest",
+      "disease": "leaf_blight_isariopsis_leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 13,
+          "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "grape__leaf_spot__plantwild",
+      "crop": "grape",
+      "condition": "disease_or_pest",
+      "disease": "leaf_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 54,
+          "label": "grape leaf spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "grape__leafroll_disease__plantwild",
+      "crop": "grape",
+      "condition": "disease_or_pest",
+      "disease": "leafroll_disease",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 55,
+          "label": "grapevine leafroll disease"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "grape__unknown_or_unspecified",
+      "crop": "grape",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 25,
+          "label": "grape leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 53,
+          "label": "grape leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "lettuce__downy_mildew__plantwild",
+      "crop": "lettuce",
+      "condition": "disease_or_pest",
+      "disease": "downy_mildew",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 56,
+          "label": "lettuce downy mildew"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "lettuce__mosaic_virus__plantwild",
+      "crop": "lettuce",
+      "condition": "disease_or_pest",
+      "disease": "mosaic_virus",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 58,
+          "label": "lettuce mosaic virus"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "lettuce__unknown_or_unspecified",
+      "crop": "lettuce",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 57,
+          "label": "lettuce leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "maple__tar_spot__plantwild",
+      "crop": "maple",
+      "condition": "disease_or_pest",
+      "disease": "tar_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 60,
+          "label": "maple tar spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "maple__unknown_or_unspecified",
+      "crop": "maple",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 59,
+          "label": "maple leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "peach__bacterial_spot__plantvillage",
+      "crop": "peach",
+      "condition": "disease_or_pest",
+      "disease": "bacterial_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 16,
+          "label": "Peach___Bacterial_spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "peach__healthy",
+      "crop": "peach",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 17,
+          "label": "Peach___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "peach__leaf_curl__plantwild",
+      "crop": "peach",
+      "condition": "disease_or_pest",
+      "disease": "leaf_curl",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 62,
+          "label": "peach leaf curl"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "peach__unknown_or_unspecified",
+      "crop": "peach",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 10,
+          "label": "Peach leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 61,
+          "label": "peach leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "plum__pocket_disease__plantwild",
+      "crop": "plum",
+      "condition": "disease_or_pest",
+      "disease": "pocket_disease",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 64,
+          "label": "plum pocket disease"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "plum__unknown_or_unspecified",
+      "crop": "plum",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 63,
+          "label": "plum leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "potato__early_blight",
+      "crop": "potato",
+      "condition": "disease_or_pest",
+      "disease": "early_blight",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 20,
+          "label": "Potato___Early_blight"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 11,
+          "label": "Potato leaf early blight"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 65,
+          "label": "potato early blight"
+        }
+      ],
+      "notes": [
+        "Same named potato disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "potato__healthy",
+      "crop": "potato",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 22,
+          "label": "Potato___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "potato__late_blight",
+      "crop": "potato",
+      "condition": "disease_or_pest",
+      "disease": "late_blight",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 21,
+          "label": "Potato___Late_blight"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 12,
+          "label": "Potato leaf late blight"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 66,
+          "label": "potato late blight"
+        }
+      ],
+      "notes": [
+        "Same named potato disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "potato__unknown_or_unspecified",
+      "crop": "potato",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 67,
+          "label": "potato leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "raspberry__healthy",
+      "crop": "raspberry",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 23,
+          "label": "Raspberry___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "raspberry__unknown_or_unspecified",
+      "crop": "raspberry",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 13,
+          "label": "Raspberry leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 68,
+          "label": "raspberry leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "rice__blast__plantwild",
+      "crop": "rice",
+      "condition": "disease_or_pest",
+      "disease": "blast",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 69,
+          "label": "rice blast"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "rice__sheath_blight__plantwild",
+      "crop": "rice",
+      "condition": "disease_or_pest",
+      "disease": "sheath_blight",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 71,
+          "label": "rice sheath blight"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "rice__unknown_or_unspecified",
+      "crop": "rice",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 70,
+          "label": "rice leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "soybean__healthy",
+      "crop": "soybean",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 24,
+          "label": "Soybean___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "soybean__unknown_or_unspecified",
+      "crop": "soybean",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 14,
+          "label": "Soyabean leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 72,
+          "label": "soybean leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "squash__powdery_mildew",
+      "crop": "squash",
+      "condition": "disease_or_pest",
+      "disease": "powdery_mildew",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 25,
+          "label": "Squash___Powdery_mildew"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 15,
+          "label": "Squash Powdery mildew leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 74,
+          "label": "squash powdery mildew"
+        }
+      ],
+      "notes": [
+        "Same named squash disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "squash__unknown_or_unspecified",
+      "crop": "squash",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 73,
+          "label": "squash leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "strawberry__anthracnose__plantwild",
+      "crop": "strawberry",
+      "condition": "disease_or_pest",
+      "disease": "anthracnose",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 75,
+          "label": "strawberry anthracnose"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "strawberry__healthy",
+      "crop": "strawberry",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 27,
+          "label": "Strawberry___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "strawberry__leaf_scorch",
+      "crop": "strawberry",
+      "condition": "disease_or_pest",
+      "disease": "leaf_scorch",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 26,
+          "label": "Strawberry___Leaf_scorch"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 77,
+          "label": "strawberry leaf scorch"
+        }
+      ],
+      "notes": [
+        "Same named strawberry disease in PlantVillage and PlantWild."
+      ]
+    },
+    {
+      "canonical_class": "strawberry__unknown_or_unspecified",
+      "crop": "strawberry",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 16,
+          "label": "Strawberry leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 76,
+          "label": "strawberry leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "tobacco__mosaic_virus__plantwild",
+      "crop": "tobacco",
+      "condition": "disease_or_pest",
+      "disease": "mosaic_virus",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 79,
+          "label": "tobacco mosaic virus"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "tobacco__unknown_or_unspecified",
+      "crop": "tobacco",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 78,
+          "label": "tobacco leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "tomato__bacterial_spot",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "bacterial_spot",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 28,
+          "label": "Tomato___Bacterial_spot"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 20,
+          "label": "Tomato leaf bacterial spot"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 80,
+          "label": "tomato bacterial leaf spot"
+        }
+      ],
+      "notes": [
+        "All three source labels explicitly identify tomato bacterial spot."
+      ]
+    },
+    {
+      "canonical_class": "tomato__early_blight",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "early_blight",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 29,
+          "label": "Tomato___Early_blight"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 17,
+          "label": "Tomato Early blight leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 81,
+          "label": "tomato early blight"
+        }
+      ],
+      "notes": [
+        "Same named tomato disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "tomato__healthy",
+      "crop": "tomato",
+      "condition": "healthy",
+      "disease": "",
+      "mapping_status": "healthy_label",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 37,
+          "label": "Tomato___healthy"
+        }
+      ],
+      "notes": [
+        "Source label explicitly says healthy."
+      ]
+    },
+    {
+      "canonical_class": "tomato__late_blight",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "late_blight",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 30,
+          "label": "Tomato___Late_blight"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 21,
+          "label": "Tomato leaf late blight"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 82,
+          "label": "tomato late blight"
+        }
+      ],
+      "notes": [
+        "Same named tomato disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "tomato__leaf_mold",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "leaf_mold",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 31,
+          "label": "Tomato___Leaf_Mold"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 24,
+          "label": "Tomato mold leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 84,
+          "label": "tomato leaf mold"
+        }
+      ],
+      "notes": [
+        "The source labels identify tomato leaf mold/mold."
+      ]
+    },
+    {
+      "canonical_class": "tomato__mosaic_virus",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "mosaic_virus",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 36,
+          "label": "Tomato___Tomato_mosaic_virus"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 22,
+          "label": "Tomato leaf mosaic virus"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 85,
+          "label": "tomato mosaic virus"
+        }
+      ],
+      "notes": [
+        "All three source labels explicitly identify tomato mosaic virus."
+      ]
+    },
+    {
+      "canonical_class": "tomato__septoria_leaf_spot",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "septoria_leaf_spot",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 3,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 32,
+          "label": "Tomato___Septoria_leaf_spot"
+        },
+        {
+          "dataset": "PlantDoc",
+          "class_id": 18,
+          "label": "Tomato Septoria leaf spot"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 86,
+          "label": "tomato septoria leaf spot"
+        }
+      ],
+      "notes": [
+        "Same named tomato disease across the three datasets."
+      ]
+    },
+    {
+      "canonical_class": "tomato__spider_mites_two_spotted_spider_mite__plantvillage",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "spider_mites_two_spotted_spider_mite",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 33,
+          "label": "Tomato___Spider_mites Two-spotted_spider_mite"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "tomato__target_spot__plantvillage",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "target_spot",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 34,
+          "label": "Tomato___Target_Spot"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    },
+    {
+      "canonical_class": "tomato__unknown_or_unspecified",
+      "crop": "tomato",
+      "condition": "unknown_or_unspecified",
+      "disease": "",
+      "mapping_status": "unknown_or_unspecified",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 19,
+          "label": "Tomato leaf"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 83,
+          "label": "tomato leaf"
+        }
+      ],
+      "notes": [
+        "Generic leaf label; must not be interpreted as healthy or as a named disease."
+      ]
+    },
+    {
+      "canonical_class": "tomato__yellow_leaf_curl_virus",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "yellow_leaf_curl_virus",
+      "mapping_status": "confirmed_alias",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantVillage",
+        "PlantWild"
+      ],
+      "source_class_count": 2,
+      "source_classes": [
+        {
+          "dataset": "PlantVillage",
+          "class_id": 35,
+          "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+        },
+        {
+          "dataset": "PlantWild",
+          "class_id": 87,
+          "label": "tomato yellow leaf curl virus"
+        }
+      ],
+      "notes": [
+        "Same named tomato virus in PlantVillage and PlantWild. PlantDoc's less specific 'yellow virus' label is deliberately not included."
+      ]
+    },
+    {
+      "canonical_class": "tomato__yellow_virus_unspecified_review",
+      "crop": "tomato",
+      "condition": "disease_or_pest",
+      "disease": "yellow_virus_unspecified",
+      "mapping_status": "review_required",
+      "training_eligible": false,
+      "source_datasets": [
+        "PlantDoc"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantDoc",
+          "class_id": 23,
+          "label": "Tomato leaf yellow virus"
+        }
+      ],
+      "notes": [
+        "The label is less specific than tomato yellow leaf curl virus."
+      ]
+    },
+    {
+      "canonical_class": "zucchini__yellow_mosaic_virus__plantwild",
+      "crop": "zucchini",
+      "condition": "disease_or_pest",
+      "disease": "yellow_mosaic_virus",
+      "mapping_status": "source_specific",
+      "training_eligible": true,
+      "source_datasets": [
+        "PlantWild"
+      ],
+      "source_class_count": 1,
+      "source_classes": [
+        {
+          "dataset": "PlantWild",
+          "class_id": 88,
+          "label": "zucchini yellow mosaic virus"
+        }
+      ],
+      "notes": [
+        "Retained as a source-specific class; no cross-dataset equivalence was assumed."
+      ]
+    }
+  ]
+}

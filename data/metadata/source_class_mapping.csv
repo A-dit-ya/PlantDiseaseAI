@@ -1,0 +1,155 @@
+﻿source_dataset,source_class_id,source_class,crop,condition,disease,canonical_class,mapping_status,training_eligible,mapping_note
+PlantVillage,0,Apple___Apple_scab,apple,disease_or_pest,apple_scab,apple__apple_scab,confirmed_alias,True,Same named apple disease across the three datasets.
+PlantVillage,1,Apple___Black_rot,apple,disease_or_pest,black_rot,apple__black_rot,confirmed_alias,True,Same named apple disease in PlantVillage and PlantWild.
+PlantVillage,2,Apple___Cedar_apple_rust,apple,disease_or_pest,cedar_apple_rust,apple__cedar_apple_rust__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,3,Apple___healthy,apple,healthy,,apple__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,4,Blueberry___healthy,blueberry,healthy,,blueberry__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,5,Cherry_(including_sour)___Powdery_mildew,cherry,disease_or_pest,powdery_mildew,cherry__powdery_mildew,confirmed_alias,True,Same named cherry disease in PlantVillage and PlantWild.
+PlantVillage,6,Cherry_(including_sour)___healthy,cherry,healthy,,cherry__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,corn,disease_or_pest,gray_leaf_spot,corn__gray_leaf_spot,confirmed_alias,True,The source labels explicitly identify gray leaf spot.
+PlantVillage,8,Corn_(maize)___Common_rust_,corn,disease_or_pest,common_rust,corn__common_rust__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,9,Corn_(maize)___Northern_Leaf_Blight,corn,disease_or_pest,northern_leaf_blight,corn__northern_leaf_blight,confirmed_alias,True,Same named corn disease in PlantVillage and PlantWild.
+PlantVillage,10,Corn_(maize)___healthy,corn,healthy,,corn__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,11,Grape___Black_rot,grape,disease_or_pest,black_rot,grape__black_rot,confirmed_alias,True,Same named grape disease across the three datasets.
+PlantVillage,12,Grape___Esca_(Black_Measles),grape,disease_or_pest,esca_black_measles,grape__esca_black_measles__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,13,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),grape,disease_or_pest,leaf_blight_isariopsis_leaf_spot,grape__leaf_blight_isariopsis_leaf_spot__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,14,Grape___healthy,grape,healthy,,grape__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,15,Orange___Haunglongbing_(Citrus_greening),citrus,disease_or_pest,citrus_greening,citrus__citrus_greening,confirmed_alias,True,PlantVillage names Huanglongbing/citrus greening; PlantWild says citrus greening. Orange is normalized to the broader citrus crop group.
+PlantVillage,16,Peach___Bacterial_spot,peach,disease_or_pest,bacterial_spot,peach__bacterial_spot__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,17,Peach___healthy,peach,healthy,,peach__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,18,"Pepper,_bell___Bacterial_spot",bell_pepper,disease_or_pest,bacterial_spot,bell_pepper__bacterial_spot__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,19,"Pepper,_bell___healthy",bell_pepper,healthy,,bell_pepper__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,20,Potato___Early_blight,potato,disease_or_pest,early_blight,potato__early_blight,confirmed_alias,True,Same named potato disease across the three datasets.
+PlantVillage,21,Potato___Late_blight,potato,disease_or_pest,late_blight,potato__late_blight,confirmed_alias,True,Same named potato disease across the three datasets.
+PlantVillage,22,Potato___healthy,potato,healthy,,potato__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,23,Raspberry___healthy,raspberry,healthy,,raspberry__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,24,Soybean___healthy,soybean,healthy,,soybean__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,25,Squash___Powdery_mildew,squash,disease_or_pest,powdery_mildew,squash__powdery_mildew,confirmed_alias,True,Same named squash disease across the three datasets.
+PlantVillage,26,Strawberry___Leaf_scorch,strawberry,disease_or_pest,leaf_scorch,strawberry__leaf_scorch,confirmed_alias,True,Same named strawberry disease in PlantVillage and PlantWild.
+PlantVillage,27,Strawberry___healthy,strawberry,healthy,,strawberry__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantVillage,28,Tomato___Bacterial_spot,tomato,disease_or_pest,bacterial_spot,tomato__bacterial_spot,confirmed_alias,True,All three source labels explicitly identify tomato bacterial spot.
+PlantVillage,29,Tomato___Early_blight,tomato,disease_or_pest,early_blight,tomato__early_blight,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantVillage,30,Tomato___Late_blight,tomato,disease_or_pest,late_blight,tomato__late_blight,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantVillage,31,Tomato___Leaf_Mold,tomato,disease_or_pest,leaf_mold,tomato__leaf_mold,confirmed_alias,True,The source labels identify tomato leaf mold/mold.
+PlantVillage,32,Tomato___Septoria_leaf_spot,tomato,disease_or_pest,septoria_leaf_spot,tomato__septoria_leaf_spot,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantVillage,33,Tomato___Spider_mites Two-spotted_spider_mite,tomato,disease_or_pest,spider_mites_two_spotted_spider_mite,tomato__spider_mites_two_spotted_spider_mite__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,34,Tomato___Target_Spot,tomato,disease_or_pest,target_spot,tomato__target_spot__plantvillage,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantVillage,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,tomato,disease_or_pest,yellow_leaf_curl_virus,tomato__yellow_leaf_curl_virus,confirmed_alias,True,Same named tomato virus in PlantVillage and PlantWild. PlantDoc's less specific 'yellow virus' label is deliberately not included.
+PlantVillage,36,Tomato___Tomato_mosaic_virus,tomato,disease_or_pest,mosaic_virus,tomato__mosaic_virus,confirmed_alias,True,All three source labels explicitly identify tomato mosaic virus.
+PlantVillage,37,Tomato___healthy,tomato,healthy,,tomato__healthy,healthy_label,True,Source label explicitly says healthy.
+PlantDoc,0,Apple Scab Leaf,apple,disease_or_pest,apple_scab,apple__apple_scab,confirmed_alias,True,Same named apple disease across the three datasets.
+PlantDoc,1,Apple leaf,apple,unknown_or_unspecified,,apple__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,2,Apple rust leaf,apple,disease_or_pest,rust_unspecified,apple__rust_unspecified_review,review_required,False,Rust is named but the specific apple rust is not; do not merge with cedar apple rust.
+PlantDoc,3,Bell_pepper leaf,bell_pepper,unknown_or_unspecified,,bell_pepper__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,4,Bell_pepper leaf spot,bell_pepper,disease_or_pest,leaf_spot_unspecified,bell_pepper__leaf_spot_unspecified_review,review_required,False,"Leaf spot is named, but bacterial spot is not established by the label."
+PlantDoc,5,Blueberry leaf,blueberry,unknown_or_unspecified,,blueberry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,6,Cherry leaf,cherry,unknown_or_unspecified,,cherry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,7,Corn Gray leaf spot,corn,disease_or_pest,gray_leaf_spot,corn__gray_leaf_spot,confirmed_alias,True,The source labels explicitly identify gray leaf spot.
+PlantDoc,8,Corn leaf blight,corn,disease_or_pest,leaf_blight_unspecified,corn__leaf_blight_unspecified_review,review_required,False,The label does not specify northern leaf blight or another exact blight.
+PlantDoc,9,Corn rust leaf,corn,disease_or_pest,rust_unspecified,corn__rust_unspecified_review,review_required,False,Rust is named but not explicitly identified as common rust; do not merge with PlantVillage common rust.
+PlantDoc,10,Peach leaf,peach,unknown_or_unspecified,,peach__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,11,Potato leaf early blight,potato,disease_or_pest,early_blight,potato__early_blight,confirmed_alias,True,Same named potato disease across the three datasets.
+PlantDoc,12,Potato leaf late blight,potato,disease_or_pest,late_blight,potato__late_blight,confirmed_alias,True,Same named potato disease across the three datasets.
+PlantDoc,13,Raspberry leaf,raspberry,unknown_or_unspecified,,raspberry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,14,Soyabean leaf,soybean,unknown_or_unspecified,,soybean__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,15,Squash Powdery mildew leaf,squash,disease_or_pest,powdery_mildew,squash__powdery_mildew,confirmed_alias,True,Same named squash disease across the three datasets.
+PlantDoc,16,Strawberry leaf,strawberry,unknown_or_unspecified,,strawberry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,17,Tomato Early blight leaf,tomato,disease_or_pest,early_blight,tomato__early_blight,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantDoc,18,Tomato Septoria leaf spot,tomato,disease_or_pest,septoria_leaf_spot,tomato__septoria_leaf_spot,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantDoc,19,Tomato leaf,tomato,unknown_or_unspecified,,tomato__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,20,Tomato leaf bacterial spot,tomato,disease_or_pest,bacterial_spot,tomato__bacterial_spot,confirmed_alias,True,All three source labels explicitly identify tomato bacterial spot.
+PlantDoc,21,Tomato leaf late blight,tomato,disease_or_pest,late_blight,tomato__late_blight,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantDoc,22,Tomato leaf mosaic virus,tomato,disease_or_pest,mosaic_virus,tomato__mosaic_virus,confirmed_alias,True,All three source labels explicitly identify tomato mosaic virus.
+PlantDoc,23,Tomato leaf yellow virus,tomato,disease_or_pest,yellow_virus_unspecified,tomato__yellow_virus_unspecified_review,review_required,False,The label is less specific than tomato yellow leaf curl virus.
+PlantDoc,24,Tomato mold leaf,tomato,disease_or_pest,leaf_mold,tomato__leaf_mold,confirmed_alias,True,The source labels identify tomato leaf mold/mold.
+PlantDoc,25,grape leaf,grape,unknown_or_unspecified,,grape__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantDoc,26,grape leaf black rot,grape,disease_or_pest,black_rot,grape__black_rot,confirmed_alias,True,Same named grape disease across the three datasets.
+PlantWild,0,apple black rot,apple,disease_or_pest,black_rot,apple__black_rot,confirmed_alias,True,Same named apple disease in PlantVillage and PlantWild.
+PlantWild,1,apple leaf,apple,unknown_or_unspecified,,apple__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,2,apple mosaic virus,apple,disease_or_pest,mosaic_virus,apple__mosaic_virus__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,3,apple rust,apple,disease_or_pest,rust_unspecified,apple__rust_unspecified_review,review_required,False,Rust is named but the specific apple rust is not; do not merge with cedar apple rust.
+PlantWild,4,apple scab,apple,disease_or_pest,apple_scab,apple__apple_scab,confirmed_alias,True,Same named apple disease across the three datasets.
+PlantWild,5,banana leaf,banana,unknown_or_unspecified,,banana__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,6,banana panama disease,banana,disease_or_pest,panama_disease,banana__panama_disease__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,7,basil downy mildew,basil,disease_or_pest,downy_mildew,basil__downy_mildew__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,8,basil leaf,basil,unknown_or_unspecified,,basil__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,9,bean halo blight,bean,disease_or_pest,halo_blight,bean__halo_blight__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,10,bean leaf,bean,unknown_or_unspecified,,bean__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,11,bean mosaic virus,bean,disease_or_pest,mosaic_virus,bean__mosaic_virus__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,12,bean rust,bean,disease_or_pest,rust,bean__rust__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,13,bell pepper leaf,bell_pepper,unknown_or_unspecified,,bell_pepper__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,14,bell pepper leaf spot,bell_pepper,disease_or_pest,leaf_spot_unspecified,bell_pepper__leaf_spot_unspecified_review,review_required,False,"Leaf spot is named, but bacterial spot is not established by the label."
+PlantWild,15,blueberry leaf,blueberry,unknown_or_unspecified,,blueberry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,16,blueberry rust,blueberry,disease_or_pest,rust,blueberry__rust__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,17,broccoli downy mildew,broccoli,disease_or_pest,downy_mildew,broccoli__downy_mildew__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,18,broccoli leaf,broccoli,unknown_or_unspecified,,broccoli__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,19,cabbage alternaria leaf spot,cabbage,disease_or_pest,alternaria_leaf_spot,cabbage__alternaria_leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,20,cabbage leaf,cabbage,unknown_or_unspecified,,cabbage__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,21,carrot cavity spot,carrot,disease_or_pest,cavity_spot,carrot__cavity_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,22,cauliflower alternaria leaf spot,cauliflower,disease_or_pest,alternaria_leaf_spot,cauliflower__alternaria_leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,23,cauliflower leaf,cauliflower,unknown_or_unspecified,,cauliflower__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,24,celery anthracnose,celery,disease_or_pest,anthracnose,celery__anthracnose__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,25,celery early blight,celery,disease_or_pest,early_blight,celery__early_blight__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,26,celery leaf,celery,unknown_or_unspecified,,celery__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,27,cherry leaf,cherry,unknown_or_unspecified,,cherry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,28,cherry leaf spot,cherry,disease_or_pest,leaf_spot,cherry__leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,29,cherry powdery mildew,cherry,disease_or_pest,powdery_mildew,cherry__powdery_mildew,confirmed_alias,True,Same named cherry disease in PlantVillage and PlantWild.
+PlantWild,30,citrus canker,citrus,disease_or_pest,canker,citrus__canker__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,31,citrus greening disease,citrus,disease_or_pest,citrus_greening,citrus__citrus_greening,confirmed_alias,True,PlantVillage names Huanglongbing/citrus greening; PlantWild says citrus greening. Orange is normalized to the broader citrus crop group.
+PlantWild,32,coffee leaf,coffee,unknown_or_unspecified,,coffee__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,33,coffee leaf rust,coffee,disease_or_pest,leaf_rust,coffee__leaf_rust__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,34,corn gray leaf spot,corn,disease_or_pest,gray_leaf_spot,corn__gray_leaf_spot,confirmed_alias,True,The source labels explicitly identify gray leaf spot.
+PlantWild,35,corn leaf,corn,unknown_or_unspecified,,corn__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,36,corn northern leaf blight,corn,disease_or_pest,northern_leaf_blight,corn__northern_leaf_blight,confirmed_alias,True,Same named corn disease in PlantVillage and PlantWild.
+PlantWild,37,corn rust,corn,disease_or_pest,rust_unspecified,corn__rust_unspecified_review,review_required,False,Rust is named but not explicitly identified as common rust; do not merge with PlantVillage common rust.
+PlantWild,38,corn smut,corn,disease_or_pest,smut,corn__smut__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,39,cucumber angular leaf spot,cucumber,disease_or_pest,angular_leaf_spot,cucumber__angular_leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,40,cucumber bacterial wilt,cucumber,disease_or_pest,bacterial_wilt,cucumber__bacterial_wilt__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,41,cucumber leaf,cucumber,unknown_or_unspecified,,cucumber__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,42,cucumber powdery mildew,cucumber,disease_or_pest,powdery_mildew,cucumber__powdery_mildew__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,43,eggplant cercospora leaf spot,eggplant,disease_or_pest,cercospora_leaf_spot,eggplant__cercospora_leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,44,eggplant leaf,eggplant,unknown_or_unspecified,,eggplant__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,45,garlic leaf,garlic,unknown_or_unspecified,,garlic__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,46,garlic leaf blight,garlic,disease_or_pest,leaf_blight,garlic__leaf_blight__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,47,garlic rust,garlic,disease_or_pest,rust,garlic__rust__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,48,ginger leaf,ginger,unknown_or_unspecified,,ginger__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,49,ginger leaf spot,ginger,disease_or_pest,leaf_spot,ginger__leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,50,ginger sheath blight,ginger,disease_or_pest,sheath_blight,ginger__sheath_blight__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,51,grape black rot,grape,disease_or_pest,black_rot,grape__black_rot,confirmed_alias,True,Same named grape disease across the three datasets.
+PlantWild,52,grape downy mildew,grape,disease_or_pest,downy_mildew,grape__downy_mildew__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,53,grape leaf,grape,unknown_or_unspecified,,grape__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,54,grape leaf spot,grape,disease_or_pest,leaf_spot,grape__leaf_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,55,grapevine leafroll disease,grape,disease_or_pest,leafroll_disease,grape__leafroll_disease__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,56,lettuce downy mildew,lettuce,disease_or_pest,downy_mildew,lettuce__downy_mildew__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,57,lettuce leaf,lettuce,unknown_or_unspecified,,lettuce__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,58,lettuce mosaic virus,lettuce,disease_or_pest,mosaic_virus,lettuce__mosaic_virus__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,59,maple leaf,maple,unknown_or_unspecified,,maple__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,60,maple tar spot,maple,disease_or_pest,tar_spot,maple__tar_spot__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,61,peach leaf,peach,unknown_or_unspecified,,peach__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,62,peach leaf curl,peach,disease_or_pest,leaf_curl,peach__leaf_curl__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,63,plum leaf,plum,unknown_or_unspecified,,plum__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,64,plum pocket disease,plum,disease_or_pest,pocket_disease,plum__pocket_disease__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,65,potato early blight,potato,disease_or_pest,early_blight,potato__early_blight,confirmed_alias,True,Same named potato disease across the three datasets.
+PlantWild,66,potato late blight,potato,disease_or_pest,late_blight,potato__late_blight,confirmed_alias,True,Same named potato disease across the three datasets.
+PlantWild,67,potato leaf,potato,unknown_or_unspecified,,potato__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,68,raspberry leaf,raspberry,unknown_or_unspecified,,raspberry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,69,rice blast,rice,disease_or_pest,blast,rice__blast__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,70,rice leaf,rice,unknown_or_unspecified,,rice__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,71,rice sheath blight,rice,disease_or_pest,sheath_blight,rice__sheath_blight__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,72,soybean leaf,soybean,unknown_or_unspecified,,soybean__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,73,squash leaf,squash,unknown_or_unspecified,,squash__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,74,squash powdery mildew,squash,disease_or_pest,powdery_mildew,squash__powdery_mildew,confirmed_alias,True,Same named squash disease across the three datasets.
+PlantWild,75,strawberry anthracnose,strawberry,disease_or_pest,anthracnose,strawberry__anthracnose__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,76,strawberry leaf,strawberry,unknown_or_unspecified,,strawberry__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,77,strawberry leaf scorch,strawberry,disease_or_pest,leaf_scorch,strawberry__leaf_scorch,confirmed_alias,True,Same named strawberry disease in PlantVillage and PlantWild.
+PlantWild,78,tobacco leaf,tobacco,unknown_or_unspecified,,tobacco__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,79,tobacco mosaic virus,tobacco,disease_or_pest,mosaic_virus,tobacco__mosaic_virus__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.
+PlantWild,80,tomato bacterial leaf spot,tomato,disease_or_pest,bacterial_spot,tomato__bacterial_spot,confirmed_alias,True,All three source labels explicitly identify tomato bacterial spot.
+PlantWild,81,tomato early blight,tomato,disease_or_pest,early_blight,tomato__early_blight,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantWild,82,tomato late blight,tomato,disease_or_pest,late_blight,tomato__late_blight,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantWild,83,tomato leaf,tomato,unknown_or_unspecified,,tomato__unknown_or_unspecified,unknown_or_unspecified,False,Generic leaf label; must not be interpreted as healthy or as a named disease.
+PlantWild,84,tomato leaf mold,tomato,disease_or_pest,leaf_mold,tomato__leaf_mold,confirmed_alias,True,The source labels identify tomato leaf mold/mold.
+PlantWild,85,tomato mosaic virus,tomato,disease_or_pest,mosaic_virus,tomato__mosaic_virus,confirmed_alias,True,All three source labels explicitly identify tomato mosaic virus.
+PlantWild,86,tomato septoria leaf spot,tomato,disease_or_pest,septoria_leaf_spot,tomato__septoria_leaf_spot,confirmed_alias,True,Same named tomato disease across the three datasets.
+PlantWild,87,tomato yellow leaf curl virus,tomato,disease_or_pest,yellow_leaf_curl_virus,tomato__yellow_leaf_curl_virus,confirmed_alias,True,Same named tomato virus in PlantVillage and PlantWild. PlantDoc's less specific 'yellow virus' label is deliberately not included.
+PlantWild,88,zucchini yellow mosaic virus,zucchini,disease_or_pest,yellow_mosaic_virus,zucchini__yellow_mosaic_virus__plantwild,source_specific,True,Retained as a source-specific class; no cross-dataset equivalence was assumed.

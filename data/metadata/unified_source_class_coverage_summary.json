@@ -1,0 +1,14 @@
+{
+    "eligible_classes": 76,
+    "classes_from_one_dataset": 58,
+    "classes_from_two_datasets": 6,
+    "classes_from_three_datasets": 12,
+    "classes_with_no_plantdoc_images": 64,
+    "classes_with_no_plantwild_images": 20,
+    "classes_with_no_plantvillage_images": 38,
+    "source_image_attributions": {
+        "PlantVillage": 54283,
+        "PlantDoc": 1152,
+        "PlantWild": 9481
+    }
+}
