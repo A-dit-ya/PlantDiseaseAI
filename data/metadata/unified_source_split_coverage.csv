@@ -1,0 +1,4 @@
+source_dataset,train,validation,test,total
+PlantDoc,842,211,99,1152
+PlantVillage,37998,8142,8143,54283
+PlantWild,6646,932,1903,9481

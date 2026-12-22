@@ -1,0 +1,6 @@
+issue_category,duplicate_groups,image_records
+Label conflict only,165,340
+Label conflict + split leakage,142,311
+No flagged issue,65,130
+Split leakage only,61,122
+Review-required mapping only,5,10

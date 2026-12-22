@@ -1,0 +1,77 @@
+canonical_class,total_unique_images,source_dataset_count,source_datasets,PlantVillage,PlantDoc,PlantWild,train,validation,test
+celery__anthracnose__plantwild,44,1,PlantWild,0,0,44,32,4,8
+celery__early_blight__plantwild,49,1,PlantWild,0,0,49,34,4,11
+broccoli__downy_mildew__plantwild,61,1,PlantWild,0,0,61,43,5,13
+carrot__cavity_spot__plantwild,74,1,PlantWild,0,0,74,53,7,14
+cauliflower__alternaria_leaf_spot__plantwild,75,1,PlantWild,0,0,75,52,8,15
+plum__pocket_disease__plantwild,75,1,PlantWild,0,0,75,53,7,15
+eggplant__cercospora_leaf_spot__plantwild,76,1,PlantWild,0,0,76,53,8,15
+ginger__sheath_blight__plantwild,76,1,PlantWild,0,0,76,54,8,14
+ginger__leaf_spot__plantwild,77,1,PlantWild,0,0,77,55,7,15
+basil__downy_mildew__plantwild,84,1,PlantWild,0,0,84,59,8,17
+tobacco__mosaic_virus__plantwild,89,1,PlantWild,0,0,89,63,9,17
+lettuce__mosaic_virus__plantwild,91,1,PlantWild,0,0,91,62,10,19
+grape__leaf_spot__plantwild,96,1,PlantWild,0,0,96,70,7,19
+strawberry__anthracnose__plantwild,98,1,PlantWild,0,0,98,70,9,19
+cabbage__alternaria_leaf_spot__plantwild,106,1,PlantWild,0,0,106,73,10,23
+lettuce__downy_mildew__plantwild,106,1,PlantWild,0,0,106,77,9,20
+bean__halo_blight__plantwild,108,1,PlantWild,0,0,108,78,11,19
+blueberry__rust__plantwild,110,1,PlantWild,0,0,110,78,10,22
+bean__mosaic_virus__plantwild,119,1,PlantWild,0,0,119,83,11,25
+garlic__leaf_blight__plantwild,137,1,PlantWild,0,0,137,99,13,25
+maple__tar_spot__plantwild,137,1,PlantWild,0,0,137,96,14,27
+grape__leafroll_disease__plantwild,138,1,PlantWild,0,0,138,98,13,27
+cucumber__bacterial_wilt__plantwild,140,1,PlantWild,0,0,140,99,14,27
+rice__blast__plantwild,148,1,PlantWild,0,0,148,105,14,29
+garlic__rust__plantwild,151,1,PlantWild,0,0,151,106,15,30
+potato__healthy,152,1,PlantVillage,152,0,0,106,23,23
+bean__rust__plantwild,156,1,PlantWild,0,0,156,109,15,32
+zucchini__yellow_mosaic_virus__plantwild,173,1,PlantWild,0,0,173,120,18,35
+apple__mosaic_virus__plantwild,175,1,PlantWild,0,0,175,123,18,34
+coffee__leaf_rust__plantwild,186,1,PlantWild,0,0,186,130,19,37
+banana__panama_disease__plantwild,212,1,PlantWild,0,0,212,148,21,43
+cucumber__powdery_mildew__plantwild,215,1,PlantWild,0,0,215,153,19,43
+cherry__leaf_spot__plantwild,223,1,PlantWild,0,0,223,156,22,45
+peach__leaf_curl__plantwild,234,1,PlantWild,0,0,234,164,23,47
+rice__sheath_blight__plantwild,240,1,PlantWild,0,0,240,168,24,48
+cucumber__angular_leaf_spot__plantwild,249,1,PlantWild,0,0,249,174,25,50
+apple__cedar_apple_rust__plantvillage,275,1,PlantVillage,275,0,0,193,41,41
+corn__smut__plantwild,292,1,PlantWild,0,0,292,205,29,58
+peach__healthy,360,1,PlantVillage,360,0,0,252,54,54
+raspberry__healthy,371,1,PlantVillage,371,0,0,260,56,55
+grape__downy_mildew__plantwild,385,1,PlantWild,0,0,385,268,39,78
+grape__healthy,423,1,PlantVillage,423,0,0,296,63,64
+strawberry__healthy,456,1,PlantVillage,456,0,0,319,69,68
+citrus__canker__plantwild,528,1,PlantWild,0,0,528,368,53,107
+cherry__healthy,854,1,PlantVillage,854,0,0,598,128,128
+bell_pepper__bacterial_spot__plantvillage,997,1,PlantVillage,997,0,0,698,149,150
+grape__leaf_blight_isariopsis_leaf_spot__plantvillage,1075,1,PlantVillage,1075,0,0,753,160,162
+corn__healthy,1162,1,PlantVillage,1162,0,0,813,174,175
+corn__common_rust__plantvillage,1192,1,PlantVillage,1192,0,0,834,179,179
+grape__esca_black_measles__plantvillage,1383,1,PlantVillage,1383,0,0,968,208,207
+tomato__target_spot__plantvillage,1404,1,PlantVillage,1404,0,0,983,211,210
+bell_pepper__healthy,1478,1,PlantVillage,1478,0,0,1035,221,222
+blueberry__healthy,1502,1,PlantVillage,1502,0,0,1051,225,226
+tomato__healthy,1585,1,PlantVillage,1585,0,0,1109,238,238
+apple__healthy,1638,1,PlantVillage,1638,0,0,1147,246,245
+tomato__spider_mites_two_spotted_spider_mite__plantvillage,1676,1,PlantVillage,1676,0,0,1173,252,251
+peach__bacterial_spot__plantvillage,2297,1,PlantVillage,2297,0,0,1608,345,344
+soybean__healthy,5090,1,PlantVillage,5090,0,0,3563,763,764
+apple__black_rot,788,2,PlantVillage | PlantWild,621,0,167,551,110,127
+cherry__powdery_mildew,1155,2,PlantVillage | PlantWild,1052,0,103,811,168,176
+corn__northern_leaf_blight,1183,2,PlantVillage | PlantWild,985,0,198,830,165,188
+strawberry__leaf_scorch,1183,2,PlantVillage | PlantWild,1109,0,75,828,173,182
+tomato__yellow_leaf_curl_virus,5515,2,PlantVillage | PlantWild,5357,0,158,3860,819,836
+citrus__citrus_greening,5744,2,PlantVillage | PlantWild,5507,0,237,4022,849,873
+tomato__mosaic_virus,601,3,PlantDoc | PlantVillage | PlantWild,373,54,174,419,80,102
+corn__gray_leaf_spot,768,3,PlantDoc | PlantVillage | PlantWild,513,65,195,542,108,118
+apple__apple_scab,1003,3,PlantDoc | PlantVillage | PlantWild,630,93,284,704,138,161
+tomato__leaf_mold,1267,3,PlantDoc | PlantVillage | PlantWild,952,91,228,889,184,194
+potato__early_blight,1297,3,PlantDoc | PlantVillage | PlantWild,1000,105,199,914,183,200
+potato__late_blight,1321,3,PlantDoc | PlantVillage | PlantWild,1000,100,222,929,191,201
+tomato__early_blight,1387,3,PlantDoc | PlantVillage | PlantWild,1000,87,306,969,198,220
+grape__black_rot,1458,3,PlantDoc | PlantVillage | PlantWild,1180,64,222,1019,211,228
+tomato__septoria_leaf_spot,2103,3,PlantDoc | PlantVillage | PlantWild,1771,145,193,1474,313,316
+squash__powdery_mildew,2222,3,PlantDoc | PlantVillage | PlantWild,1835,129,260,1561,326,335
+tomato__late_blight,2282,3,PlantDoc | PlantVillage | PlantWild,1901,110,273,1604,331,347
+tomato__bacterial_spot,2487,3,PlantDoc | PlantVillage | PlantWild,2127,109,254,1744,363,380

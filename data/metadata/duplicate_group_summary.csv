@@ -1,0 +1,439 @@
+sha256,records,datasets,splits,labels,dataset_names,split_names,class_names
+00267e1c492f34fbac534cd9994b7b1f039e8ef03d733ca4fcd429e5d4bfe105,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Early blight leaf | tomato early blight
+00e31b10402e978f6606b848955f22196bd3ac7aedfebdd5264b7d1041661042,2,1,1,2,PlantWild,train,bean halo blight | bean rust
+023ae6d32eab19b4cc5b961525102248cab5a910f5c1eb8ac2c282795d980c5d,2,2,2,2,"PlantDoc, PlantWild","train, validation",Apple rust leaf | apple rust
+023fcc82ccb177ae5baf29863df22562f9b621107e91f45f57711a7b7400fb4b,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+02d27549f22875956827ebc3db2a9d379c9b1440b852146f5a36fcbdac5b5e20,2,1,1,2,PlantWild,train,tomato early blight | tomato late blight
+035732fe5ef66d50dc06132827bc70142b1faada964e52963bb5e0f2d34eb3c3,2,1,1,2,PlantWild,train,potato early blight | tomato bacterial leaf spot
+04983f2d6712c63691750cadcc1fef54ad898ebff46f5f31e1b774689ff56ade,2,2,1,2,"PlantDoc, PlantWild",train,Tomato leaf yellow virus | tomato yellow leaf curl virus
+04cfdf7dd6686ca8a6dccd08c968df23ec7b61742d7c80ecd5a53aa7957cdf19,2,2,1,2,"PlantDoc, PlantWild",train,Corn rust leaf | corn rust
+04de390329a57bcf5f6552b8163d8447e93ce6d0926b7a0edda284c308dbc823,2,1,1,2,PlantWild,train,broccoli downy mildew | lettuce downy mildew
+0683a81c6d8474c65d5b60dd32ded56d80ef638b93c627aefd18497eec284e17,2,1,1,2,PlantWild,train,cucumber bacterial wilt | cucumber leaf
+06baf3daf2b90c130bf1d380428237ca591308ecab6cda6a8e1b8c80c635d700,2,1,2,1,PlantWild,"test, train",potato leaf
+06ff7ea03c909e68b0ffb8dbad0dd156a923107579536ae56e511f6ad93cbabc,2,1,1,2,PlantWild,train,cherry powdery mildew | squash powdery mildew
+075bc1db502800497ea83eb994e6e684af18e4a121d6bdb6f60849dd932acc72,2,1,1,2,PlantWild,train,apple rust | bean rust
+075cda1cba78e0276f36a89529d070cea7417d06420589dd440d82c393a4e8c8,2,1,2,1,PlantWild,"test, train",grape black rot
+082435cb1670a93b51db818da5eaa756f54145af2ceba8a90c407fc2f810c30b,2,1,1,2,PlantWild,train,corn gray leaf spot | corn northern leaf blight
+083d699478235f56b86baee0933eb8f8e9e3f5a89b9f7ba9d0cf37122b511409,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+08e56395508803201731c3af200dfd253ff84ac9522aa4319d10da1588a8eb58,2,2,2,2,"PlantDoc, PlantWild","test, train",Blueberry leaf | blueberry leaf
+09f3f9fd62870b746a4415885e206ae26bcbcdb321bfff081a27fb79f90eb234,2,1,2,2,PlantWild,"test, train",ginger leaf | ginger leaf spot
+0b6f4d2de2f71df550ed08edf5c50aeb307666f9a661013a6cfd99ff5d951836,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf late blight | potato late blight
+0b7346996dffd81948ae65daf2fb3677a2219cd10f5e987d68696f15a409d95b,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+0bc3b7898c633d526089061a46ca7098e3e1a139612b144a18edc949d2053440,2,1,1,1,PlantWild,train,tomato late blight
+0c10342399d0d8837cf6cf34b7766a360229ab39b098ed8ba0507582cad6eae6,2,1,2,2,PlantWild,"test, train",garlic leaf | garlic leaf blight
+0c31d888dc42ee04a282e614caf19991b39b7219b08c82edbcf7ea8ba7268a18,2,1,2,2,PlantWild,"test, train",garlic leaf blight | ginger leaf spot
+0c3acccdee0131c5de2c77304bca0b9a4bf847305ef3ab2a6f8cd9bfb9c32595,2,1,2,2,PlantWild,"test, train",potato early blight | tomato early blight
+0d61903c35c5fe92694ed415d36abb0e97bd33804b253f582592f4406254cd53,2,1,1,2,PlantWild,test,grape black rot | grape downy mildew
+0ddc3ea8959623524a385f58f77992ca5f93e71fbfb787bc91333ac067c5d95a,2,2,2,2,"PlantDoc, PlantWild","train, validation",Tomato Septoria leaf spot | tomato septoria leaf spot
+0eb59e81cbc0a4e54bc221b24621010d652ef532e981e2359877e630fa9becb8,2,1,2,2,PlantWild,"train, validation",corn gray leaf spot | corn northern leaf blight
+100f25baa808e62e036bd3644111434646ac544cd44790aff19329e224ad25cf,2,1,2,2,PlantWild,"train, validation",cucumber powdery mildew | squash powdery mildew
+1062fbb97225cb3ddd76a84372b9982542a85bd90fdc46785d85d7159a0fb2e0,3,1,1,3,PlantWild,train,bell pepper leaf spot | eggplant cercospora leaf spot | tomato bacterial leaf spot
+117b4e222044e06976918f93304aa4ff03fdba6c087fbe77d140b8eab35834d0,2,2,1,2,"PlantVillage, PlantWild",train,Strawberry___Leaf_scorch | strawberry leaf scorch
+1212a5376a2412bd53bb969cc1b4476b0a93663cc0fae4791133681e10acab70,2,1,2,2,PlantWild,"test, train",apple rust | apple scab
+12ce0c3a8c2a2004e28e6927eddfa5199c1e7b5e1bc3f2cf6f1d9eb43824f620,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Early blight leaf | tomato early blight
+12e232de8763b57a788c6c418f67d7149c678267c04b44f393a450d0ace463f9,2,1,2,2,PlantWild,"train, validation",bean mosaic virus | tomato mosaic virus
+14153a39f175f253d929504799b3565b1952cb60d297ca8fbc38d6e855663b29,2,1,1,2,PlantWild,train,corn gray leaf spot | ginger leaf spot
+14435776421536dcd909af972947677b73a58ddfa228e167550b207a66dd97bc,2,1,1,2,PlantWild,train,bean leaf | bean mosaic virus
+14586d58edace950ce88377f7881d62a0feae4edce1055d0fb70baebc48515f7,2,1,2,2,PlantWild,"test, train",cucumber powdery mildew | squash powdery mildew
+15db07d65c6750251324400f817b15583a68cc636c3e04129ead2094a896831f,3,1,2,2,PlantWild,"train, validation",tomato mosaic virus | tomato yellow leaf curl virus
+17575b008ad644896ec5fccefb358195b76834eb10fb12446d2523b3a2251292,2,2,2,2,"PlantDoc, PlantWild","test, train",Corn leaf blight | corn gray leaf spot
+17922b0abee633de36b1fe0e5c449f519692caf7a5b26d2f9c5dd3f835587ca1,2,1,2,2,PlantWild,"test, train",tomato early blight | tomato late blight
+17b7c9cf37cf5450a6cd0b2e9fa399cbe0d242792e131edfcf92b1d0b4a8d3f5,2,1,1,2,PlantWild,train,tomato bacterial leaf spot | tomato septoria leaf spot
+17fb812376f9edb629e594aa8fdcf0d0496fcc25dc4ceaf5f75667062f0b50d9,2,1,2,2,PlantWild,"test, train",tomato mosaic virus | tomato yellow leaf curl virus
+1819aa2f209aa7c864cc64b5c4dc68cb2fc87176eb17a3d3b89cb56e2119bce9,2,1,1,2,PlantWild,train,squash leaf | squash powdery mildew
+187bd18367544702713d98b7ace2818588726651373f37ad88b99f4f174d38cb,2,2,2,2,"PlantDoc, PlantWild","train, val",Potato leaf early blight | tomato early blight
+18bf18373bf1ec6ccc4504b41a82b58eb5c5256cea7aaeca0f2f577837816306,2,1,1,2,PlantWild,train,celery early blight | celery leaf
+18ce26ad83522efb7d2721582f0bd6f2a7d047f313e969442af25da038f6a2ec,2,2,2,2,"PlantDoc, PlantWild","test, train",Tomato leaf bacterial spot | tomato bacterial leaf spot
+19ee285adf2a1a2da14beaf81c044c15511d537a5e274ececc1a0650388eb66e,2,2,2,2,"PlantDoc, PlantWild","test, train",Apple Scab Leaf | apple scab
+1a5b3569916dce92f481658900ca4dd39675b39a7436d68d09c643f286126dc2,5,1,3,5,PlantWild,"test, train, validation",bell pepper leaf spot | cherry leaf spot | eggplant cercospora leaf spot | tomato bacterial leaf spot | tomato septoria leaf spot
+1c3bc232c7ec323dab751c935b23a1c4f6a99dc334d4090198ac54224ab79f37,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+1cadefad363f9b1387763302c1fe1f9395ec4969a1666ab1ae900b7e4d3fc7b0,2,1,1,2,PlantWild,train,apple black rot | grape black rot
+2031649ae56c241598d6b554a620ecd75746df5418cd3c327925bd0b9877e5d1,2,1,2,1,PlantWild,"test, validation",raspberry leaf
+215683f34a4c2d1667571cce3851aceaf5e3791c75d6d62ae2a6914f21ecfaf7,2,2,2,2,"PlantDoc, PlantWild","val, validation",Corn leaf blight | corn northern leaf blight
+226a560e9f3256f597896b6c32123c54033a42adcbc6e279954f0de808e11392,2,1,2,2,PlantWild,"train, validation",corn gray leaf spot | corn northern leaf blight
+2395bf9a596792fab2c36473e68a899531bcaee99af03ffd5664db8b083338ba,2,2,1,2,"PlantDoc, PlantWild",train,Tomato leaf | tomato leaf
+241fc95a73e16f55e079a763ca86e6605b94d265bc0f37e2cd591ba63e43fbe8,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+244c20b72f49b4424e6047781ae98280cd81758fdaecfd77fb23312eddf68d18,2,1,2,2,PlantWild,"test, train",tomato leaf | tomato leaf mold
+24c3f7e88e53f2c78b0beab76d128317c4aa8b1266b12806aec1b9c3892dd414,2,1,1,2,PlantWild,train,bell pepper leaf | cucumber leaf
+25bd3a1e309481eb2debe7bfd7ebc9222d942983362488b6c0c262799f45db7d,2,1,2,2,PlantWild,"test, train",tomato leaf | tomato leaf mold
+25d84f401230627b17240c91ab7bbd20453105d16265220e3cc16a68afe429eb,2,2,2,2,"PlantDoc, PlantWild","train, val",Corn rust leaf | corn rust
+25e805f7c859f028c724c536a4c793c6b69bc5a556b961548346c54f4f07043d,2,1,1,1,PlantWild,train,banana panama disease
+26b69f5b7ede745effad531994cf5a4ce609e6812ca47a87cbc496a689a24cb8,2,1,1,2,PlantWild,train,ginger leaf | ginger leaf spot
+277201bacd26529175733458740c1181de800c7199dbb250a61bd361a34d078c,2,2,2,2,"PlantDoc, PlantWild","train, val",Potato leaf early blight | potato late blight
+284f96a0630dbc4aa6e6970f25613a8b5a671eed6f96b0979d200b52f87bcc67,2,1,1,2,PlantWild,train,tomato mosaic virus | tomato yellow leaf curl virus
+28da2eebe744a007de5d9bffc1d192b0a05aa5b9e62baaf7913398d49bf9a028,2,1,2,2,PlantWild,"test, train",cherry powdery mildew | grape downy mildew
+290c86dcf282f4b51bc8552c4418c7f6bc6a6b462b8e2c3b36548772daf7d513,2,1,1,1,PlantWild,train,coffee leaf rust
+2930bb22ee2ab9b65e69e65505141c05a43090e1e1ea7b6665002334cfab2e99,2,2,2,2,"PlantDoc, PlantWild","val, validation",Raspberry leaf | raspberry leaf
+2992b5bd1a6b448a617f3450ffb27320dc5e2c3f4e0c40b820aed9f98d82e6aa,2,2,1,2,"PlantDoc, PlantWild",train,Tomato leaf yellow virus | tomato yellow leaf curl virus
+29e95630d83cb2cf0059cc45a96f94757f21696bc81f4598cdcacbb4bf906e22,2,1,2,2,PlantWild,"test, train",cucumber powdery mildew | squash powdery mildew
+29ea03329477f80943487258d7a9f502d565cab0ee6985b8867b35dc0fe9923c,2,1,2,1,PlantWild,"test, train",basil leaf
+2ab33b84369599745306d16035a9b78b2d3e484c54637ceba9471915eaf8d8e3,2,1,2,2,PlantWild,"test, validation",apple rust | apple scab
+2b380dda74a1db0425180f4720d40dd3e95f87f94da64b967da3fc9051b95725,2,1,2,2,PlantWild,"test, train",cucumber powdery mildew | squash powdery mildew
+2b80c1f17bbd07ca2ff3bbc114860c92f098f9d70d6d8b2395640b2cc7bd36d1,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn northern leaf blight
+2dbca3fcbc0404a40be1a4ca71ecf8dbe1fbd0b8c9fe52b12bfd179cc9dad867,2,1,2,2,PlantWild,"test, train",tomato mosaic virus | tomato yellow leaf curl virus
+2e2ddc693c41d4ed0389108f5240d8a871c4090afba896fe57240eefa5895ba5,2,1,1,2,PlantWild,train,corn gray leaf spot | corn northern leaf blight
+2e72f56c2b1ad9261e87517aeaf3c562df0bb7b60f65022b5d2cadf0e4f47692,2,1,2,1,PlantWild,"test, train",apple rust
+2f1450d764e4d23f1ed986a5ca0fa76f6ec04435d0875ea43bbf5e107b3ce3e3,2,1,2,2,PlantWild,"train, validation",tomato mosaic virus | tomato yellow leaf curl virus
+2fbf606994af3b8984cc6816c90fa4c2ddad27c7b9ac7b65d5e43f0942b75035,2,1,1,2,PlantWild,train,cherry powdery mildew | squash powdery mildew
+30440930364eb4cbcf98b1063f4f7fc1612b59d96dd911562baeed1ccdb2af65,2,1,1,1,PlantWild,train,citrus canker
+32071521232b21a4d3710dd7216a86250c75564eba097a2cb473fc41f082067f,2,1,1,2,PlantWild,train,garlic leaf blight | garlic rust
+32432449addbac5fc05c78d07e72f490f5f1edc705c31177f592dd128ae78f19,2,1,2,2,PlantWild,"test, validation",celery early blight | tomato early blight
+325129f78df76df906789205b1b420dedfd0febc39b9d83caac4505330f05db4,2,1,2,2,PlantWild,"test, train",cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+32bdc7447f4a93330f73f8aae6fbc33d49450c66509a0dc660ba3f69aa9dff44,2,1,1,2,PlantWild,train,apple mosaic virus | squash powdery mildew
+32f596d8304c10a4e6fdb268b1d55887a874b284ca926b0fac789483abc0917c,2,2,1,2,"PlantDoc, PlantWild",train,Corn Gray leaf spot | corn gray leaf spot
+3503ea91ae5be3ef0c70f9cfb8b4cb0a585ffd8497fdba7be3a2334a3cbb2025,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Septoria leaf spot | eggplant cercospora leaf spot
+359599ac2a314723fd5f013f834b781847c8e43f517fe07f95e9613f346907c8,3,1,2,3,PlantWild,"test, train",celery early blight | eggplant cercospora leaf spot | tomato septoria leaf spot
+35d19460030c504a6a02df35067a4357eda56240b238537f0ef42d1acd62c8d5,2,1,2,1,PlantWild,"train, validation",tomato late blight
+35ea1f9e47c64cbbd439d216a55030fb49c6877758b0cef74845d23fa5d80e1b,2,1,1,1,PlantWild,train,rice sheath blight
+36d70ee2612776c1ce86278bb8660e88294876513b8bdc6324eabc422b83154d,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cabbage leaf
+373249e11c38fe780d066300912dfdc5fc20a55331522b6f0b9d692c89dbf2d9,2,1,1,2,PlantWild,test,tomato late blight | tomato leaf mold
+376de5dfd4c5f0385e483a9a9e8b64d58c271787b9c0f72da2713cfb08ab702d,2,2,2,2,"PlantDoc, PlantWild","test, train",Corn rust leaf | corn rust
+37898b72359ed96b6d18092d4fe2a379da5029640a59338638bde860cdcd5a6d,2,2,2,2,"PlantVillage, PlantWild","train, validation",Grape___Leaf_blight_(Isariopsis_Leaf_Spot) | grape leaf spot
+3817c8745ffdbe78e10011fd9fd24f27fbf0a09a84c00be23f3765c1832cd88e,2,1,2,2,PlantWild,"test, train",grape leaf spot | maple tar spot
+3852ec4ad76226fcb4be713949b581036e5e39cce3b1979f0ebc1352e9fc87c0,2,2,1,2,"PlantDoc, PlantWild",train,Bell_pepper leaf | bell pepper leaf
+3858936a61e20c9ced3627861c6f09773e810b05b72ec16578b242bae921f4db,3,1,1,2,PlantWild,train,broccoli downy mildew | cauliflower alternaria leaf spot
+38b20dc89b2ae6914a112e20e552144c7404c8724571f9c5cb02df29d8d604bd,3,1,2,3,PlantWild,"test, train",broccoli leaf | cabbage leaf | cauliflower leaf
+38f5baba91e3ea14c45f02f1320137375db422c77eec313f44ad1c4bd99687e5,3,2,1,3,"PlantDoc, PlantWild",train,Tomato Septoria leaf spot | strawberry leaf scorch | tomato septoria leaf spot
+392b0db6a61373279689516e69fc622f07a86fb656e3354b90022bd158787c05,2,2,2,2,"PlantDoc, PlantWild","val, validation",Tomato leaf late blight | tomato late blight
+3972e1fa712751ac24af9151c80f6128d3f285415db1a0aaa8d74f37f8e1984c,2,1,2,2,PlantWild,"test, train",bean leaf | soybean leaf
+3a0be9f531d85db50db35902f65ddfb448079651ffdf7fc41fd240bdd7221e45,2,1,1,2,PlantWild,train,cherry leaf spot | tomato septoria leaf spot
+3a7a58e0fa68aa79b35f8e17e5b862e354d7dac675c9c68583ac3aa11291df81,2,1,2,2,PlantWild,"test, train",cherry powdery mildew | cucumber powdery mildew
+3ae9873bfbed50999299b1972ad6d8333018f9257eb0a8d023eb7e2a2382ad31,2,1,2,2,PlantWild,"test, train",tomato early blight | tomato late blight
+3ba9989959e9d6e9d878f7bfdefcb2b030e18c6e6a3cf9307aa6fab811a6dc64,2,1,2,2,PlantWild,"test, train",apple black rot | grape black rot
+3bbecc3198e770ec09bbb9be567e6022fb0a2be426b49815b525c30c6411b655,2,1,2,2,PlantWild,"test, validation",bean rust | blueberry rust
+3bbf7bd7fe3073fcb9e10f644c53134756f05b662c730c9938654102b3ba56be,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+3cddb653e4361ac5b780d9be30d0ea093106665c38515907d74197c9f3e6398c,2,1,1,1,PlantWild,train,potato late blight
+3d824b7bad9bde5883abe3650459fbee32cb18824a861d976488011b34c40932,2,1,2,2,PlantWild,"train, validation",apple mosaic virus | apple scab
+3f0734acbf78d769089e6663e3b555d03a0a2dbd977702847037ee38e9a7850f,2,1,2,2,PlantWild,"train, validation",apple rust | cherry powdery mildew
+3f5d96aed84ae96e2a46b2ca392011dceb2098b0ec137f2373ff97d8a3829b00,2,1,2,1,PlantWild,"train, validation",corn smut
+3fd657c62d17a92e1f4a7a40bd6344a59a8810f12df28e0014f38bf04b928284,2,1,2,2,PlantWild,"test, train",ginger sheath blight | rice sheath blight
+40007215cfb7d3f483bb0f5e4bdee367f4a6513b7103bbd71a14e3dd573e3e15,2,1,1,2,PlantWild,train,garlic leaf blight | garlic rust
+4015bb980b460420186180c5855c3579937c5952361a90fa5f7374c3f9776581,2,1,2,2,PlantWild,"test, train",cherry powdery mildew | grape downy mildew
+40177e2f7587e926fd37fd45a0e9615eaadb403df0def1f0897d7b52128dc928,2,1,2,1,PlantWild,"test, train",corn northern leaf blight
+4017bc13e1825503553ebf94b56d1f5053c1945d246f1ac5c2b1f01f38fa82ad,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+41c7723e9b3bb6442dd3877bdcf5af0c9eb372d0b9e4ec96eb62af495fc5a31a,2,1,1,1,PlantWild,train,corn northern leaf blight
+41cdab2205db94f1489635f98ad826852b96445a332a1f4d835cc59a550cc199,2,1,2,2,PlantWild,"test, train",ginger leaf spot | ginger sheath blight
+43c9e761e2c8c82fcd646435cdd162607542b6786b0e6ded4225e9883b793f64,3,1,1,3,PlantWild,train,cucumber bacterial wilt | squash leaf | zucchini yellow mosaic virus
+440c5caae1739af7a4e8530fd16cf3a5d450a376ce315fbe0ccab2e326139606,2,2,1,2,"PlantDoc, PlantWild",test,Corn leaf blight | corn gray leaf spot
+46fef54c29e37263483a4ce095c2264c9bce05be9c320f00cb7022f438917db3,2,1,2,2,PlantWild,"train, validation",lettuce downy mildew | lettuce mosaic virus
+47d83a2e99d14b74deb413c422b4b36ac9488ee7fe944cfb9ddf1b0e970d797b,2,1,1,1,PlantWild,train,corn northern leaf blight
+481146ab0d2d9119d4b4d1490626038ba222eaa9b13d80f4665fe39ca0e1188e,2,1,1,2,PlantWild,train,tomato bacterial leaf spot | tomato septoria leaf spot
+482bbdc8dfefa75d96efd56ac9c48eba6553bed5d59769382487794e27129ab4,2,1,1,2,PlantWild,train,apple black rot | grape black rot
+488823d7e8c6337c5413bb36f1c33eeeab8372eae9709b9f81f8ff4d0af76ede,2,1,2,2,PlantWild,"test, train",ginger sheath blight | rice sheath blight
+49738f3491afbe9b28541525f238ba54ac0b248a6842edab2427a5ed998793b1,2,2,2,2,"PlantDoc, PlantWild","test, val",Strawberry leaf | strawberry leaf
+4a3edad8ddac2e893966f6f4b23d69ee99cc7da653b94c153e9aca18dec17c0b,2,1,2,1,PlantWild,"test, train",cabbage leaf
+4a83a325e5eb0ab2378cd6c97d346c96c5a3876afbe8f5e996756ebd1d8ffd56,2,1,1,2,PlantWild,train,tobacco leaf | tobacco mosaic virus
+4ac3d5b8364c8b618b4ba77ddfdbdce826605d191bb634e15dca742c528147bf,2,1,2,2,PlantWild,"test, train",apple rust | apple scab
+4c6d0d554578bf5f50af52a4538b62b6259b2df8d52b2b3cee8be0a3e02c1059,2,1,2,2,PlantWild,"test, train",broccoli downy mildew | lettuce downy mildew
+4c9d553aae1add3dfe61b1b3b7b9afee58e99a7e6a7066bef116039caa1f55d7,2,1,1,2,PlantWild,train,plum leaf | plum pocket disease
+4caf285642d0f1b45811a41fd595c145403373720bb9c05980e8a541ea9952f0,2,2,2,2,"PlantDoc, PlantWild","test, train",Potato leaf early blight | potato early blight
+4ce6f3493212f59ce90ee35814f2705790c02829135ec0aa955673b60b6969d6,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn northern leaf blight
+4d1ae3457366ec9dbd62ba162374f8fc35ee8cb0b1c08cffa84225d29eb4663f,2,1,2,2,PlantWild,"test, train",cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+4d6953efee6a27c9ecb070e6ca583eb97bd5b1c4c0082a6dfcea7b632321caf0,2,1,1,1,PlantWild,train,citrus canker
+4f1a8dec3cf61808c258c33437e394949db2a7eb7e5c556fa789c5132231bf01,3,2,2,3,"PlantDoc, PlantWild","train, val",Potato leaf early blight | potato early blight | tomato early blight
+4f52d7b4258c742f1ac02e2ff8d1d8e572c2a2c15a959221e0ab63cd89cefab2,2,2,2,2,"PlantDoc, PlantWild","train, val",Potato leaf early blight | potato early blight
+4f61f6324bf231c2b64c588566444af9bcae5ead0ae81279c654b47abb752e91,2,1,1,1,PlantWild,train,ginger leaf spot
+50cfd3469e014aac799f9259f95d9bd3f6e0369d486bffbb0453717c62e2e89f,2,2,1,2,"PlantDoc, PlantWild",train,Corn rust leaf | corn rust
+512395a4bf57a26d61d905ed8abac9f2b8abdcb77a91ada0369ced54db7b45f0,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Septoria leaf spot | tomato septoria leaf spot
+51a917e86f04d24f0a29eb85944a929a3eeaccf9b15334165c8b1b53f401602b,3,1,2,3,PlantWild,"train, validation",grape leaf spot | potato early blight | tomato early blight
+51d17be47ff1e4a7b733bc2879ddecb3927d031d0386c98f0e91a1033da9ffbe,2,1,1,2,PlantWild,train,tomato early blight | tomato late blight
+522bcea70d2e267a58b3d9aa153bfae5d199879d342d3eb12abfc73b6da8468e,2,1,1,2,PlantWild,test,corn gray leaf spot | corn northern leaf blight
+524daa81100ed880ec366a8bc34edd974cd322db042bf48ea8f2088194bd0fd4,2,2,1,2,"PlantDoc, PlantWild",train,Apple rust leaf | apple scab
+52f328e4521e6cbc1a22902e963ddc4287b676defb6443deabed28fe8810f80d,2,1,1,1,PlantWild,train,tomato late blight
+54842b5d942ef56595581b8234a436bc6b4940fa456174ad205d4236f9823bfe,2,1,1,1,PlantWild,train,cabbage leaf
+5506fddf0772153f39289672298379deb44628e1598c4f4f513da14dc7375acb,2,1,2,2,PlantWild,"test, train",cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+552b55a133d296b16a3af35aaab82171cc3d529df63cd33a44f858935a2fbde5,2,1,2,2,PlantWild,"test, train",tomato early blight | tomato late blight
+55ca0020138bcccd384ed45203a1a4a9cc31686bd3885957cd01490834ea883f,2,1,1,2,PlantWild,train,bean leaf | soybean leaf
+5694ab976529678827af0ea81acf9e0ed35f4b6fda31619d7c89590af4cd861d,2,2,2,2,"PlantDoc, PlantWild","train, validation",grape black rot | grape leaf black rot
+56ab1f44ca3f95bd358d349d14eba8ffa8b05aad1d3132e1f29ba41d3aea6857,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+56fc2e01ad1c73d0ce9d6010800bd848d6d617cace83ac53f19a36b1e0817db0,3,1,3,3,PlantWild,"test, train, validation",cherry leaf spot | eggplant cercospora leaf spot | tomato bacterial leaf spot
+570ec67a243b2c5088fe968b48c0c6810a41ac8d8f3a24314bb781d9ba2fae98,2,1,1,2,PlantWild,train,corn gray leaf spot | corn rust
+58e107994b7a7a836f48701ca169989d0858dad53854ef1dc52074856487df5f,2,1,2,2,PlantWild,"test, train",apple rust | blueberry rust
+5903981420c863ed6bbfe7b8cee8ec3d23337cacddc41a1e6794b03c558ef231,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn northern leaf blight
+5923775a4cb8ff783a133a5790d64c1c84a3852dfac7dd0a0435133897d2ed2d,4,1,1,4,PlantWild,train,potato early blight | tomato bacterial leaf spot | tomato early blight | tomato septoria leaf spot
+59cb98c88341ecc43a533903ecabc10f120117ff8c405e69fdeb8ea85c9d25ec,2,1,1,2,PlantWild,train,ginger sheath blight | rice sheath blight
+5a3bc16d15f9365064b191d7afa85855bd070ba846e283a245e7f8157d9500c4,2,2,1,2,"PlantDoc, PlantWild",train,Cherry leaf | cherry leaf
+5b308cd55247863d9d1f177f21a42224eddfa113cf895d53197fe6e96815060e,2,1,1,2,PlantWild,train,blueberry rust | corn rust
+5b57c891d72ee573a81da473cc89dc6e6458615d38fb4e93890b388a1ce007ad,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+5b9917e50cefe261c95354135ce440ca4dfa8a872285bed27d14f47f368b32a3,2,1,1,2,PlantWild,validation,tomato early blight | tomato septoria leaf spot
+5d43e7f641882b197841e5d331c8c87814fd5a573cb27cd6c5738d259d70daff,2,1,2,2,PlantWild,"train, validation",corn gray leaf spot | corn northern leaf blight
+5e472048573ab64f5163fa321e78bfa7452c319d57212bb684bb4c44689e1e7d,2,2,2,2,"PlantDoc, PlantWild","test, train",Tomato Septoria leaf spot | tomato early blight
+5fb95aeef21638c09143a6f15c39c65eb7be22e7c752730c648ed7b60c6d50d8,2,2,2,2,"PlantDoc, PlantWild","test, train",Apple Scab Leaf | apple scab
+5fdead8e8b437788292e2a83c309a14fe34a75c221cb345f9f4e1772559cde55,2,1,2,2,PlantWild,"test, train",cherry powdery mildew | cucumber powdery mildew
+5fead7eb53228ab43831ca399a6db220e440291f6d3da5df709b8bf2c6011ebb,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn northern leaf blight
+603919c583029d746a1e782823144058b66840aec03d3b3d8030d3803b01da23,3,1,1,3,PlantWild,train,celery early blight | tomato early blight | tomato septoria leaf spot
+604b5eaa283dfa2d1465d2b7ab08c974a8063db8a8e3085ff9261e65617829e5,2,1,2,2,PlantWild,"train, validation",garlic leaf blight | garlic rust
+61155c1c1618426413a4aeed3153f5ec72f5d608a99eb6a14c0087e1b702b5a3,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+6157fe8b9a90258a823969d9819e04b9fb7303e67c9351643895068b68bd1cac,2,1,2,2,PlantWild,"test, train",ginger sheath blight | rice sheath blight
+61684cd8f16dafeb5cbb6f7f97ca47bbcc48ebe73b298e47493d84603b4b75a6,2,2,2,2,"PlantDoc, PlantWild","train, validation",Corn leaf blight | corn gray leaf spot
+625f3a9669614a5385e6fc82107d5e53a35ae0cc3f17bf32bc48b9d7292ac38b,2,1,2,2,PlantWild,"test, train",corn northern leaf blight | corn rust
+6288835224c95ebbadf6253c9050df65d7864b18949faaf9d5a31faf8bedd316,2,1,2,2,PlantWild,"test, train",corn gray leaf spot | corn northern leaf blight
+63cb52dde792607328ae089d171fc6b252a3112b6bc4948b0df63c493da847d1,2,1,1,1,PlantWild,train,cauliflower alternaria leaf spot
+63cca761de835f182d103c06b4b0d3158501fae619956acbd9976078b7f1a06d,2,2,2,2,"PlantDoc, PlantWild","train, val",Tomato mold leaf | tomato leaf mold
+63dc881d32a5127088fa8ec4e4bf5c8c35db5c09b9ccab90fd7c29723108e285,2,1,1,2,PlantWild,train,tomato leaf | tomato leaf mold
+64a3a68af6f99f6eca8e566f244277ed9626f281d605baf267b11ea0f080bc86,2,1,1,2,PlantWild,train,corn gray leaf spot | corn northern leaf blight
+64c250e5e6b84952903fd3516519b7cefc9364fb009fdb2c38905da4fe47205c,2,2,1,2,"PlantDoc, PlantWild",train,Tomato leaf bacterial spot | tomato bacterial leaf spot
+676431791e350fc8b657019fb46f6f8ddce2dcc30812c8b2ddc2f9852ea0197f,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | potato early blight
+6777b30efc94f2146669dac0f018912297da34cb0f8ecdcdf09655cdfe8aff3b,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Septoria leaf spot | tomato septoria leaf spot
+67d06ad0545a0f410144e95da16b0ca61cb1e70f003539003436b295f51a1b03,2,1,2,1,PlantWild,"test, train",corn gray leaf spot
+68052aae0c0611e7e21229d59e6525e5cad59b21b5d10b3db83209668ffc7f4c,2,1,2,2,PlantWild,"test, train",tomato bacterial leaf spot | tomato late blight
+69136c37be3e72a9d86581ff6e7b82a5ae14e5eb21f43537f4ac26f15e72f9a3,2,1,2,2,PlantWild,"test, train",cherry leaf spot | plum leaf
+693bf375fa9261dcf56b76b0186a0ada79a7adb1c4c2aedc6494874a38570e9d,2,1,2,2,PlantWild,"train, validation",squash leaf | zucchini yellow mosaic virus
+69fcef346a429b1a0e101b1350b8b75cbc5fa5637b414d15cfbe8248bb1743cb,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | potato early blight
+6a29f666c60b114b7430fb9a75b52c209132bf71e9dc47ece0298115d144fb06,2,1,2,2,PlantWild,"train, validation",potato early blight | tomato early blight
+6aa91250faa45729379bb54dd5ae093d5f0fd8dc52d8c28897b13f0b29810428,2,1,1,2,PlantWild,train,tomato bacterial leaf spot | tomato septoria leaf spot
+6ae670ce5fcc26e159e08bca37c94426614d50c836b337e8bc645cd52579fde2,3,2,2,3,"PlantDoc, PlantWild","train, validation",Tomato Early blight leaf | potato early blight | tomato early blight
+6c159ae4eb306fb33de16a1a1519b52d3be1ee8b917c58af79f6218737ba500c,2,1,1,1,PlantWild,train,cabbage leaf
+6c1604818d71907f8219208176e0c5cafb6b2381de84039670ccd5bbe1f862c2,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+6c650a01eb7fd292f70020feeb5736d68961d35441c067fa022c3b0d467c8f34,2,1,2,2,PlantWild,"test, train",bean leaf | soybean leaf
+6dbafce15afe0813748b17c8ed900c7145e4fd72ac946cb727252fb817d32e96,2,2,1,2,"PlantDoc, PlantWild",train,Tomato mold leaf | tomato leaf mold
+6dd9640e79e5dda8309f5514c3addb76d8258e573b4563717deec0c4f7f4c4be,2,1,2,2,PlantWild,"train, validation",tomato bacterial leaf spot | tomato early blight
+6f0d00fbc5b1c97c4a79d8e4b9f071ccca7763f25e02b5115f0e52d8fa132e46,2,2,2,2,"PlantDoc, PlantWild","train, val",Tomato Septoria leaf spot | tomato septoria leaf spot
+6fabf44abcd77f1bceaf9f883d338fc805e9606e43059d51966a8915df4f7816,2,1,1,2,PlantWild,train,bell pepper leaf | bell pepper leaf spot
+7013d4ba8af2ad9de143f47732b28a7315480f359b6f48f225e11a91af6599e5,2,2,2,1,"PlantDoc, PlantWild","test, train",grape leaf
+71f29fe5eecf0731c3e5b7fdd6e0fe673bf2a267abdaab61c59ae0156838f59f,2,1,1,2,PlantWild,train,cherry powdery mildew | squash powdery mildew
+7294e373203433e8d9d24fb15246b95e2a297e9bf830998ecb2340f438b4e5f5,2,1,1,2,PlantWild,train,tomato leaf mold | tomato septoria leaf spot
+72e528891dbc9570460b77b5e38fb66ecdbecf7f410297910d27e96ad914d8b3,2,1,1,2,PlantWild,train,tomato bacterial leaf spot | tomato septoria leaf spot
+737e1f31a1264b318928641120cdcf20aef49bf65380a2e8222f138b9803e6e4,2,1,2,2,PlantWild,"test, train",cucumber leaf | squash powdery mildew
+744f216c30dce2030df4035be2fbdd2ae1cbd01d5109be46367c102ff23a64d1,2,1,1,1,PlantWild,train,tomato late blight
+74f54299de6d844ebe0f7236aaf1f3794a483268566583cf370b9d1a819171ce,2,1,2,2,PlantWild,"test, train",cucumber powdery mildew | grape downy mildew
+753b1b822832efe0192feface83d85616afd85b82b5202453a4ed321a15dd586,2,1,2,2,PlantWild,"train, validation",tomato bacterial leaf spot | tomato septoria leaf spot
+7542662166ea8745f881b1fd65a954b358ed46d938c3f8eead9dcbd8fbcedacf,2,1,1,2,PlantWild,train,potato early blight | potato late blight
+756c9bfd9ac7b82a5e48e40c5644cb627edebd88dba0d8b31836747613c40123,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+757b7b50a83186b749d5e1816de32f103595a7b0076c00c3c9709811233df54d,2,1,1,2,PlantWild,test,cucumber bacterial wilt | cucumber leaf
+76ddcf6c43447628d1e4a861739c53f26ad1d1e558990555aeb653f5f4e8499e,2,1,1,1,PlantWild,train,citrus canker
+76f46958a33451750657201850056f761478662c576a2e1a50edb36303276e97,2,1,1,2,PlantWild,train,apple black rot | apple scab
+771952526f82e5e5cb52c7da95e924167603fe4f1490b7942fa1fd5dead9fdc6,3,1,1,3,PlantWild,train,potato early blight | tomato bacterial leaf spot | tomato septoria leaf spot
+7727464cb354aaefa0a63628f018612719f5f386c9cff8405ab4508bb1f1e44f,3,2,2,3,"PlantDoc, PlantWild","train, validation",Bell_pepper leaf spot | bell pepper leaf spot | tomato septoria leaf spot
+7819c6a8f8e5c93b2a26d92be8b08c09f19cd5eda63fdb251c7203acb759d739,2,1,1,2,PlantWild,train,squash leaf | zucchini yellow mosaic virus
+7885910ac8d584a706d6448390c24f77e4e36ada4a75ae58b354a5642d0448b4,2,2,1,2,"PlantDoc, PlantWild",test,Tomato Early blight leaf | tomato early blight
+7959fca57814573b285eb4291dd855c6ef47e7fc8c1c23ef7c2228fbbcdb9b69,2,1,1,2,PlantWild,train,corn gray leaf spot | corn northern leaf blight
+79fd753120b9a04683bd41e9dd4641665c7e4405693ebe191e7641ab5232579c,2,1,1,2,PlantWild,train,ginger sheath blight | rice sheath blight
+7a216c9c3f012c9931733ed78331623c6149de932062c0743d5f0e08fcc1ba4f,2,1,2,1,PlantWild,"test, train",apple leaf
+7a8bccf4b2285dafbec11adb37e4a1688e7241e1c23f67d71befab26a2b50deb,2,1,2,2,PlantWild,"test, train",grape downy mildew | grape leaf spot
+7ac1b05dde101d3b67080c452d6dfa2994f83a37e130ec8816efb715f15dbbf9,2,2,1,2,"PlantDoc, PlantWild",train,grape black rot | grape leaf black rot
+7ad2505b2450759411c9163ffdd5bbcb6cd7c0eb7172bd70a72bdb1f766083e0,2,1,1,1,PlantWild,train,soybean leaf
+7af798350c418b0034856bdc9f40e246e1d8fb2e14ea08eb490d650c2409bbbd,2,1,1,2,PlantWild,train,basil leaf | bell pepper leaf
+7b1d2e530096bc64f635180dace736a22112732f41c94c2b91194aedb910c210,2,1,1,1,PlantWild,train,raspberry leaf
+7d87881aa6ce9d4addc26957f2590a75a93175cd94ec94f25e45193a54be652a,2,1,1,2,PlantWild,train,broccoli leaf | cauliflower leaf
+7ddeca6e1e1995c7969faf349961844bdde8c254cb700d1cad7d584ac6005868,2,1,1,2,PlantWild,train,lettuce downy mildew | lettuce mosaic virus
+7f269a3b6ec36e1e1f027eb4ca1313d680849a45efb9759fc3b3ac67be733578,2,1,2,1,PlantWild,"test, train",citrus canker
+81bc4cba644987a6635d7f89e3062bd9c7c6c3022e4f87e89c6a9b95432849e0,2,1,1,2,PlantWild,train,apple black rot | apple rust
+8208db409c2667e50aa02cabb01a4cf3f8692dc8e556c15ed24e895d1483c1f1,2,1,1,2,PlantWild,train,cherry powdery mildew | peach leaf curl
+826aa929683f1b08878f268e98d5d9c5a7ffc862db6642f6963ef934a520e08e,2,1,1,2,PlantWild,train,potato late blight | tomato late blight
+82c339146e8298c4c8bf20cfc2f037c476ae8c0587a18a55253fff3ebf8ddd7e,2,1,2,2,PlantWild,"test, train",potato early blight | potato late blight
+83a5ca3dbc4a12d2b6782d9bb4abb696c9d711b1dcb8fa83f988055a64cbd627,3,1,2,3,PlantWild,"train, validation",bean halo blight | bell pepper leaf spot | eggplant cercospora leaf spot
+84dca953d734c184b66f944c267185dc7e2d1cbb134ff279baeaf01f6ecec10a,2,1,1,2,PlantWild,train,eggplant cercospora leaf spot | tomato septoria leaf spot
+85161728c306773fae03ca4d1dd3bf950dd6e2157031d8c3b8cf7fc461d44f70,2,2,2,2,"PlantDoc, PlantWild","train, val",Corn rust leaf | corn rust
+85a1effa57ad44f9009b6911fb0a29252afb87007a8f38a9eb681cec9795be48,2,1,1,2,PlantWild,test,apple mosaic virus | zucchini yellow mosaic virus
+86bbc637000510fb05836c3b0ecd43783ce002e4eb08f473aa8de7eae65b0e0d,2,1,1,2,PlantWild,train,grape leaf spot | maple tar spot
+86fe58e122ef7d3d36ae40d8fca7cb7a43b8baae36550f69fbffe8cfc9b408c7,2,1,1,2,PlantWild,test,garlic leaf blight | garlic rust
+880b93d1744261e885dd9827b55d60e330b521bda7a3c728c97921af986cf079,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Septoria leaf spot | tomato septoria leaf spot
+881ad3c2f583f105563e7b858b52cb68a75dbad79e08fd50a91ef94f988c5eb8,2,1,1,2,PlantWild,train,bean leaf | bean mosaic virus
+8825163e6ed481ad9f1c6b6f9b01836a37965b543ce6064ce3011a887c49ff9a,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+891bf90cb4a5bac7777b190f89224cb98dca1339dd79792ac35a208393678e7e,2,2,2,2,"PlantDoc, PlantWild","train, val",Squash Powdery mildew leaf | squash powdery mildew
+8942626a554683459e739fa0fd8e10b86dd088713e9ca209d4f7e5d3a2034782,2,1,1,2,PlantWild,train,tomato mosaic virus | tomato yellow leaf curl virus
+89505151f1435309f15791895f91ab36fb49499eed823842ac7452ee70b6594c,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn northern leaf blight
+89bf1764596140ba8096c9d8c8bc115207523cc7f03860ba86a900d8972414ce,2,1,2,2,PlantWild,"train, validation",potato early blight | potato late blight
+8a48ac7334ea035fd1dad80c743daf09a03b97e1002d9078d234366ffaf0b6b3,2,1,1,2,PlantWild,test,apple leaf | cherry leaf
+8ae9e7791fad6d57c8dbd3c38af286d0566723e5b50683cb524579c59bb10563,3,1,2,3,PlantWild,"test, train",cherry powdery mildew | lettuce downy mildew | squash powdery mildew
+8bebefbf5af250d1584054916d89ef34f70b7ea11640acfbe4f3a9165d24dbaa,2,1,2,1,PlantWild,"test, train",grape downy mildew
+8c1a8879f395e315197ced6e05bc634635a11e29ebca06570236c4cdb6256645,2,1,2,1,PlantWild,"test, train",banana panama disease
+8d00b3a3c6a0754bbfa6d6079a3b99bb1fa3e5fb852ccfe163e8294548d00d60,2,1,1,2,PlantWild,train,tomato early blight | tomato late blight
+8d796e38dfab985e12c95722cbf2f1c1f73432cb7e1d1bc51a03a4abff3b3a07,2,1,1,2,PlantWild,train,eggplant cercospora leaf spot | tomato bacterial leaf spot
+8d7ce74b8249967dacc36342904f0a7b1da9aa36d1a9090cd5cf62549801b094,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | potato early blight
+8e6497665b7ff667327e5da5745171050467cd0f3be8afb1fe6560a1d3f6738e,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+8f22a1471132f061c984e6cdb3722ef1dee08e68374dac0d92aefa873151dc62,2,2,1,2,"PlantDoc, PlantWild",train,Corn Gray leaf spot | corn gray leaf spot
+8f35ba333229239be4d8b3e6cd02320886dea2f402739f81993e1cd3606a3c09,2,1,1,2,PlantWild,train,blueberry rust | coffee leaf rust
+8f838fce7ea5b00f55a5ae2788e8e1c814ceba5624cd39692a79f98e40a4d560,2,1,2,2,PlantWild,"train, validation",potato early blight | tomato late blight
+8fa39d17c1b91656fc7b710ed0791fa51dad2af5f20ed427f92108418641bb0a,2,1,1,2,PlantWild,train,lettuce downy mildew | lettuce mosaic virus
+8fc5e5632fb8c41fa3535ce2717b521866ff91c942ddcd4584ab159d42b91426,2,1,1,2,PlantWild,train,cherry leaf spot | tomato septoria leaf spot
+906353e02eea628e03dab1089fbeaf29332c03efbfcb1c21404fe51177f77cdd,2,1,1,2,PlantWild,train,celery early blight | tomato early blight
+90be26ee2fdffa9af3978f56ec17c42745f124a9e2a084d0c52471c4aca0441c,2,1,1,2,PlantWild,train,basil leaf | lettuce leaf
+9189b86eb63951bf8b48147b578a9250d4f012aef5865220bc3b25978c8dd79f,2,1,1,2,PlantWild,train,apple leaf | apple rust
+92b835820f7dce3cc41424e5db2a578d237fe5f1be164d5585eb54ede08d8cd5,2,1,1,1,PlantWild,train,citrus canker
+92c6741a2b662d8e14c429ac3e5c7eb293d94975aadd1fcc78f5e102a383aadf,2,2,2,2,"PlantDoc, PlantWild","train, validation",Corn rust leaf | corn rust
+92dee4c156df60a4a7658ccdd72a231fca297459e7e5f31bad98e2e72c740403,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | potato late blight
+930b7aa4c995a4e360d136e640fb70f0976975e8b6940e318c69e30289be79c3,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+945f89ebce016c18e2ff58ec6d8e7cb18691ca68e8f25c0156678ca62d3ee73a,2,1,1,2,PlantWild,train,cherry powdery mildew | grape downy mildew
+9564fb41e4b31345aeb76c204be4824d8e27d0881fdff0afeff2cb56a3b8b3d2,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | tomato early blight
+95ce01c35811b34f1e002d1127dea03213092a60ea368e6ad88a38ef4e85254a,2,1,2,2,PlantWild,"train, validation",tomato bacterial leaf spot | tomato septoria leaf spot
+95df6eac48fce5192f2fc51b7fc980ab76bac2dadeec7b8aff1935c72b57c1e3,4,1,2,4,PlantWild,"test, train",cherry leaf spot | eggplant cercospora leaf spot | tomato leaf mold | tomato septoria leaf spot
+95ed8400557b78cdc693bece06951f223e4dc7066ba3b2239ff8d476500301cc,2,1,1,2,PlantWild,train,tomato mosaic virus | tomato yellow leaf curl virus
+9636b13f0587bdff4f06bd9dd66077b21799776499bfde3c469ab59e91d587d1,3,1,2,2,PlantWild,"test, validation",bean halo blight | potato late blight
+965b2804d52b1ec57e2e67ec0adedf7761cb956ada47350158edb132411fb6e2,4,1,3,4,PlantWild,"test, train, validation",bean halo blight | grape leaf spot | potato early blight | tomato bacterial leaf spot
+96872ed67c31719e91e0d0aef7ac1dba3762d75a800de80a10fd76a88d773b9d,2,1,1,2,PlantWild,train,tomato early blight | tomato yellow leaf curl virus
+97d9d544dfff7c24df62d63e89de7d271d4bc0c9083c767b09c81fee592b1cce,2,1,1,2,PlantWild,train,raspberry leaf | strawberry leaf
+98089e532887258cce7933b90fb2707cf9dab044fb6651f390804b9948da6049,2,1,2,1,PlantWild,"train, validation",ginger leaf spot
+9842b35b7947f1baf3f83dffad190623eee14370e1096da7635bc5025d835eba,2,2,1,2,"PlantDoc, PlantWild",train,Tomato mold leaf | tomato leaf mold
+986e414182277b021c147bf024e84540c5ffa92f8273469c27da1b7ec35a2567,2,1,2,2,PlantWild,"test, train",ginger leaf spot | ginger sheath blight
+98b59e9d47643b8f9c108a1961eda1b363e162871ccfbe16f056c4dedd03cedc,2,1,1,1,PlantWild,train,citrus canker
+98b5d5934ed0733a80eeee2960fe9881117b13efaee851f8587e93aad2767f1e,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+98f059431fdb13649a8a6525b19d1dcc0c57e748ed6a6a605905fd0a0df29fa7,2,1,1,1,PlantWild,train,rice leaf
+9919278f7ce2326aa491c21db76a42c48b33e99d336bcd1e1d42e3af0fcb5a0e,2,1,1,1,PlantWild,train,cherry leaf
+99c0a3a63c127e376a4120007fcc81797ec8248cf95a8020510e46f602590335,2,2,2,2,"PlantDoc, PlantWild","test, train",grape black rot | grape leaf black rot
+9a83f0507e08947cb4c6563ba4b080d32bfec11253d66292c0241cbed810f458,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Septoria leaf spot | tomato bacterial leaf spot
+9b2ebef9d5c7a246f952b85481b83e90de51dad6d03b142be65b01d45685c475,2,1,1,1,PlantWild,train,garlic rust
+9b5dee113131e9f3b690b46e2a3e4eec551051d86c24decb4f68e57400e03f85,2,2,1,2,"PlantDoc, PlantWild",train,Tomato leaf late blight | tomato late blight
+9b826f8b9422f213956b200f6dd0cb1c0c42054014c415fe83a3cf8fe4b44660,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+9c2be5f4496b1b4e3e3deb642b88dab5c62e313ea472eceb746c63ba607d90f1,2,1,2,2,PlantWild,"train, validation",apple leaf | strawberry leaf
+9d0eb37d6b527af99d1e0bf743313ccdde0ccaa3a6424162eca698f23efd030b,2,1,1,2,PlantWild,test,garlic leaf blight | garlic rust
+9d23c3863a3db6c8a88e3da9d57c762dfdb1e93a9ba1472133cf59665aeef329,2,1,1,2,PlantWild,train,basil leaf | bell pepper leaf
+9da4ff075445afdff1c02775af9dd0e83d158249606b7e2f8543dcb664e4aef0,2,1,1,2,PlantWild,train,potato late blight | tomato late blight
+9e0aa9e4f32dfb9948e166f455feb660726fe5a986e070c6a23b2a03d723bd71,2,1,1,2,PlantWild,train,apple rust | bean rust
+9ea8ccaef82c9d560aefc6f0ff18f2489e0c8c9527071bfd8f5d2eb83487258f,2,1,2,2,PlantWild,"test, train",tomato early blight | tomato late blight
+9f8d144be3cf5b095fd9c5d54dc13322e9e838913f7289b24560dd9b4676ef11,2,1,2,2,PlantWild,"train, validation",potato leaf | tomato leaf
+a09bc77f43485b7af5429d3579772c0e066444c70e39fe04e77329f8927a3ffd,2,2,2,2,"PlantDoc, PlantWild","test, train",grape black rot | grape leaf black rot
+a115cdb53d1e8e0bd79c8ec8c431f396b29b83fc8de3064380d639ba6637ac65,2,1,1,2,PlantWild,train,potato early blight | potato late blight
+a1255e7b66187d2e38405c71611029eb03dfefc41049621f225006df711f2488,2,1,2,2,PlantWild,"train, validation",broccoli downy mildew | cabbage alternaria leaf spot
+a130e729c69acb811c625de8317908666ce64d956e92b2a1eaf1e7b687453a46,2,1,2,2,PlantWild,"test, train",bean leaf | soybean leaf
+a1473169c74ee6ee2cb6d658b6de2a27ed2adc1afe9aaa0bfe730665ac571f01,2,2,2,2,"PlantDoc, PlantWild","train, val",Squash Powdery mildew leaf | cucumber powdery mildew
+a168b286abf0da7a41ee9a997bc1ae4f03e07b4dec1f2d15b720488641629064,2,2,2,2,"PlantDoc, PlantWild","train, val",Tomato Early blight leaf | tomato early blight
+a17d093afa7db1fc94cf6e9a1c17ae545684601c83a02585db49c463f101a4df,2,1,2,2,PlantWild,"train, validation",apple leaf | cherry leaf
+a19302903e40df7d09f848114ce2701b3c95158748da95326faa0929fb52fc3d,2,1,1,2,PlantWild,train,cucumber powdery mildew | squash powdery mildew
+a1dd65509a5675c546257e05a868b8ae28bb13f3d8dfa33bb186f2971ecf26e7,2,1,1,1,PlantWild,train,grape downy mildew
+a22d30e4aa0db2141108c2c7b44c59831a8d83c667d40b9214e4a5135fdbe63d,2,2,1,2,"PlantDoc, PlantWild",train,Blueberry leaf | blueberry leaf
+a230f0f7f35b6f2c1473259c429f68537a9332545bac2a59c5940620cae3ff4c,2,2,2,2,"PlantDoc, PlantWild","test, validation",Blueberry leaf | blueberry leaf
+a25d90501be95a4c561e6a62b9795c9422b031b6a52ec6c3452b83b980aba209,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+a2afa9dfdef85820b5213b3d915c62c9f0477c063ef4bf43b82fd61a76ef951b,2,1,1,2,PlantWild,train,bell pepper leaf spot | eggplant cercospora leaf spot
+a2dfb663b170c4ea2865f1bde9096d914ab84ce73364bde6058e88ba50a24222,2,1,1,2,PlantWild,train,tomato mosaic virus | tomato yellow leaf curl virus
+a2dfc65c915313158b41c3e7ef2efdf649f38ec4b422e3bc320405040d9f1850,3,1,2,3,PlantWild,"test, train",cabbage alternaria leaf spot | potato early blight | tomato early blight
+a3a8154506fd41d31416b81fce8b9b80e0bad722353b6484789ca898c295843d,3,1,1,3,PlantWild,train,grape leaf spot | tomato early blight | tomato leaf mold
+a3df11a3a682e8eac140b516851ffdc8ac2bd4d3ba8ea00532389dd32da08b58,2,1,1,2,PlantWild,train,blueberry rust | cherry leaf spot
+a558f3f3cb112ed9373b0bb30b8733926235c14aea8d2e3e36406e38a6c330cb,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+a61207c15c1dbce16217cbec30f6ffcc30026a82db6ae9a1923278e714bf4786,4,1,2,3,PlantWild,"test, train",potato late blight | tomato early blight | tomato late blight
+a68b6ce94070859c277e10b683309278105978808a18da875ae988855b4036a1,2,1,1,2,PlantWild,train,potato early blight | potato late blight
+a6ffecba2800a20fe767858274ba84155a67e81247ba4dd9383985f5820e4f86,2,2,1,2,"PlantDoc, PlantWild",train,Strawberry leaf | strawberry leaf
+a75b1b2ba7c92af4b67eb39fc13796f19d9dd77f3bcfa79ab067e55548b73f6b,2,1,1,2,PlantWild,train,cauliflower alternaria leaf spot | cauliflower leaf
+a7d909e76254a619a5590da1110c2f16b74849df89686bcf2fbd3fe26978a6b3,2,2,1,2,"PlantDoc, PlantWild",train,grape black rot | grape leaf black rot
+a93654f5a7e465dc4efe74334b2d8042441d7ebad1dd4cfbfcd37dff8c242f05,2,1,2,2,PlantWild,"test, train",cucumber powdery mildew | squash powdery mildew
+a99c279d145b456ce0cb5b6508e4fb74c855259b70e3e0cb759297088cbf8ab2,2,1,1,2,PlantWild,train,tomato early blight | tomato leaf mold
+a9fc7f6e0824643a30d6801246a17b38f32c9d3b9e1760d8908d6f705b6d536a,2,1,1,1,PlantWild,train,bean rust
+aae4e2f3e70ec54535e9dae3b0eb239b87eacd3aad17faa04f7be881fd0d46c1,2,1,1,2,PlantWild,test,basil leaf | bell pepper leaf
+ab24b1762a73deb5f3f4c45ba6235e01db780214dc685d422e082fca3e626d02,2,1,1,2,PlantWild,train,tomato leaf | tomato leaf mold
+abac2b3be04eacd4e16ee084899db04e69151a7a8f71396b4c07d716f34f6d9e,2,1,1,1,PlantWild,test,cabbage leaf
+abbe9fc607b426d7dcd0abfc35943c7221adb9835d23e2a94265b0edac1f18b9,2,1,1,2,PlantWild,train,lettuce downy mildew | lettuce mosaic virus
+abeb9d58f44c982d16c7e7b713195d3ae84c436bbb6d754f650abe5882669080,2,1,1,2,PlantWild,validation,cucumber powdery mildew | squash powdery mildew
+ac1da14ab2a6c4ad8a5731af70a3a91b1b0feedc3f4e92395480e9f822a8cd13,2,1,1,2,PlantWild,train,corn gray leaf spot | corn northern leaf blight
+ac1f4363c0164cecba87d35949b8ecb76349200f0342cdfd381541c274696959,2,1,1,2,PlantWild,train,squash leaf | zucchini yellow mosaic virus
+ad29165e997b156a23e88914a63182369676a3da0d4ba515eb47021499df7fbb,2,1,2,2,PlantWild,"test, train",bean leaf | bean rust
+ad2b47a5824d8d013d014663df8fb64f5f27d1353da9b7c8f23ab23d6c1c50f5,3,1,3,3,PlantWild,"test, train, validation",basil downy mildew | cucumber powdery mildew | lettuce downy mildew
+ad5552668530c4aeb836eadb3c08cc2d22dd053a3e156d046e243c6ad5c7c751,2,2,2,2,"PlantDoc, PlantWild","train, val",Potato leaf early blight | potato late blight
+adaee93874d17252870b7d4a49e8941af36309a0d1889afabd67aaf80fc0a261,2,2,2,2,"PlantDoc, PlantWild","train, val",Potato leaf early blight | potato late blight
+add4ac0670d36b2ec8ebe02e2c8db3a62537dcbf10cf9987317514a3ae5a5c00,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+ae7d83e4ba9e6c30fa39086919a840a99373bfc696b1e4b87930ebe3d2f33244,2,2,2,2,"PlantDoc, PlantWild","train, validation",Soyabean leaf | soybean leaf
+aea6c0ca1aa122863dbcbb482c853bf5dd361125945b1e59b154c175736f48ee,2,2,2,2,"PlantDoc, PlantWild","train, val",Corn rust leaf | corn rust
+af78b1dbf71da531359be4712879c0edb9bb4451b750629e41e793bbb264fd50,2,1,1,2,PlantWild,train,basil leaf | lettuce leaf
+af9b4710ec2371fc6e51e84fa8293ab8738a8fd89551e842821ec55f190fe179,2,1,2,2,PlantWild,"test, train",ginger sheath blight | rice sheath blight
+b0c8d28f354dad62064b067dec837dfd3b55fcd4140aeda4c331ee2dfb3f5bb3,2,1,1,1,PlantWild,train,banana panama disease
+b1316b214c4ad311bc3678b1153a793a3d8b897dba16f605a28f7f3d0bd61cde,2,1,2,1,PlantWild,"test, train",grape leaf spot
+b1748774c116b5d23f482df30d292de53b86a1bceeccd5ed820c8784fc30fe0d,2,1,1,2,PlantWild,test,potato late blight | tomato late blight
+b28a9de7d36f62abe24ac3fa019aacb9bd55f0c2fd4c720841a531d0910f63bf,2,1,2,2,PlantWild,"train, validation",tomato mosaic virus | tomato yellow leaf curl virus
+b2970f4fdf5ee1328c860970fbbaee8275340e4e0b40a4c79605bc053f3f66e7,2,1,2,2,PlantWild,"test, train",tomato bacterial leaf spot | tomato septoria leaf spot
+b43be7f73c854a951534fec71ff47bee364d0571dd8cb33b67534969823e9417,2,1,2,1,PlantWild,"train, validation",cabbage leaf
+b58c175566d29da72957f8bad2c33c48dfbe28edf132c15625459572b172e2b8,2,2,1,2,"PlantDoc, PlantWild",train,Corn Gray leaf spot | corn gray leaf spot
+b61c33c326559fedbfe389fe494bca374b58179d81b599750bebad4865a9491d,2,2,2,2,"PlantDoc, PlantWild","train, validation",Peach leaf | peach leaf
+b6baeb77b10174afadd0bc964c17579062fb5ff208cc01e960ee14973bc7876a,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn gray leaf spot
+b6e22b77a4a300b50c6114840e0cff2304afb5d6bc038a095d4d99d7ab5d8136,2,1,2,1,PlantWild,"test, train",citrus canker
+b7028097fd9d0f880ba0c3cae23448c670a9d0bfe3cc90ab2a6ba99a302865c0,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+b71e3bc4ef90791efd0758c06d749ec244771741150f785fdf30ec62789fccce,2,1,1,2,PlantWild,train,apple black rot | apple scab
+b7b59f44804b08b3ebb2ab36c3c594a8090799080263f1ae06a58a95a22c2ac0,2,2,2,2,"PlantDoc, PlantWild","train, val",grape black rot | grape leaf black rot
+b7eee7fa2ff9756cf6704dc4f82e5fdf1a3cb02ae71cacc87e4a359784c72f32,2,1,1,2,PlantWild,train,cucumber angular leaf spot | cucumber powdery mildew
+b8a28d58a7208da069ad08f37b0c1b0bf69098016f8c678118604bb09d2f1dd2,2,2,1,2,"PlantDoc, PlantWild",train,Apple rust leaf | apple rust
+b8bf5cd567d3cae067f2fb0e4d7c6278e8acf50d89e39718c3db8ec848a71eb5,5,1,2,5,PlantWild,"test, train",cabbage alternaria leaf spot | cauliflower alternaria leaf spot | eggplant cercospora leaf spot | grape leaf spot | tomato bacterial leaf spot
+b97f9d258a685730eceef6325bbd2595599e5b4e854dc04300349a29aa16fba5,2,1,1,2,PlantWild,train,tomato early blight | tomato leaf mold
+b9889bdbbafd2f34d75638a524c64badfb1525123ebbc5ca5cf907cad0208137,2,1,2,2,PlantWild,"test, train",corn gray leaf spot | corn northern leaf blight
+ba9387abc45e7906047f7b5c0c41634a0062753d9dcaa7c72c84acd234d00d21,2,2,1,2,"PlantDoc, PlantWild",train,Corn rust leaf | corn rust
+bab98c5fb29bd678f610e99101c74dc3909d5199af5eac62e592c4c6d431c236,2,1,2,2,PlantWild,"train, validation",grape leaf | strawberry leaf
+bb1f4bb14ad6e37e6837150048edd98543b96cec6ed30bea993cd26423cd864a,2,1,1,1,PlantWild,train,garlic rust
+bc4f4db40fc21cb7c3363ec9b55741b52f2b6bdf84bd74d401eda7ea80903e69,2,1,2,2,PlantWild,"train, validation",garlic leaf | garlic leaf blight
+bccd6645f206c3abdd0be74eb2aba6959386d48cc345db77354e95c4b16e4d8c,2,1,2,2,PlantWild,"test, train",tomato leaf | tomato leaf mold
+bcfed76e05c666f4ab2b591ce698aef791b05d193f2243c48f1792fd15617d71,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+bd539d3ed39a47b0d3c04df31fd09126f5bac944344ae1d60dee286e99248ef1,2,1,2,1,PlantWild,"test, train",potato early blight
+be29958fbe16af55e12c36b5b56e165516873a10439ccaeeeb963011c97cac13,2,1,2,2,PlantWild,"test, train",basil leaf | bell pepper leaf
+be9e9f5cfbcd204f3ebd8c54a59c7e4157638c4db749e98488e6dd16578acca0,2,1,2,1,PlantWild,"test, train",garlic rust
+c063ea0c9ad3302c45d414776d122f3f860c0b9307cfb84e03d843db7c67d4ec,2,2,2,2,"PlantDoc, PlantWild","test, train",Tomato leaf late blight | tomato bacterial leaf spot
+c0cc58aeb9af270e4d51f39282c0f15d17d5dda67114ceee200e47ceab9b8c95,2,2,1,2,"PlantDoc, PlantWild",train,Corn rust leaf | corn rust
+c21a20447be4cddd270e2615d104c2592692c795799078993361f0facea3a36c,2,1,2,2,PlantWild,"test, validation",bell pepper leaf spot | tomato septoria leaf spot
+c293b969065094134b5dd96e1ea7e158cf79b01f8c67a5fc403216905563c974,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | potato early blight
+c32486fd4032c493252070509f68a01aae80399556d875e2d455eb1092f13622,2,1,2,2,PlantWild,"train, validation",apple mosaic virus | tomato mosaic virus
+c34c5a98bbd4f1b846ab65aba2a6c7c8b0e040a306420b3e658d915e29cfc733,2,1,2,2,PlantWild,"train, validation",tomato bacterial leaf spot | tomato late blight
+c36efa96e728d4f821a655b29a70132b0dd79261c25422fc932859c01bed6483,2,2,1,2,"PlantDoc, PlantWild",train,Apple Scab Leaf | apple scab
+c580127e47fb1ce1e635b01fc0472163b1631124ec16143edf4c9a00f572327c,2,1,2,2,PlantWild,"train, validation",grape leaf | grape leaf spot
+c59ed023ab84a6df7f1eb0b1b538629e118f1bca95b147bd489a939485ea98e8,2,1,2,2,PlantWild,"test, train",bell pepper leaf | tomato leaf
+c7663985b77d22bf6a7fc91c65686432b910a35784875c1d964d0999cd4ddf60,2,1,2,2,PlantWild,"test, train",tomato early blight | tomato late blight
+c79c78c57eb331123b05d08e4d7ba2bb52bd5dd429a37a435b2f930f0230a2ef,2,1,1,2,PlantWild,train,bean halo blight | cucumber angular leaf spot
+c94d957b20467558fbaa1e393e9676e29dbfaa2b85c8563cd5b920a7d16fd77f,2,2,1,2,"PlantDoc, PlantWild",train,Corn Gray leaf spot | corn gray leaf spot
+cb6bede4794737064f3a9f0e08957f97519ad0b227ca5359a92959df8929de3b,2,1,2,2,PlantWild,"test, train",blueberry rust | coffee leaf rust
+cbab60e4f0e22d1a9fc7ef51e3b1ed4208b4872f527137150dfa1e44273cc662,2,1,1,2,PlantWild,train,garlic leaf blight | ginger leaf spot
+cbe51b12bed91050e1a2e1e296babe20222706b67ee057ae70a9959d7c8a81e5,2,1,1,2,PlantWild,train,corn gray leaf spot | corn northern leaf blight
+cbf1660e143511f509608234a9a701b808e6eaec42a1c1eb5d13dd41d07d43f2,2,1,2,2,PlantWild,"test, train",lettuce downy mildew | lettuce mosaic virus
+ccd9ef145008022331552a25a1fbddd215c3705082ec75efd9cffcd3672ae8c5,2,2,2,2,"PlantDoc, PlantWild","test, train",Bell_pepper leaf | bell pepper leaf
+cd4ab9429f1dffc78c355bc803d363a47a92cf3f49dbec69351f3ab29a004d92,2,1,1,2,PlantWild,train,basil downy mildew | lettuce downy mildew
+cdb5a7a37b64eaa9d10cad946be6dd2c1c48345963500275e6a95a5fb04a8a0a,2,1,1,2,PlantWild,train,grape black rot | grape downy mildew
+cdc37c2ddeb38dbc64a78148f64223230a486404ce9ee94527751f0fab41e6d6,2,2,1,2,"PlantDoc, PlantWild",train,Corn leaf blight | corn gray leaf spot
+cea4ccca31b459064a403393ffea39a1c2a67e77c508ddfdcb0e23af92645177,2,1,2,2,PlantWild,"train, validation",celery early blight | celery leaf
+cea6462b2c2e7206109ebd2fdf88625847364707ee9070f92c30449205acc865,2,1,1,2,PlantWild,train,tomato bacterial leaf spot | tomato septoria leaf spot
+cf6f3e5c70308ca46fb6ea1c7931e172efd5a064dce702bb5b0b8ce32d3414f0,2,1,2,2,PlantWild,"test, validation",potato early blight | potato late blight
+d02ce16630c3a7e9face42eeffba7514ff51c68a9066e8e67055dbc60c812cf7,2,1,2,1,PlantWild,"train, validation",corn northern leaf blight
+d07894a3fbe8568a1115de0b30482ca3e526f0fc7939d96b1553852e7fe933f5,2,1,1,2,PlantWild,train,lettuce mosaic virus | zucchini yellow mosaic virus
+d0d65a48c4abd35fc5054e3159c7da1a9831edf9d99a5e14d0f5d0a34cc7987c,2,1,1,2,PlantWild,train,tomato bacterial leaf spot | tomato septoria leaf spot
+d1d943d8f43ca8bbb9c3e73bdfdcbd74af1326643a851fbdf60e2f85b4d1200e,2,1,2,2,PlantWild,"train, validation",ginger sheath blight | rice sheath blight
+d335de0aeb36d5127592a6c5b33cc02e5e9e9bff688500e71cd338736329cf1c,2,2,2,2,"PlantDoc, PlantWild","test, train",Corn Gray leaf spot | corn gray leaf spot
+d49727de94e5e2ace98cf9c1cafb1d3dab598b14ae60775d2da276059639b47f,2,1,1,2,PlantWild,train,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+d4b63509628351d51cf436a8651e3df30cb52e077a6c0adb295240bb5803f61b,2,1,1,2,PlantWild,train,bean leaf | bean mosaic virus
+d5e9cfde348f7a10ed4e8ae286a99a663eeef74cb0831e7136d42781b2580d32,2,1,2,2,PlantWild,"train, validation",tomato bacterial leaf spot | tomato septoria leaf spot
+d73ea8f64acf03337761d262d412cfa17b6b4e41f92bcc27dc91f1370ccccf32,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+d7dc0aea97594cd3edf2c965d52298f6d9fa46db17d6cc29d9c6cc72acdca049,2,2,1,2,"PlantDoc, PlantWild",train,Tomato mold leaf | tomato leaf mold
+d8423ce9f4e7f341a95384097bbee1647223767184b89fdcd0349f927a1af88a,2,1,2,1,PlantWild,"train, validation",banana panama disease
+d9184e763d4bab679a6227ddbacc931f2b869df0c0c1d7a4fd57b54c33951004,2,2,1,2,"PlantDoc, PlantWild",train,Tomato Early blight leaf | tomato early blight
+da90bf7612422a081deeef6f5f1546d51f45e570aef929de6d99f37d9fab2cf1,2,1,2,2,PlantWild,"test, train",lettuce mosaic virus | zucchini yellow mosaic virus
+dadaf8136f1d031289d1df21ea5b685db22cfc99823b13d3886626936c0e327f,2,1,1,2,PlantWild,train,potato early blight | tomato early blight
+db5a2cc1d8bce20272196656770678cdb742627bf6c8d50dfa8d125dac9ec768,2,1,2,2,PlantWild,"test, train",tomato bacterial leaf spot | tomato septoria leaf spot
+dda645f592f2dfdc67176c2c50fe20f787299f2b8f4eb16773bda2cc2b1a363e,2,1,2,2,PlantWild,"train, validation",cucumber leaf | cucumber powdery mildew
+de379d4358356de272c96d14e2940fa348871389caa3efec148963059d22c5e4,2,2,2,2,"PlantDoc, PlantWild","train, validation",Corn rust leaf | corn rust
+de3dd6a41dd92854aaece1dbc37fcf6cc79d31e01960d815a555ec4aa2cb1fe7,3,1,2,3,PlantWild,"train, validation",apple mosaic virus | bean mosaic virus | tomato mosaic virus
+de7f200bceaa19c462e2e8ea63015eb2cc95ef37ff60192b4e02b4c5b261ec16,2,2,2,2,"PlantDoc, PlantWild","train, validation",Tomato Septoria leaf spot | tomato septoria leaf spot
+df41330d91dd187a28725d5fcb5d4999a64e3c3d5f718aa0f72ea49e5418c0a1,2,1,2,1,PlantWild,"test, train",cherry leaf
+dfc003d79f390792dbf78d0fbf53f9a223beee44645ea2408d093b445dfd3c3e,2,1,2,2,PlantWild,"test, validation",potato early blight | tomato early blight
+e08f156ee9bae5f2a4510e5c9e3573b9f8c5050f5a069319358d309a8d8c736b,2,1,1,2,PlantWild,train,tomato early blight | tomato late blight
+e16b58e12860cdba4b27325e792d46a611fcda8cdf76c2ff79b525b3048595fe,2,1,2,2,PlantWild,"test, train",coffee leaf | coffee leaf rust
+e1a4886a616d87a36c595b98473a0cb8f8754bbc63c4160b3de7ab54e8ca7ce3,2,1,2,1,PlantWild,"test, train",plum leaf
+e1d3f336c7cd3356be00eb1c3e81fe0542fa3cd375ad65217572a82b8581147c,2,1,2,1,PlantWild,"test, train",tomato leaf
+e35898e2767a238a37f5ac729231b37af2c13bd826c25660be3cede2ce2fc888,2,1,2,2,PlantWild,"test, validation",bean leaf | soybean leaf
+e4eea2e36ac92802380796d6a1a77cfa013de7166d3911817f9db6c9a59287f9,2,2,1,2,"PlantDoc, PlantWild",train,grape black rot | grape leaf black rot
+e5667cd38e0d22dee156888943ed269c081152412b7e68814321bb51f2c53735,2,1,1,2,PlantWild,validation,bean leaf | bean rust
+e64969c324e6981d478bfff5c9099da715e0bdd974b2ea7a7acd62fa8ee63af0,2,2,2,2,"PlantDoc, PlantWild","test, train",grape black rot | grape leaf black rot
+e671fbf6ff1fa98750f942e19b0d4cb9f4aea346a796a8565cca1f16773da82b,2,1,1,1,PlantWild,train,tomato late blight
+e74c92b6efd45c8d9f4b5aa973672f3e6407680d86a13d1a979a15b2d788f419,2,1,1,2,PlantWild,train,bean rust | blueberry rust
+e785cfb0fc7c469cfedbb18e9006c948cfe9ddc4bccb7486f19f080d8ca0d52d,2,1,2,2,PlantWild,"test, train",tobacco leaf | tobacco mosaic virus
+e8fba0624046c3e0d1c8357b31005954829fd92f51cfa110a9c833c040144f20,2,1,2,2,PlantWild,"train, validation",potato early blight | tomato early blight
+ea02cef5fd85d3085fa66fe25fc99ff5dd47295ed733e039ebe662bfb23f70e1,2,1,2,2,PlantWild,"train, validation",lettuce downy mildew | lettuce mosaic virus
+eab15b1b9810088f642e38a3039dfbecf839f0fccc41812d084130fb361291ed,2,1,1,2,PlantWild,train,lettuce downy mildew | lettuce mosaic virus
+ebe90dbada6168b83e0e57b2f3b16af9ea97c3ccef2598f14642fab68cbef708,2,2,2,2,"PlantDoc, PlantWild","test, train",Tomato leaf bacterial spot | tomato bacterial leaf spot
+ede10a16798c9df440b9191ceafe8209d93286537eba8e17b2068da71beb30eb,2,1,1,2,PlantWild,train,tomato mosaic virus | zucchini yellow mosaic virus
+ee443d56f4f93689fa3add743a487104d194b15e06a0917a39b92b347543587b,2,1,2,2,PlantWild,"test, train",potato early blight | tomato early blight
+eec2402f9fc2eb67c3a8297b27be3fb8f5bbd861323636688054a86e8df6ec89,2,2,2,2,"PlantDoc, PlantWild","train, validation",Corn leaf blight | corn northern leaf blight
+ef45d8877b6759ff5733874a59cd9216ab1fcf2253315a9ea35eb1683b42a7f7,3,1,1,3,PlantWild,train,eggplant cercospora leaf spot | tomato bacterial leaf spot | tomato septoria leaf spot
+f07c0b5b54092616a9d56de9dabacccd9abc9333253ce86711e84bd989741167,2,1,2,2,PlantWild,"test, train",cucumber powdery mildew | squash powdery mildew
+f12e98c0c995c4507bb48111bc8d7c6034fce86081fb914b0eafd6997817dc80,2,2,1,2,"PlantDoc, PlantWild",train,Potato leaf early blight | potato early blight
+f1632a9d4620d429fc241cd730b08695f37ba4e00417fe1eff993a5885f4a6bb,2,2,2,2,"PlantDoc, PlantWild","test, train",Squash Powdery mildew leaf | squash powdery mildew
+f383a44f85e44f9010c19c1efc0af36fba646d4c0bcdd1423bce95def9b8298e,2,1,2,2,PlantWild,"train, validation",ginger leaf spot | ginger sheath blight
+f3e086c02fea578a821cc06a0809e601cf70847a1dd5e16c942756c7f4b98fc0,2,1,2,2,PlantWild,"test, train",apple mosaic virus | bean mosaic virus
+f4abfac98de5a0ed66b160c2ee89e4fabdcb0720eceda3b45301dfccd76845fa,2,1,2,2,PlantWild,"test, train",garlic leaf blight | garlic rust
+f4c4b831f4e0e59a2d950505e82e6e34a83957cfeef655a654ae613f7aa76409,2,1,2,2,PlantWild,"test, train",cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+f77953fb7673b9b751ca955e877917f33175055083701a79131d3968c44b31f8,2,1,2,2,PlantWild,"test, train",tomato early blight | tomato septoria leaf spot
+f80b62e3fb886dec97711dae43a80ba60fe3a8860779fce6279cf5845dd2ab47,2,1,1,2,PlantWild,validation,cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+f8ce8a1f5fc8d3740c2c222a34f3ee9b913c826430908b8297718c53f7299b6c,3,2,2,3,"PlantDoc, PlantWild","test, train",Corn leaf blight | corn gray leaf spot | corn northern leaf blight
+f96293f10a65f40a5e12d2f7886b69c1fe3de932894bffdb2a13a95b62a95f2d,2,1,2,2,PlantWild,"test, train",tomato mosaic virus | tomato yellow leaf curl virus
+f9cfeeacb9bd5e679eae7d0052755881b60e43c14993bd935fcc18d5a9bf13e1,2,1,2,2,PlantWild,"test, train",bean halo blight | bean rust
+fa8f59ae9f87b71f93abb8716c83131faf5ec40eb26ef82b07e3cc83370e4be3,2,1,1,2,PlantWild,train,ginger sheath blight | rice sheath blight
+fa972eb05f9ecd4ddd901020d88f566ea702855a0b90d2f4e6c5e81e3070cd4c,2,1,1,2,PlantWild,train,grape black rot | grape downy mildew
+fd239bf6835b671660a8f6c01f19e977348f741ec605be9ed2ad5d08340729fe,2,2,2,2,"PlantDoc, PlantWild","test, val",Tomato Early blight leaf | tomato early blight
+fd5e2fbef550c39a8d88607824de193fb51eb8bfee1d185623b2e47f017ad33e,2,2,1,2,"PlantDoc, PlantWild",train,Strawberry leaf | strawberry leaf
+fd8d2fe8a8d2238d2fcc7f93faa4442d63825d0e27acd8546557e5aeedd16503,2,1,2,2,PlantWild,"train, validation",apple rust | apple scab
+fe30ac95e41d3f71fad31e16d3fd29c299e2e19834471d4da1820bd1700cd582,2,1,2,2,PlantWild,"train, validation",cabbage alternaria leaf spot | cauliflower alternaria leaf spot
+ff01069015ea7fa0c4c43722cba629fb7e5b56cfc918efc2fcd52005fdb28adc,2,1,1,1,PlantWild,train,rice sheath blight
+ff8032d7e46fec33f32df219350d35cd99341edd66d0474bd91d76c4ec9238bf,2,1,2,1,PlantWild,"test, train",potato late blight
+ffc0df6903deff23117a8517a8365d729b073b272d3e6dfb97d414b1f736ddf5,2,2,2,2,"PlantDoc, PlantWild","test, train",Apple Scab Leaf | apple scab
+fffc3d27cb58ddec577d10e15626651329263b42a527ed19040092bd52939c91,2,2,2,2,"PlantDoc, PlantWild","train, validation",Corn leaf blight | corn northern leaf blight
