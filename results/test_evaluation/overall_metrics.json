@@ -1,0 +1,19 @@
+{
+    "checkpoint": "D:\\PlantDiseaseAI\\PlantDiseaseAI\\backups\\training_backup\\unified_resnet50_best.pth",
+    "checkpoint_epoch": 5,
+    "checkpoint_best_validation_loss": 0.3115640106654633,
+    "test_images": 10132,
+    "num_classes": 76,
+    "test_loss": 0.30628980325142996,
+    "accuracy": 0.9156138965653375,
+    "macro_precision": 0.7713633016359654,
+    "macro_recall": 0.7901731840700438,
+    "macro_f1": 0.7718072278809207,
+    "weighted_precision": 0.9229789115221864,
+    "weighted_recall": 0.9156138965653375,
+    "weighted_f1": 0.9173970079845654,
+    "correct_predictions": 9277,
+    "incorrect_predictions": 855,
+    "inference_seconds": 533.7484304904938,
+    "device": "cpu"
+}
