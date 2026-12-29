@@ -7,9 +7,10 @@ services:
     rootDir: .
     buildCommand: pip install -r backend/requirements.txt
     startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+
     envVars:
       - key: PYTHON_VERSION
-        value: 3.13.3
+        value: "3.13.3"
 
       - key: HF_MODEL_REPO_ID
         value: Aditya275/plantdiseaseai-model
@@ -19,3 +20,18 @@ services:
 
       - key: HF_TOKEN
         sync: false
+
+      - key: OMP_NUM_THREADS
+        value: "1"
+
+      - key: MKL_NUM_THREADS
+        value: "1"
+
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+
+      - key: NUMEXPR_NUM_THREADS
+        value: "1"
+
+      - key: MALLOC_ARENA_MAX
+        value: "2"
