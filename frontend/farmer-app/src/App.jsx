@@ -1,7 +1,12 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const API_URL = "http://127.0.0.1:8000/api/v1/predict";
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000"
+).replace(/\/+$/, "");
+
+const API_URL = `${API_BASE_URL}/api/v1/predict`;
+const FEEDBACK_API_URL = `${API_BASE_URL}/api/v1/feedback`;
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 
 function App() {
@@ -13,12 +18,38 @@ function App() {
   const [analysing, setAnalysing] = useState(false);
   const [result, setResult] = useState(null);
 
+  // Farmer feedback state
+  const [feedbackChoice, setFeedbackChoice] = useState("");
+  const [correctedClass, setCorrectedClass] = useState("");
+  const [customCorrectedClass, setCustomCorrectedClass] = useState("");
+  const [feedbackComment, setFeedbackComment] = useState("");
+  const [feedbackSubmitting, setFeedbackSubmitting] = useState(false);
+  const [feedbackMessage, setFeedbackMessage] = useState("");
+  const [feedbackError, setFeedbackError] = useState("");
+  const [feedbackSubmitted, setFeedbackSubmitted] = useState(false);
+
+  // Release previous image preview URLs.
   useEffect(() => {
     return () => {
-      if (previewUrl) URL.revokeObjectURL(previewUrl);
+      if (previewUrl) {
+        URL.revokeObjectURL(previewUrl);
+      }
     };
   }, [previewUrl]);
 
+  // Reset feedback whenever a new prediction is started.
+  const resetFeedback = () => {
+    setFeedbackChoice("");
+    setCorrectedClass("");
+    setCustomCorrectedClass("");
+    setFeedbackComment("");
+    setFeedbackSubmitting(false);
+    setFeedbackMessage("");
+    setFeedbackError("");
+    setFeedbackSubmitted(false);
+  };
+
+  // Handle uploaded image.
   const handleImage = (file) => {
     setError("");
 
@@ -37,26 +68,31 @@ function App() {
     setSelectedImage(file);
     setPreviewUrl(URL.createObjectURL(file));
     setResult(null);
+    resetFeedback();
   };
 
+  // Remove selected image and reset application state.
   const removeImage = () => {
     setSelectedImage(null);
     setPreviewUrl(null);
     setResult(null);
     setError("");
     setAnalysing(false);
+    resetFeedback();
 
     if (fileInputRef.current) {
       fileInputRef.current.value = "";
     }
   };
 
+  // Reset feedback when a prediction is requested.
   const analyseImage = async () => {
     if (!selectedImage || analysing) return;
 
     setAnalysing(true);
     setError("");
     setResult(null);
+    resetFeedback();
 
     try {
       const formData = new FormData();
@@ -76,7 +112,15 @@ function App() {
       }
 
       if (!data.success || !data.prediction) {
-        throw new Error("Unexpected response from prediction server.");
+        throw new Error(
+          "Unexpected response from prediction server."
+        );
+      }
+
+      if (!data.prediction.prediction_id) {
+        throw new Error(
+          "Prediction ID missing from server response."
+        );
       }
 
       setResult(data.prediction);
@@ -89,6 +133,78 @@ function App() {
       );
     } finally {
       setAnalysing(false);
+    }
+  };
+
+  // Submit farmer feedback.
+  const submitFeedback = async () => {
+    if (
+      !result?.prediction_id ||
+      !feedbackChoice ||
+      feedbackSubmitting ||
+      feedbackSubmitted
+    ) {
+      return;
+    }
+
+    const finalCorrectedClass =
+      correctedClass === "__other__"
+        ? customCorrectedClass.trim()
+        : correctedClass;
+
+    if (
+      feedbackChoice === "disagree" &&
+      !finalCorrectedClass
+    ) {
+      setFeedbackError(
+        "Please select or enter the corrected disease."
+      );
+      return;
+    }
+
+    setFeedbackSubmitting(true);
+    setFeedbackError("");
+    setFeedbackMessage("");
+
+    try {
+      const response = await fetch(FEEDBACK_API_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          prediction_id: result.prediction_id,
+          feedback_type: feedbackChoice,
+          corrected_class:
+            feedbackChoice === "disagree"
+              ? finalCorrectedClass
+              : null,
+          comment: feedbackComment.trim() || null,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(
+          data.detail || "Could not submit feedback."
+        );
+      }
+
+      setFeedbackSubmitted(true);
+      setFeedbackMessage(
+        data.message ||
+          "Thank you! Your feedback has been submitted."
+      );
+
+    } catch (err) {
+      setFeedbackError(
+        err.message.includes("Failed to fetch")
+          ? "Cannot connect to the feedback server. Please try again."
+          : err.message
+      );
+    } finally {
+      setFeedbackSubmitting(false);
     }
   };
 
@@ -106,8 +222,12 @@ function App() {
         </div>
 
         <div className="hidden md:flex items-center gap-8 text-sm font-medium">
-          <a href="#home" className="hover:text-green-700">Home</a>
-          <a href="#features" className="hover:text-green-700">Features</a>
+          <a href="#home" className="hover:text-green-700">
+            Home
+          </a>
+          <a href="#features" className="hover:text-green-700">
+            Features
+          </a>
           <a href="#how-it-works" className="hover:text-green-700">
             How it works
           </a>
@@ -341,6 +461,7 @@ function App() {
                   <span className="text-3xl">🌿</span>
                 </div>
 
+                {/* Main Prediction */}
                 <div className="bg-green-50 rounded-xl p-5">
                   <p className="text-sm text-green-800 font-medium">
                     Detected Crop
@@ -369,12 +490,15 @@ function App() {
                     <div className="w-full bg-green-100 rounded-full h-3">
                       <div
                         className="bg-green-600 h-3 rounded-full transition-all"
-                        style={{ width: `${result.confidence}%` }}
+                        style={{
+                          width: `${Math.min(result.confidence, 100)}%`,
+                        }}
                       />
                     </div>
                   </div>
                 </div>
 
+                {/* Top Predictions */}
                 <div className="mt-7">
                   <h4 className="font-bold text-gray-900">
                     Top 5 predictions
@@ -385,7 +509,10 @@ function App() {
                       <div key={item.class_name}>
                         <div className="flex justify-between gap-3 text-sm mb-1">
                           <span className="text-gray-700 break-all">
-                            {index + 1}. {item.class_name.replaceAll("__", " · ").replaceAll("_", " ")}
+                            {index + 1}.{" "}
+                            {item.class_name
+                              .replaceAll("__", " · ")
+                              .replaceAll("_", " ")}
                           </span>
                           <strong className="text-gray-800 whitespace-nowrap">
                             {item.confidence.toFixed(2)}%
@@ -395,7 +522,9 @@ function App() {
                         <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
                           <div
                             className="h-full bg-green-600 rounded-full"
-                            style={{ width: `${item.confidence}%` }}
+                            style={{
+                              width: `${Math.min(item.confidence, 100)}%`,
+                            }}
                           />
                         </div>
                       </div>
@@ -403,10 +532,201 @@ function App() {
                   </div>
                 </div>
 
+                {/* Farmer Feedback Section */}
+                <div className="mt-8 border-t border-gray-200 pt-7">
+
+                  <h4 className="text-lg font-bold text-gray-900">
+                    Help us improve PlantDiseaseAI
+                  </h4>
+
+                  <p className="text-sm text-gray-600 mt-2">
+                    Was this prediction correct according to your observation?
+                    Your feedback will be reviewed before being used for
+                    model improvement.
+                  </p>
+
+                  {!feedbackSubmitted ? (
+                    <>
+
+                      {/* Agreement Buttons */}
+                      <div className="grid grid-cols-2 gap-3 mt-5">
+
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setFeedbackChoice("agree");
+                            setFeedbackError("");
+                          }}
+                          disabled={feedbackSubmitting}
+                          className={`border rounded-lg py-3 font-semibold transition disabled:opacity-50 ${
+                            feedbackChoice === "agree"
+                              ? "bg-green-100 border-green-600 text-green-800"
+                              : "border-gray-300 text-gray-700 hover:bg-green-50"
+                          }`}
+                        >
+                          Yes, looks correct
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setFeedbackChoice("disagree");
+                            setFeedbackError("");
+                          }}
+                          disabled={feedbackSubmitting}
+                          className={`border rounded-lg py-3 font-semibold transition disabled:opacity-50 ${
+                            feedbackChoice === "disagree"
+                              ? "bg-red-50 border-red-500 text-red-700"
+                              : "border-gray-300 text-gray-700 hover:bg-red-50"
+                          }`}
+                        >
+                          No, incorrect
+                        </button>
+
+                      </div>
+
+                      {/* Correction Field */}
+                      {feedbackChoice === "disagree" && (
+                        <div className="mt-5 space-y-4">
+
+                          <div>
+                            <label className="block text-sm font-semibold text-gray-700 mb-2">
+                              What do you think the correct disease is?
+                            </label>
+
+                            <select
+                              value={correctedClass}
+                              onChange={(e) => {
+                                setCorrectedClass(e.target.value);
+                                setCustomCorrectedClass("");
+                                setFeedbackError("");
+                              }}
+                              disabled={feedbackSubmitting}
+                              className="w-full border border-gray-300 rounded-lg p-3 bg-white"
+                            >
+                              <option value="">
+                                Select a suggested class
+                              </option>
+
+                              {result.top_predictions.map((item) => (
+                                <option
+                                  key={item.class_name}
+                                  value={item.class_name}
+                                >
+                                  {item.class_name
+                                    .replaceAll("__", " · ")
+                                    .replaceAll("_", " ")}
+                                </option>
+                              ))}
+
+                              <option value="__other__">
+                                Other / Not listed
+                              </option>
+                            </select>
+                          </div>
+
+                          {correctedClass === "__other__" && (
+                            <div>
+                              <label className="block text-sm font-semibold text-gray-700 mb-2">
+                                Enter the disease label
+                              </label>
+
+                              <input
+                                type="text"
+                                value={customCorrectedClass}
+                                onChange={(e) =>
+                                  setCustomCorrectedClass(e.target.value)
+                                }
+                                maxLength={200}
+                                disabled={feedbackSubmitting}
+                                placeholder="Enter the disease name"
+                                className="w-full border border-gray-300 rounded-lg p-3"
+                              />
+
+                              <p className="text-xs text-gray-500 mt-1">
+                                This is your suggested label and will require
+                                verification.
+                              </p>
+                            </div>
+                          )}
+
+                        </div>
+                      )}
+
+                      {/* Optional Comment */}
+                      {feedbackChoice && (
+                        <div className="mt-5">
+
+                          <label className="block text-sm font-semibold text-gray-700 mb-2">
+                            Additional comments (optional)
+                          </label>
+
+                          <textarea
+                            value={feedbackComment}
+                            onChange={(e) =>
+                              setFeedbackComment(e.target.value)
+                            }
+                            maxLength={1000}
+                            rows={3}
+                            disabled={feedbackSubmitting}
+                            placeholder="Describe what you observed on the plant..."
+                            className="w-full border border-gray-300 rounded-lg p-3 resize-y"
+                          />
+
+                          <button
+                            type="button"
+                            onClick={submitFeedback}
+                            disabled={feedbackSubmitting}
+                            className="mt-4 w-full bg-green-700 text-white py-3 rounded-lg font-semibold hover:bg-green-800 transition disabled:opacity-60"
+                          >
+                            {feedbackSubmitting
+                              ? "Submitting..."
+                              : "Submit Feedback"}
+                          </button>
+
+                        </div>
+                      )}
+
+                      {feedbackError && (
+                        <p
+                          role="alert"
+                          className="mt-3 text-sm text-red-600"
+                        >
+                          {feedbackError}
+                        </p>
+                      )}
+
+                    </>
+                  ) : (
+                    <div className="mt-5 bg-green-50 border border-green-200 rounded-lg p-4">
+
+                      <p className="font-semibold text-green-800">
+                        Feedback submitted successfully!
+                      </p>
+
+                      <p className="text-sm text-green-700 mt-1">
+                        {feedbackMessage}
+                      </p>
+
+                      <p className="text-xs text-green-700 mt-2">
+                        Status: Pending verification
+                      </p>
+
+                    </div>
+                  )}
+
+                </div>
+
+                {/* Model Information */}
                 <p className="text-xs text-gray-500 mt-7">
                   Model version: {result.model_version}
                 </p>
 
+                <p className="text-xs text-gray-500 mt-1 break-all">
+                  Prediction ID: {result.prediction_id}
+                </p>
+
+                {/* Disclaimer */}
                 <div className="mt-5 bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-900">
                   This is an AI-generated prediction, not a confirmed
                   agricultural diagnosis. Verify uncertain results before
@@ -428,7 +748,10 @@ function App() {
         </section>
 
         {/* Features */}
-        <section id="features" className="max-w-7xl mx-auto px-6 md:px-16 py-20">
+        <section
+          id="features"
+          className="max-w-7xl mx-auto px-6 md:px-16 py-20"
+        >
 
           <div className="text-center mb-12">
             <span className="text-green-700 font-semibold text-sm">
@@ -464,10 +787,14 @@ function App() {
                 key={feature.title}
                 className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition"
               >
-                <div className="text-4xl mb-5">{feature.icon}</div>
+                <div className="text-4xl mb-5">
+                  {feature.icon}
+                </div>
+
                 <h3 className="text-xl font-bold mb-3">
                   {feature.title}
                 </h3>
+
                 <p className="text-gray-600 leading-relaxed">
                   {feature.description}
                 </p>
@@ -486,16 +813,34 @@ function App() {
 
             <div className="grid md:grid-cols-3 gap-10 mt-12">
               {[
-                ["01", "Upload Image", "Choose a photograph of your affected plant."],
-                ["02", "AI Analysis", "Our trained model analyzes the image."],
-                ["03", "Get Insights", "View the prediction and relevant information."],
+                [
+                  "01",
+                  "Upload Image",
+                  "Choose a photograph of your affected plant.",
+                ],
+                [
+                  "02",
+                  "AI Analysis",
+                  "Our trained model analyzes the image.",
+                ],
+                [
+                  "03",
+                  "Get Insights",
+                  "View the prediction and relevant information.",
+                ],
               ].map(([number, title, description]) => (
                 <div key={number}>
                   <div className="text-4xl font-bold text-green-700">
                     {number}
                   </div>
-                  <h3 className="font-bold text-xl mt-4">{title}</h3>
-                  <p className="text-gray-600 mt-3">{description}</p>
+
+                  <h3 className="font-bold text-xl mt-4">
+                    {title}
+                  </h3>
+
+                  <p className="text-gray-600 mt-3">
+                    {description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -507,15 +852,21 @@ function App() {
       {/* Footer */}
       <footer className="bg-[#153D2B] text-white px-6 md:px-16 py-10">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-5">
+
           <div>
-            <h3 className="text-xl font-bold">🌱 PlantDiseaseAI</h3>
+            <h3 className="text-xl font-bold">
+              🌱 PlantDiseaseAI
+            </h3>
+
             <p className="text-green-100 text-sm mt-2">
               Intelligent plant disease detection and learning.
             </p>
           </div>
+
           <p className="text-green-100 text-sm">
             © 2026 PlantDiseaseAI. All rights reserved.
           </p>
+
         </div>
       </footer>
 

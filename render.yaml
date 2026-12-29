@@ -1,0 +1,21 @@
+
+services:
+  - type: web
+    name: plantdiseaseai-api
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.3
+
+      - key: HF_MODEL_REPO_ID
+        value: Aditya275/plantdiseaseai-model
+
+      - key: HF_MODEL_FILENAME
+        value: unified_resnet50_last.pth
+
+      - key: HF_TOKEN
+        sync: false

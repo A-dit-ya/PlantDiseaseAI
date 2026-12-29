@@ -113,3 +113,5 @@ yarn-debug.log*
 pnpm-debug.log*
 # Local model checkpoints and training backups
 backups/
+# Farmer feedback data - never upload to GitHub
+data/feedback/

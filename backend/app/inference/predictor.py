@@ -1,23 +1,37 @@
 
 import json
+import os
 from pathlib import Path
 
 import torch
 import torch.nn as nn
-from PIL import Image, UnidentifiedImageError
+from huggingface_hub import hf_hub_download
+from PIL import Image
 from torchvision.models import resnet50
 from torchvision import transforms
 
 
-# Project paths
+# ============================================================
+# PROJECT CONFIGURATION
+# ============================================================
+
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
-CHECKPOINT_PATH = (
+# Local checkpoint used when Hugging Face is not configured.
+LOCAL_CHECKPOINT_PATH = (
     PROJECT_ROOT
     / "backups"
     / "training_backup"
     / "unified_resnet50_last.pth"
 )
+
+# Hugging Face configuration for deployment.
+HF_REPO_ID = os.getenv("HF_MODEL_REPO_ID")
+HF_FILENAME = os.getenv(
+    "HF_MODEL_FILENAME",
+    "unified_resnet50_last.pth",
+)
+HF_TOKEN = os.getenv("HF_TOKEN")
 
 CLASS_MAPPING_PATH = (
     PROJECT_ROOT
@@ -26,6 +40,37 @@ CLASS_MAPPING_PATH = (
     / "unified_class_mapping.json"
 )
 
+MODEL_VERSION = "plantdiseaseai-resnet50-epoch12"
+
+
+def get_checkpoint_path() -> Path:
+    """
+    Download the private checkpoint from Hugging Face
+    when a repository ID is configured.
+
+    Otherwise, use the local checkpoint.
+    """
+
+    if HF_REPO_ID:
+        print("Downloading PlantDiseaseAI checkpoint from Hugging Face...")
+
+        checkpoint_path = hf_hub_download(
+            repo_id=HF_REPO_ID,
+            filename=HF_FILENAME,
+            repo_type="model",
+            token=HF_TOKEN,
+        )
+
+        print("Checkpoint downloaded successfully.")
+
+        return Path(checkpoint_path)
+
+    return LOCAL_CHECKPOINT_PATH
+
+
+# ============================================================
+# MODEL ARCHITECTURE
+# ============================================================
 
 class UnifiedResNet50(nn.Module):
     """ResNet50 architecture matching the trained checkpoint."""
@@ -46,15 +91,22 @@ class UnifiedResNet50(nn.Module):
         return self.network(images)
 
 
+# ============================================================
+# PREDICTION ENGINE
+# ============================================================
+
 class PlantDiseasePredictor:
 
     def __init__(self):
 
         self.device = torch.device("cpu")
 
-        if not CHECKPOINT_PATH.exists():
+        # Resolve checkpoint location.
+        self.checkpoint_path = get_checkpoint_path()
+
+        if not self.checkpoint_path.exists():
             raise FileNotFoundError(
-                f"Checkpoint not found: {CHECKPOINT_PATH}"
+                f"Checkpoint not found: {self.checkpoint_path}"
             )
 
         if not CLASS_MAPPING_PATH.exists():
@@ -62,7 +114,10 @@ class PlantDiseasePredictor:
                 f"Class mapping not found: {CLASS_MAPPING_PATH}"
             )
 
+        # ----------------------------------------------------
         # Load class mapping
+        # ----------------------------------------------------
+
         with open(CLASS_MAPPING_PATH, "r", encoding="utf-8") as file:
             mapping = json.load(file)
 
@@ -75,22 +130,30 @@ class PlantDiseasePredictor:
 
         self.num_classes = mapping["num_classes"]
 
+        # ----------------------------------------------------
         # Load trusted training checkpoint
+        # ----------------------------------------------------
+
         checkpoint = torch.load(
-            CHECKPOINT_PATH,
+            self.checkpoint_path,
             map_location=self.device,
             weights_only=False,
         )
 
         if checkpoint["num_classes"] != self.num_classes:
-            raise ValueError("Checkpoint and class mapping disagree.")
+            raise ValueError(
+                "Checkpoint and class mapping disagree."
+            )
 
         if checkpoint["class_to_idx"] != self.class_to_idx:
             raise ValueError(
                 "Checkpoint class mapping does not match JSON mapping."
             )
 
+        # ----------------------------------------------------
         # Reconstruct architecture
+        # ----------------------------------------------------
+
         self.model = UnifiedResNet50(
             num_classes=self.num_classes,
             dropout=0.3,
@@ -104,9 +167,12 @@ class PlantDiseasePredictor:
         self.model.to(self.device)
         self.model.eval()
 
-        self.model_version = "plantdiseaseai-resnet50-epoch12"
+        self.model_version = MODEL_VERSION
 
+        # ----------------------------------------------------
         # Evaluation preprocessing used during training
+        # ----------------------------------------------------
+
         self.transform = transforms.Compose([
             transforms.Resize(224),
             transforms.ToTensor(),
@@ -117,8 +183,13 @@ class PlantDiseasePredictor:
         ])
 
         print("PlantDiseaseAI model loaded successfully.")
+        print(f"Checkpoint: {self.checkpoint_path}")
         print(f"Checkpoint epoch: {checkpoint['global_epoch']}")
         print(f"Number of classes: {self.num_classes}")
+
+    # ========================================================
+    # PREDICTION
+    # ========================================================
 
     def predict(self, image: Image.Image):
 
@@ -131,6 +202,7 @@ class PlantDiseasePredictor:
         input_tensor = input_tensor.unsqueeze(0).to(self.device)
 
         with torch.inference_mode():
+
             logits = self.model(input_tensor)
 
             probabilities = torch.softmax(logits, dim=1)
@@ -153,7 +225,7 @@ class PlantDiseasePredictor:
         crop = parts[0]
         disease_parts = parts[1:]
 
-        # Remove dataset suffix from the disease label.
+        # Remove dataset suffix from disease label.
         if disease_parts and disease_parts[-1] in {
             "plantvillage",
             "plantdoc",
@@ -163,12 +235,14 @@ class PlantDiseasePredictor:
 
         disease = " ".join(disease_parts).replace("_", " ")
 
+        # Generate top-five predictions.
         top_predictions = []
 
         for probability, index in zip(
             top_probabilities,
             top_indices,
         ):
+
             label = self.idx_to_class[index]
 
             top_predictions.append({
@@ -186,5 +260,8 @@ class PlantDiseasePredictor:
         }
 
 
-# Load model once when this module is imported.
+# ============================================================
+# LOAD MODEL ONCE
+# ============================================================
+
 predictor = PlantDiseasePredictor()
